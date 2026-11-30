@@ -4,10 +4,10 @@
   "source_sha256": "6d25c56224366c6c43a60b5456b9d397ac1c9434ef484d36424cd9770420e243",
   "imported_at_cn": "2026-11-18T17:09:30+08:00",
   "sheet_counts": {
-    "标普500": 177,
-    "纳指100": 67
+    "标普500": 162,
+    "纳指100": 63
   },
-  "stock_pool_count": 179,
+  "stock_pool_count": 177,
   "stocks": [
     {
       "ticker": "AAPL",
@@ -785,16 +785,6 @@
       ]
     },
     {
-      "ticker": "T",
-      "display_ticker": "T",
-      "company_name": "AT&T Inc.",
-      "sector": "通信服务",
-      "industry": "综合电信服务",
-      "indexes": [
-        "标普500"
-      ]
-    },
-    {
       "ticker": "ECHO",
       "display_ticker": "ECHO",
       "company_name": "EchoStar Corporation",
@@ -1516,17 +1506,6 @@
       ]
     },
     {
-      "ticker": "AXON",
-      "display_ticker": "AXON",
-      "company_name": "Axon Enterprise, Inc.",
-      "sector": "工业",
-      "industry": "航空航天与国防",
-      "indexes": [
-        "标普500",
-        "纳指100"
-      ]
-    },
-    {
       "ticker": "TXT",
       "display_ticker": "TXT",
       "company_name": "Textron Inc.",
@@ -1862,6 +1841,8 @@
     "ABT",
     "FSLR",
     "TMUS",
-    "ADBE"
+    "ADBE",
+    "AXON",
+    "T"
   ]
 }
