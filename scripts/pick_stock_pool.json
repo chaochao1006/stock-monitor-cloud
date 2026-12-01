@@ -4,10 +4,10 @@
   "source_sha256": "6d25c56224366c6c43a60b5456b9d397ac1c9434ef484d36424cd9770420e243",
   "imported_at_cn": "2026-11-18T17:09:30+08:00",
   "sheet_counts": {
-    "标普500": 162,
-    "纳指100": 63
+    "标普500": 160,
+    "纳指100": 62
   },
-  "stock_pool_count": 177,
+  "stock_pool_count": 175,
   "stocks": [
     {
       "ticker": "AAPL",
@@ -401,27 +401,6 @@
       "indexes": [
         "标普500",
         "纳指100"
-      ]
-    },
-    {
-      "ticker": "ADSK",
-      "display_ticker": "ADSK",
-      "company_name": "Autodesk, Inc.",
-      "sector": "信息技术",
-      "industry": "应用软件",
-      "indexes": [
-        "标普500",
-        "纳指100"
-      ]
-    },
-    {
-      "ticker": "OKTA",
-      "display_ticker": "OKTA",
-      "company_name": "Okta, Inc.",
-      "sector": "信息技术",
-      "industry": "应用软件",
-      "indexes": [
-        "标普500"
       ]
     },
     {
@@ -1843,6 +1822,8 @@
     "TMUS",
     "ADBE",
     "AXON",
-    "T"
+    "T",
+    "ADSK",
+    "OKTA"
   ]
 }
