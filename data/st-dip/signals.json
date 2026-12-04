@@ -3,14 +3,14 @@
   "schema_version": 2,
   "data_interval": "1d",
   "latest_date": "2026-12-03",
-  "generated_at_cn": "2026-12-04T06:07:10+08:00",
+  "generated_at_cn": "2026-12-04T19:32:14+08:00",
   "atr_length": 10,
   "multiplier": 3.0,
   "stock_pool_count": 29,
   "price_basis": "Yahoo adjusted OHLC; fixed calculation start 2016-01-01 or listing",
-  "success_count": 29,
+  "success_count": 28,
   "failure_count": 0,
-  "stale_count": 0,
+  "stale_count": 1,
   "records": [
     {
       "ticker": "AAOI",
@@ -98,7 +98,7 @@
       "state": "持有",
       "event": "",
       "close": 227.18,
-      "supertrend": 164.9179,
+      "supertrend": 164.9199,
       "last_event_date": "2026-10-16",
       "last_event": "卖出",
       "execution_date": "2026-12-04",
@@ -146,7 +146,7 @@
       "state": "持有",
       "event": "",
       "close": 270.04,
-      "supertrend": 195.1224,
+      "supertrend": 195.1064,
       "last_event_date": "2026-10-14",
       "last_event": "卖出",
       "execution_date": "2026-12-04",
@@ -162,7 +162,7 @@
       "state": "观望",
       "event": "",
       "close": 97.38,
-      "supertrend": 123.4694,
+      "supertrend": 123.468,
       "last_event_date": "2026-10-23",
       "last_event": "卖出",
       "execution_date": "2026-12-04",
@@ -178,7 +178,7 @@
       "state": "观望",
       "event": "",
       "close": 45.61,
-      "supertrend": 59.5351,
+      "supertrend": 59.5331,
       "last_event_date": "2026-10-30",
       "last_event": "卖出",
       "execution_date": "2026-12-04",
@@ -210,7 +210,7 @@
       "state": "持有",
       "event": "",
       "close": 34.64,
-      "supertrend": 23.8948,
+      "supertrend": 23.8958,
       "last_event_date": "2026-11-16",
       "last_event": "卖出",
       "execution_date": "2026-12-04",
@@ -274,7 +274,7 @@
       "state": "观望",
       "event": "",
       "close": 70.96,
-      "supertrend": 97.844,
+      "supertrend": 97.842,
       "last_event_date": "2026-10-16",
       "last_event": "卖出",
       "execution_date": "2026-12-04",
@@ -354,7 +354,7 @@
       "state": "持有",
       "event": "",
       "close": 181.77,
-      "supertrend": 156.1745,
+      "supertrend": 156.1744,
       "last_event_date": "2026-10-16",
       "last_event": "卖出",
       "execution_date": "2026-12-04",
@@ -386,7 +386,7 @@
       "state": "持有",
       "event": "",
       "close": 12.03,
-      "supertrend": 8.2805,
+      "supertrend": 8.2804,
       "last_event_date": "2026-11-16",
       "last_event": "卖出",
       "execution_date": "2026-12-04",
@@ -430,18 +430,18 @@
     },
     {
       "ticker": "SNDK",
-      "data_date": "2026-12-03",
+      "data_date": "2026-11-19",
       "state": "观望",
       "event": "",
-      "close": 101.12,
-      "supertrend": 109.6194,
+      "close": 94.395,
+      "supertrend": 134.8873,
       "last_event_date": "2026-10-12",
       "last_event": "卖出",
-      "execution_date": "2026-12-04",
+      "execution_date": "2026-11-20",
       "data_source": "Yahoo Chart API query1.finance.yahoo.com (verified 1d)",
-      "health": "正常",
+      "health": "行情过期",
       "data_interval": "1d",
-      "daily_bar_count": 454,
+      "daily_bar_count": 445,
       "history_start": "2025-02-27"
     },
     {
@@ -466,7 +466,7 @@
       "state": "持有",
       "event": "",
       "close": 424.76,
-      "supertrend": 369.224,
+      "supertrend": 369.225,
       "last_event_date": "2026-11-05",
       "last_event": "卖出",
       "execution_date": "2026-12-04",
@@ -2912,8 +2912,8 @@
       "ticker": "META",
       "data_date": "2016-11-02",
       "signal": "卖出",
-      "close": 125.9635,
-      "supertrend": 133.3165
+      "close": 125.9636,
+      "supertrend": 133.3166
     },
     {
       "ticker": "META",
@@ -2954,7 +2954,7 @@
       "ticker": "META",
       "data_date": "2018-07-26",
       "signal": "卖出",
-      "close": 174.5878,
+      "close": 174.5879,
       "supertrend": 198.3679
     },
     {
@@ -2996,8 +2996,8 @@
       "ticker": "META",
       "data_date": "2020-09-10",
       "signal": "卖出",
-      "close": 265.5468,
-      "supertrend": 303.6384
+      "close": 265.5467,
+      "supertrend": 303.6383
     },
     {
       "ticker": "META",
@@ -3011,14 +3011,14 @@
       "data_date": "2021-02-25",
       "signal": "卖出",
       "close": 252.2738,
-      "supertrend": 278.531
+      "supertrend": 278.5311
     },
     {
       "ticker": "META",
       "data_date": "2021-05-12",
       "signal": "卖出",
-      "close": 299.6797,
-      "supertrend": 322.7534
+      "close": 299.6798,
+      "supertrend": 322.7535
     },
     {
       "ticker": "META",
@@ -3031,22 +3031,22 @@
       "ticker": "META",
       "data_date": "2021-12-01",
       "signal": "卖出",
-      "close": 307.6535,
-      "supertrend": 349.7731
+      "close": 307.6534,
+      "supertrend": 349.773
     },
     {
       "ticker": "META",
       "data_date": "2022-01-18",
       "signal": "卖出",
-      "close": 315.1317,
+      "close": 315.1318,
       "supertrend": 349.248
     },
     {
       "ticker": "META",
       "data_date": "2022-04-14",
       "signal": "卖出",
-      "close": 208.1861,
-      "supertrend": 231.2873
+      "close": 208.186,
+      "supertrend": 231.2872
     },
     {
       "ticker": "META",
@@ -3067,13 +3067,13 @@
       "data_date": "2023-08-17",
       "signal": "卖出",
       "close": 282.3854,
-      "supertrend": 314.4195
+      "supertrend": 314.4194
     },
     {
       "ticker": "META",
       "data_date": "2023-10-25",
       "signal": "卖出",
-      "close": 296.6884,
+      "close": 296.6885,
       "supertrend": 329.8476
     },
     {
@@ -3102,34 +3102,34 @@
       "data_date": "2024-11-15",
       "signal": "卖出",
       "close": 550.476,
-      "supertrend": 596.355
+      "supertrend": 596.3549
     },
     {
       "ticker": "META",
       "data_date": "2024-12-20",
       "signal": "卖出",
       "close": 581.9122,
-      "supertrend": 639.4467
+      "supertrend": 639.4466
     },
     {
       "ticker": "META",
       "data_date": "2025-02-24",
       "signal": "卖出",
-      "close": 664.3196,
-      "supertrend": 727.5012
+      "close": 664.3195,
+      "supertrend": 727.5011
     },
     {
       "ticker": "META",
       "data_date": "2025-07-30",
       "signal": "卖出",
       "close": 692.3925,
-      "supertrend": 737.0073
+      "supertrend": 737.0074
     },
     {
       "ticker": "META",
       "data_date": "2025-10-01",
       "signal": "卖出",
-      "close": 714.915,
+      "close": 714.9149,
       "supertrend": 763.1499
     },
     {
@@ -3543,13 +3543,13 @@
       "data_date": "2020-01-31",
       "signal": "卖出",
       "close": 51.7619,
-      "supertrend": 58.2342
+      "supertrend": 58.2343
     },
     {
       "ticker": "MU",
       "data_date": "2020-02-25",
       "signal": "卖出",
-      "close": 50.7966,
+      "close": 50.7967,
       "supertrend": 59.7542
     },
     {
@@ -3626,7 +3626,7 @@
       "ticker": "MU",
       "data_date": "2023-06-29",
       "signal": "卖出",
-      "close": 63.4895,
+      "close": 63.4896,
       "supertrend": 70.7128
     },
     {
@@ -3704,7 +3704,7 @@
       "data_date": "2025-03-03",
       "signal": "卖出",
       "close": 90.1783,
-      "supertrend": 106.9135
+      "supertrend": 106.9134
     },
     {
       "ticker": "MU",
@@ -4047,14 +4047,14 @@
       "data_date": "2025-01-13",
       "signal": "卖出",
       "close": 132.6706,
-      "supertrend": 149.49
+      "supertrend": 149.4899
     },
     {
       "ticker": "NVDA",
       "data_date": "2025-09-05",
       "signal": "卖出",
       "close": 166.3456,
-      "supertrend": 181.2832
+      "supertrend": 181.2831
     },
     {
       "ticker": "NVDA",
@@ -4074,7 +4074,7 @@
       "ticker": "NVDA",
       "data_date": "2026-02-27",
       "signal": "卖出",
-      "close": 176.4943,
+      "close": 176.4942,
       "supertrend": 198.4265
     },
     {
@@ -4208,7 +4208,7 @@
       "data_date": "2019-05-13",
       "signal": "卖出",
       "close": 47.9198,
-      "supertrend": 50.0594
+      "supertrend": 50.0593
     },
     {
       "ticker": "ORCL",
@@ -4242,7 +4242,7 @@
       "ticker": "ORCL",
       "data_date": "2020-10-26",
       "signal": "卖出",
-      "close": 52.9156,
+      "close": 52.9155,
       "supertrend": 56.3331
     },
     {
@@ -4256,14 +4256,14 @@
       "ticker": "ORCL",
       "data_date": "2021-03-17",
       "signal": "卖出",
-      "close": 61.1842,
+      "close": 61.1841,
       "supertrend": 66.9631
     },
     {
       "ticker": "ORCL",
       "data_date": "2021-04-22",
       "signal": "卖出",
-      "close": 69.4756,
+      "close": 69.4757,
       "supertrend": 74.5496
     },
     {
@@ -4277,7 +4277,7 @@
       "ticker": "ORCL",
       "data_date": "2021-09-14",
       "signal": "卖出",
-      "close": 80.4613,
+      "close": 80.4614,
       "supertrend": 84.5866
     },
     {
@@ -4347,7 +4347,7 @@
       "ticker": "ORCL",
       "data_date": "2024-04-15",
       "signal": "卖出",
-      "close": 116.5403,
+      "close": 116.5404,
       "supertrend": 125.1167
     },
     {
@@ -4361,8 +4361,8 @@
       "ticker": "ORCL",
       "data_date": "2024-07-30",
       "signal": "卖出",
-      "close": 132.2628,
-      "supertrend": 142.9692
+      "close": 132.2629,
+      "supertrend": 142.9693
     },
     {
       "ticker": "ORCL",
@@ -4376,7 +4376,7 @@
       "data_date": "2025-01-27",
       "signal": "卖出",
       "close": 155.0321,
-      "supertrend": 184.6771
+      "supertrend": 184.677
     },
     {
       "ticker": "ORCL",
@@ -5055,7 +5055,7 @@
       "data_date": "2026-07-02",
       "signal": "卖出",
       "close": 218.125,
-      "supertrend": 308.9633
+      "supertrend": 308.9632
     },
     {
       "ticker": "SNDK",
