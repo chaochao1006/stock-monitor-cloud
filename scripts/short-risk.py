@@ -7,7 +7,7 @@ import math
 import os
 import time
 import urllib.request
-from dataclasses import dataclass, field
+from dataclasses import asdict, dataclass, field
 from pathlib import Path
 from typing import Dict, List, Optional, Tuple
 from zoneinfo import ZoneInfo
@@ -15,9 +15,6 @@ from zoneinfo import ZoneInfo
 import numpy as np
 import pandas as pd
 import yfinance as yf
-from docx import Document
-from docx.enum.text import WD_ALIGN_PARAGRAPH
-from docx.shared import Pt
 
 
 # =========================
@@ -33,7 +30,6 @@ TICKERS = STOCK_POOL
 
 REPORT_BASE_DIR = Path(os.environ.get("REPORT_BASE_DIR", Path(__file__).resolve().parents[1] / "data"))
 OUTPUT_DIR = REPORT_BASE_DIR / "drop" / "short-risk"
-REPORT_PREFIX = "美股短线反弹风险监控"
 TRIGGER_TXT_NAME = "RISK.txt"
 
 HISTORY_PERIOD = "18mo"
@@ -522,73 +518,27 @@ def append_risk_txt(results: List[ShortRiskResult], report_date: dt.date) -> Pat
     return txt_path
 
 
-def add_header(table, headers: List[str]) -> None:
-    """设置Word表格表头。"""
-
-    for cell, text in zip(table.rows[0].cells, headers):
-        cell.text = text
-        for paragraph in cell.paragraphs:
-            for run in paragraph.runs:
-                run.bold = True
-
-
-def write_word_report(results: List[ShortRiskResult], report_date: dt.date) -> Path:
-    """生成短线反弹风险Word报告。"""
-
-    OUTPUT_DIR.mkdir(parents=True, exist_ok=True)
-    path = OUTPUT_DIR / f"{REPORT_PREFIX}_{report_date.strftime('%Y-%m-%d')}.docx"
-    doc = Document()
-    doc.styles["Normal"].font.name = "Microsoft YaHei"
-    doc.styles["Normal"].font.size = Pt(10)
-
-    title = doc.add_heading("美股短线反弹风险监控报告", level=1)
-    title.alignment = WD_ALIGN_PARAGRAPH.CENTER
-    subtitle = doc.add_paragraph(f"报告日期：{report_date.strftime('%Y-%m-%d')}")
-    subtitle.alignment = WD_ALIGN_PARAGRAPH.CENTER
-
-    sorted_results = sorted(results, key=lambda r: (r.short_risk_score, r.rebound_score), reverse=True)
-
-    doc.add_heading("一、短线风险排名", level=2)
-    table = doc.add_table(rows=1, cols=7)
-    table.style = "Table Grid"
-    add_header(table, ["股票", "短线状态", "反弹分", "风险分", "风险等级", "收盘价", "主要风险"])
-    for r in sorted_results:
-        cells = table.add_row().cells
-        cells[0].text = r.ticker
-        cells[1].text = r.rebound_state
-        cells[2].text = str(r.rebound_score)
-        cells[3].text = str(r.short_risk_score)
-        cells[4].text = r.risk_level
-        cells[5].text = fmt_price(r.close)
-        cells[6].text = "；".join(r.risk_sources[:4])
-
-    doc.add_heading("二、逐股票分析", level=2)
-    for r in sorted_results:
-        doc.add_heading(r.ticker, level=3)
-        if r.error:
-            doc.add_paragraph(f"数据异常：{r.error}")
-            continue
-        if r.data_warning:
-            doc.add_paragraph(f"数据提示：{r.data_warning}")
-        doc.add_paragraph(f"当前价格：{fmt_price(r.close)}")
-        doc.add_paragraph(f"短线状态：{r.rebound_state}；反弹确认分：{r.rebound_score}")
-        doc.add_paragraph(f"短线风险分：{r.short_risk_score}；风险等级：{r.risk_level}")
-        doc.add_paragraph(f"指标摘要：{r.indicator_summary}")
-
-        doc.add_paragraph("反弹成立条件：")
-        if r.rebound_reasons:
-            for reason in r.rebound_reasons:
-                doc.add_paragraph(reason, style="List Bullet")
-        else:
-            doc.add_paragraph("暂无", style="List Bullet")
-
-        doc.add_paragraph("主要风险来源：")
-        for risk in r.risk_sources:
-            doc.add_paragraph(risk, style="List Bullet")
-        doc.add_paragraph(f"建议观察位置：{r.observation}")
-
-    doc.add_paragraph("本报告仅用于短线技术状态监控，不构成任何投资建议。")
-    doc.save(path)
+def save_signal_details(results: List[ShortRiskResult], target_day: dt.date) -> Path:
+    """Persist dated details; never attach today's risks to a historical trigger."""
+    path = OUTPUT_DIR / 'signals.json'
+    previous = json.loads(path.read_text(encoding='utf-8')) if path.exists() else {}
+    history = {(row['data_date'], row['ticker']):row for row in previous.get('history', [])}
+    records = []
+    for result in results:
+        row = asdict(result)
+        row['date'] = result.date.isoformat() if result.date else None
+        row['data_date'] = row['date']
+        row['health'] = ('更新失败' if result.error else '正常' if result.date == target_day else '行情过期')
+        records.append(row)
+        if row['health'] == '正常' and result.short_risk_score > SHORT_RISK_TRIGGER_SCORE:
+            history[(row['data_date'],row['ticker'])] = row
+    payload = {'module':'short-risk','schema_version':1,'latest_date':target_day.isoformat(),
+               'generated_at_cn':dt.datetime.now(ZoneInfo('Asia/Shanghai')).isoformat(),
+               'records':records,'history':sorted(history.values(),
+                    key=lambda row:(row['data_date'],row['ticker']),reverse=True)}
+    temporary = path.with_suffix('.json.tmp')
+    temporary.write_text(json.dumps(payload,ensure_ascii=False,indent=2,allow_nan=False),encoding='utf-8')
+    temporary.replace(path)
     return path
 
 
@@ -610,19 +560,19 @@ def run_monitor() -> Tuple[Path, Path, List[ShortRiskResult]]:
         time.sleep(REQUEST_PAUSE_SECONDS)
 
     report_date = report_date_from_results(results)
-    word_path = write_word_report(results, report_date)
     txt_path = append_risk_txt(results, report_date)
-    logging.info("监控完成：Word=%s TXT=%s", word_path, txt_path)
-    return word_path, txt_path, results
+    json_path = save_signal_details(results, target_day)
+    logging.info("监控完成：JSON=%s TXT=%s", json_path, txt_path)
+    return json_path, txt_path, results
 
 
 def main() -> int:
     """程序入口，供Spyder、命令行和计划任务直接运行。"""
 
-    word_path, txt_path, results = run_monitor()
+    json_path, txt_path, results = run_monitor()
     print("")
     print("美股短线反弹风险监控完成：")
-    print(f"Word报告：{word_path}")
+    print(f"表格数据：{json_path}")
     print(f"触发记录：{txt_path}")
     if __package__:
         from .super_trend_monitor import snapshot_exit_code

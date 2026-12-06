@@ -2,7 +2,7 @@
 
 这个目录是云端部署版本，包含以下监控模块：
 
-- 短线风险：`scripts/short-risk.py`，与super-trend、SMC共用股票池。
+- 短线风险：`scripts/short-risk.py`，与super-trend、SMC共用88只股票池，覆盖ST-dip全部29只。停止生成Word报告；网页表格显示日期、股票、触发次数、信号/评分、风险等级和主要风险。明细保存到`data/drop/short-risk/signals.json`，历史按股票及信号日期精确匹配，`RISK.txt`继续用于累计触发计数。旧Word文件保留，已有触发明细一次性转入JSON；以后不依赖Word读取。
 - SMC：`scripts/smc_monitor.py`，与super-trend共用同一份合并去重后的股票池。
 - super-trend：`scripts/super_trend_monitor.py`，日线 Wilder ATR(10) × 3，与SMC共用股票池，统一配置在 `scripts/super_trend_stock_pool.py`。
 - ST-pick：`scripts/st_pick_monitor.py`，沿用super-trend规则，使用选股表导入的独立股票池。

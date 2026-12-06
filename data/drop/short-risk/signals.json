@@ -1,0 +1,2047 @@
+{
+  "module": "short-risk",
+  "schema_version": 1,
+  "latest_date": "2026-12-04",
+  "generated_at_cn": "2026-12-06T22:38:42.194275+08:00",
+  "records": [
+    {
+      "ticker": "ERAS",
+      "date": "2026-12-04",
+      "data_date": "2026-12-04",
+      "rebound_state": "短线反弹确认",
+      "rebound_score": 7,
+      "short_risk_score": 8,
+      "risk_level": "高位反弹衰竭风险",
+      "close": 19.1,
+      "risk_sources": [
+        "偏离MA20超过15%",
+        "RSI6大于85",
+        "RSI12大于65",
+        "KDJ处于高位"
+      ],
+      "detail_source": "美股短线反弹风险监控_2026-12-04.docx",
+      "detail_scope": "历史Word排名表"
+    },
+    {
+      "ticker": "BE",
+      "date": "2026-12-04",
+      "data_date": "2026-12-04",
+      "rebound_state": "短线反弹确认",
+      "rebound_score": 6,
+      "short_risk_score": 8,
+      "risk_level": "高位反弹衰竭风险",
+      "close": 215.51,
+      "risk_sources": [
+        "偏离MA20超过15%",
+        "J线大于100",
+        "近5日涨幅超过25%",
+        "跌破MA5"
+      ],
+      "detail_source": "美股短线反弹风险监控_2026-12-04.docx",
+      "detail_scope": "历史Word排名表"
+    },
+    {
+      "ticker": "IBM",
+      "date": "2026-12-04",
+      "data_date": "2026-12-04",
+      "rebound_state": "短线反弹确认",
+      "rebound_score": 7,
+      "short_risk_score": 7,
+      "risk_level": "短线过热，容易回踩",
+      "close": 270.61,
+      "risk_sources": [
+        "偏离MA20超过8%",
+        "RSI6大于75",
+        "RSI12大于65",
+        "J线大于100"
+      ],
+      "detail_source": "美股短线反弹风险监控_2026-12-04.docx",
+      "detail_scope": "历史Word排名表"
+    },
+    {
+      "ticker": "BB",
+      "date": "2026-12-04",
+      "data_date": "2026-12-04",
+      "rebound_state": "短线反弹确认",
+      "rebound_score": 7,
+      "short_risk_score": 6,
+      "risk_level": "短线过热，容易回踩",
+      "close": 10.72,
+      "risk_sources": [
+        "偏离MA20超过15%",
+        "RSI6大于75",
+        "RSI12大于65",
+        "近5日涨幅超过15%"
+      ],
+      "detail_source": "美股短线反弹风险监控_2026-12-04.docx",
+      "detail_scope": "历史Word排名表"
+    },
+    {
+      "ticker": "ABSI",
+      "date": "2026-12-04",
+      "data_date": "2026-12-04",
+      "rebound_state": "短线反弹确认",
+      "rebound_score": 7,
+      "short_risk_score": 6,
+      "risk_level": "短线过热，容易回踩",
+      "close": 11.16,
+      "risk_sources": [
+        "偏离MA20超过15%",
+        "RSI6大于75",
+        "J线大于100",
+        "近5日涨幅超过15%"
+      ],
+      "detail_source": "美股短线反弹风险监控_2026-12-04.docx",
+      "detail_scope": "历史Word排名表"
+    },
+    {
+      "ticker": "BNTX",
+      "date": "2026-12-04",
+      "data_date": "2026-12-04",
+      "rebound_state": "短线反弹确认",
+      "rebound_score": 7,
+      "short_risk_score": 6,
+      "risk_level": "短线过热，容易回踩",
+      "close": 97.9,
+      "risk_sources": [
+        "偏离MA20超过8%",
+        "RSI6大于75",
+        "RSI12大于65",
+        "J线大于100"
+      ],
+      "detail_source": "美股短线反弹风险监控_2026-12-04.docx",
+      "detail_scope": "历史Word排名表"
+    },
+    {
+      "ticker": "QBTS",
+      "date": "2026-12-04",
+      "data_date": "2026-12-04",
+      "rebound_state": "短线反弹确认",
+      "rebound_score": 7,
+      "short_risk_score": 5,
+      "risk_level": "短线偏热",
+      "close": 9.51,
+      "risk_sources": [
+        "偏离MA20超过8%",
+        "近5日涨幅超过25%",
+        "放量冲高后缩量",
+        "RSI6掉头向下"
+      ],
+      "detail_source": "美股短线反弹风险监控_2026-12-04.docx",
+      "detail_scope": "历史Word排名表"
+    },
+    {
+      "ticker": "RGTI",
+      "date": "2026-12-04",
+      "data_date": "2026-12-04",
+      "rebound_state": "短线反弹确认",
+      "rebound_score": 7,
+      "short_risk_score": 5,
+      "risk_level": "短线偏热",
+      "close": 10.68,
+      "risk_sources": [
+        "偏离MA20超过8%",
+        "近5日涨幅超过25%",
+        "放量冲高后缩量",
+        "RSI6掉头向下"
+      ],
+      "detail_source": "美股短线反弹风险监控_2026-12-04.docx",
+      "detail_scope": "历史Word排名表"
+    },
+    {
+      "ticker": "IONQ",
+      "date": "2026-12-04",
+      "data_date": "2026-12-04",
+      "rebound_state": "短线反弹确认",
+      "rebound_score": 7,
+      "short_risk_score": 4,
+      "risk_level": "短线偏热",
+      "close": 30.99,
+      "risk_sources": [
+        "偏离MA20超过8%",
+        "近5日涨幅超过15%",
+        "放量冲高后缩量",
+        "RSI6掉头向下"
+      ],
+      "detail_source": "美股短线反弹风险监控_2026-12-04.docx",
+      "detail_scope": "历史Word排名表"
+    },
+    {
+      "ticker": "ABCL",
+      "date": "2026-12-04",
+      "data_date": "2026-12-04",
+      "rebound_state": "短线反弹确认",
+      "rebound_score": 7,
+      "short_risk_score": 4,
+      "risk_level": "短线偏热",
+      "close": 12.47,
+      "risk_sources": [
+        "偏离MA20超过8%",
+        "J线大于100",
+        "近5日涨幅超过15%"
+      ],
+      "detail_source": "美股短线反弹风险监控_2026-12-04.docx",
+      "detail_scope": "历史Word排名表"
+    },
+    {
+      "ticker": "SHAZ",
+      "date": "2026-12-04",
+      "data_date": "2026-12-04",
+      "rebound_state": "短线反弹确认",
+      "rebound_score": 5,
+      "short_risk_score": 4,
+      "risk_level": "短线偏热",
+      "close": 23.07,
+      "risk_sources": [
+        "近5日涨幅超过25%",
+        "跌破MA5",
+        "RSI6掉头向下"
+      ],
+      "detail_source": "美股短线反弹风险监控_2026-12-04.docx",
+      "detail_scope": "历史Word排名表"
+    },
+    {
+      "ticker": "OPTX",
+      "date": "2026-12-04",
+      "data_date": "2026-12-04",
+      "rebound_state": "短线反弹确认",
+      "rebound_score": 7,
+      "short_risk_score": 3,
+      "risk_level": "短线反弹正常",
+      "close": 8.62,
+      "risk_sources": [
+        "偏离MA20超过15%",
+        "RSI6掉头向下"
+      ],
+      "detail_source": "美股短线反弹风险监控_2026-12-04.docx",
+      "detail_scope": "历史Word排名表"
+    },
+    {
+      "ticker": "COHR",
+      "date": "2026-12-04",
+      "data_date": "2026-12-04",
+      "rebound_state": "短线反弹确认",
+      "rebound_score": 6,
+      "short_risk_score": 3,
+      "risk_level": "短线反弹正常",
+      "close": 244.3,
+      "risk_sources": [
+        "偏离MA20超过8%",
+        "跌破MA5",
+        "RSI6掉头向下"
+      ],
+      "detail_source": "美股短线反弹风险监控_2026-12-04.docx",
+      "detail_scope": "历史Word排名表"
+    },
+    {
+      "ticker": "SNDK",
+      "date": "2026-12-04",
+      "data_date": "2026-12-04",
+      "rebound_state": "短线反弹确认",
+      "rebound_score": 6,
+      "short_risk_score": 3,
+      "risk_level": "短线反弹正常",
+      "close": 102.46,
+      "risk_sources": [
+        "J线大于100",
+        "近5日涨幅超过15%"
+      ],
+      "detail_source": "美股短线反弹风险监控_2026-12-04.docx",
+      "detail_scope": "历史Word排名表"
+    },
+    {
+      "ticker": "MU",
+      "date": "2026-12-04",
+      "data_date": "2026-12-04",
+      "rebound_state": "短线反弹确认",
+      "rebound_score": 6,
+      "short_risk_score": 3,
+      "risk_level": "短线反弹正常",
+      "close": 727.08,
+      "risk_sources": [
+        "J线大于100",
+        "RSI6掉头向下"
+      ],
+      "detail_source": "美股短线反弹风险监控_2026-12-04.docx",
+      "detail_scope": "历史Word排名表"
+    },
+    {
+      "ticker": "TSLA",
+      "date": "2026-12-04",
+      "data_date": "2026-12-04",
+      "rebound_state": "短线反弹确认",
+      "rebound_score": 6,
+      "short_risk_score": 3,
+      "risk_level": "短线反弹正常",
+      "close": 410.65,
+      "risk_sources": [
+        "KDJ处于高位",
+        "跌破MA5",
+        "RSI6掉头向下"
+      ],
+      "detail_source": "美股短线反弹风险监控_2026-12-04.docx",
+      "detail_scope": "历史Word排名表"
+    },
+    {
+      "ticker": "RXRX",
+      "date": "2026-12-04",
+      "data_date": "2026-12-04",
+      "rebound_state": "短线反弹确认",
+      "rebound_score": 6,
+      "short_risk_score": 3,
+      "risk_level": "短线反弹正常",
+      "close": 3.21,
+      "risk_sources": [
+        "近5日涨幅超过15%",
+        "跌破MA5",
+        "RSI6掉头向下"
+      ],
+      "detail_source": "美股短线反弹风险监控_2026-12-04.docx",
+      "detail_scope": "历史Word排名表"
+    },
+    {
+      "ticker": "FLNC",
+      "date": "2026-12-04",
+      "data_date": "2026-12-04",
+      "rebound_state": "短线反弹确认",
+      "rebound_score": 5,
+      "short_risk_score": 3,
+      "risk_level": "短线反弹正常",
+      "close": 5.19,
+      "risk_sources": [
+        "偏离MA20超过8%",
+        "跌破MA5",
+        "RSI6掉头向下"
+      ],
+      "detail_source": "美股短线反弹风险监控_2026-12-04.docx",
+      "detail_scope": "历史Word排名表"
+    },
+    {
+      "ticker": "MRNA",
+      "date": "2026-12-04",
+      "data_date": "2026-12-04",
+      "rebound_state": "短线反弹确认",
+      "rebound_score": 7,
+      "short_risk_score": 2,
+      "risk_level": "短线反弹正常",
+      "close": 253.34,
+      "risk_sources": [
+        "偏离MA20超过8%",
+        "放量冲高后缩量"
+      ],
+      "detail_source": "美股短线反弹风险监控_2026-12-04.docx",
+      "detail_scope": "历史Word排名表"
+    },
+    {
+      "ticker": "INSP",
+      "date": "2026-12-04",
+      "data_date": "2026-12-04",
+      "rebound_state": "短线反弹确认",
+      "rebound_score": 7,
+      "short_risk_score": 2,
+      "risk_level": "短线反弹正常",
+      "close": 60.31,
+      "risk_sources": [
+        "J线大于100"
+      ],
+      "detail_source": "美股短线反弹风险监控_2026-12-04.docx",
+      "detail_scope": "历史Word排名表"
+    },
+    {
+      "ticker": "RVMD",
+      "date": "2026-12-04",
+      "data_date": "2026-12-04",
+      "rebound_state": "短线反弹确认",
+      "rebound_score": 7,
+      "short_risk_score": 2,
+      "risk_level": "短线反弹正常",
+      "close": 187.32,
+      "risk_sources": [
+        "J线大于100"
+      ],
+      "detail_source": "美股短线反弹风险监控_2026-12-04.docx",
+      "detail_scope": "历史Word排名表"
+    },
+    {
+      "ticker": "RKLB",
+      "date": "2026-12-04",
+      "data_date": "2026-12-04",
+      "rebound_state": "短线反弹确认",
+      "rebound_score": 6,
+      "short_risk_score": 2,
+      "risk_level": "短线反弹正常",
+      "close": 55.93,
+      "risk_sources": [
+        "跌破MA5",
+        "RSI6掉头向下"
+      ],
+      "detail_source": "美股短线反弹风险监控_2026-12-04.docx",
+      "detail_scope": "历史Word排名表"
+    },
+    {
+      "ticker": "PLTR",
+      "date": "2026-12-04",
+      "data_date": "2026-12-04",
+      "rebound_state": "短线反弹确认",
+      "rebound_score": 6,
+      "short_risk_score": 2,
+      "risk_level": "短线反弹正常",
+      "close": 177.92,
+      "risk_sources": [
+        "跌破MA5",
+        "RSI6掉头向下"
+      ],
+      "detail_source": "美股短线反弹风险监控_2026-12-04.docx",
+      "detail_scope": "历史Word排名表"
+    },
+    {
+      "ticker": "SKHY",
+      "date": "2026-12-04",
+      "data_date": "2026-12-04",
+      "rebound_state": "短线反弹确认",
+      "rebound_score": 6,
+      "short_risk_score": 2,
+      "risk_level": "短线反弹正常",
+      "close": 132.32,
+      "risk_sources": [
+        "跌破MA5",
+        "RSI6掉头向下"
+      ],
+      "detail_source": "美股短线反弹风险监控_2026-12-04.docx",
+      "detail_scope": "历史Word排名表"
+    },
+    {
+      "ticker": "NOK",
+      "date": "2026-12-04",
+      "data_date": "2026-12-04",
+      "rebound_state": "短线反弹确认",
+      "rebound_score": 5,
+      "short_risk_score": 2,
+      "risk_level": "短线反弹正常",
+      "close": 7.92,
+      "risk_sources": [
+        "跌破MA5",
+        "RSI6掉头向下"
+      ],
+      "detail_source": "美股短线反弹风险监控_2026-12-04.docx",
+      "detail_scope": "历史Word排名表"
+    },
+    {
+      "ticker": "GLW",
+      "date": "2026-12-04",
+      "data_date": "2026-12-04",
+      "rebound_state": "短线反弹确认",
+      "rebound_score": 5,
+      "short_risk_score": 2,
+      "risk_level": "短线反弹正常",
+      "close": 112.93,
+      "risk_sources": [
+        "跌破MA5",
+        "RSI6掉头向下"
+      ],
+      "detail_source": "美股短线反弹风险监控_2026-12-04.docx",
+      "detail_scope": "历史Word排名表"
+    },
+    {
+      "ticker": "LITE",
+      "date": "2026-12-04",
+      "data_date": "2026-12-04",
+      "rebound_state": "短线反弹确认",
+      "rebound_score": 5,
+      "short_risk_score": 2,
+      "risk_level": "短线反弹正常",
+      "close": 577.87,
+      "risk_sources": [
+        "跌破MA5",
+        "RSI6掉头向下"
+      ],
+      "detail_source": "美股短线反弹风险监控_2026-12-04.docx",
+      "detail_scope": "历史Word排名表"
+    },
+    {
+      "ticker": "MRVL",
+      "date": "2026-12-04",
+      "data_date": "2026-12-04",
+      "rebound_state": "短线反弹确认",
+      "rebound_score": 5,
+      "short_risk_score": 2,
+      "risk_level": "短线反弹正常",
+      "close": 151.91,
+      "risk_sources": [
+        "跌破MA5",
+        "RSI6掉头向下"
+      ],
+      "detail_source": "美股短线反弹风险监控_2026-12-04.docx",
+      "detail_scope": "历史Word排名表"
+    },
+    {
+      "ticker": "INTC",
+      "date": "2026-12-04",
+      "data_date": "2026-12-04",
+      "rebound_state": "短线反弹确认",
+      "rebound_score": 5,
+      "short_risk_score": 2,
+      "risk_level": "短线反弹正常",
+      "close": 58.51,
+      "risk_sources": [
+        "跌破MA5",
+        "RSI6掉头向下"
+      ],
+      "detail_source": "美股短线反弹风险监控_2026-12-04.docx",
+      "detail_scope": "历史Word排名表"
+    },
+    {
+      "ticker": "NVTS",
+      "date": "2026-12-04",
+      "data_date": "2026-12-04",
+      "rebound_state": "短线反弹确认",
+      "rebound_score": 5,
+      "short_risk_score": 2,
+      "risk_level": "短线反弹正常",
+      "close": 8.09,
+      "risk_sources": [
+        "跌破MA5",
+        "RSI6掉头向下"
+      ],
+      "detail_source": "美股短线反弹风险监控_2026-12-04.docx",
+      "detail_scope": "历史Word排名表"
+    },
+    {
+      "ticker": "FLY",
+      "date": "2026-12-04",
+      "data_date": "2026-12-04",
+      "rebound_state": "短线反弹确认",
+      "rebound_score": 5,
+      "short_risk_score": 2,
+      "risk_level": "短线反弹正常",
+      "close": 21.45,
+      "risk_sources": [
+        "跌破MA5",
+        "RSI6掉头向下"
+      ],
+      "detail_source": "美股短线反弹风险监控_2026-12-04.docx",
+      "detail_scope": "历史Word排名表"
+    },
+    {
+      "ticker": "CBRS",
+      "date": "2026-12-04",
+      "data_date": "2026-12-04",
+      "rebound_state": "短线反弹确认",
+      "rebound_score": 5,
+      "short_risk_score": 2,
+      "risk_level": "短线反弹正常",
+      "close": 105.36,
+      "risk_sources": [
+        "跌破MA5",
+        "RSI6掉头向下"
+      ],
+      "detail_source": "美股短线反弹风险监控_2026-12-04.docx",
+      "detail_scope": "历史Word排名表"
+    },
+    {
+      "ticker": "VST",
+      "date": "2026-12-04",
+      "data_date": "2026-12-04",
+      "rebound_state": "短线反弹确认",
+      "rebound_score": 5,
+      "short_risk_score": 2,
+      "risk_level": "短线反弹正常",
+      "close": 129.05,
+      "risk_sources": [
+        "跌破MA5",
+        "RSI6掉头向下"
+      ],
+      "detail_source": "美股短线反弹风险监控_2026-12-04.docx",
+      "detail_scope": "历史Word排名表"
+    },
+    {
+      "ticker": "VRT",
+      "date": "2026-12-04",
+      "data_date": "2026-12-04",
+      "rebound_state": "短线反弹确认",
+      "rebound_score": 5,
+      "short_risk_score": 2,
+      "risk_level": "短线反弹正常",
+      "close": 191.54,
+      "risk_sources": [
+        "跌破MA5",
+        "RSI6掉头向下"
+      ],
+      "detail_source": "美股短线反弹风险监控_2026-12-04.docx",
+      "detail_scope": "历史Word排名表"
+    },
+    {
+      "ticker": "NBIS",
+      "date": "2026-12-04",
+      "data_date": "2026-12-04",
+      "rebound_state": "短线反弹初步成立",
+      "rebound_score": 4,
+      "short_risk_score": 2,
+      "risk_level": "短线反弹正常",
+      "close": 101.65,
+      "risk_sources": [
+        "跌破MA5",
+        "RSI6掉头向下"
+      ],
+      "detail_source": "美股短线反弹风险监控_2026-12-04.docx",
+      "detail_scope": "历史Word排名表"
+    },
+    {
+      "ticker": "CRWV",
+      "date": "2026-12-04",
+      "data_date": "2026-12-04",
+      "rebound_state": "短线反弹初步成立",
+      "rebound_score": 4,
+      "short_risk_score": 2,
+      "risk_level": "短线反弹正常",
+      "close": 47.94,
+      "risk_sources": [
+        "跌破MA5",
+        "RSI6掉头向下"
+      ],
+      "detail_source": "美股短线反弹风险监控_2026-12-04.docx",
+      "detail_scope": "历史Word排名表"
+    },
+    {
+      "ticker": "POET",
+      "date": "2026-12-04",
+      "data_date": "2026-12-04",
+      "rebound_state": "短线反弹初步成立",
+      "rebound_score": 4,
+      "short_risk_score": 2,
+      "risk_level": "短线反弹正常",
+      "close": 4.3,
+      "risk_sources": [
+        "跌破MA5",
+        "RSI6掉头向下"
+      ],
+      "detail_source": "美股短线反弹风险监控_2026-12-04.docx",
+      "detail_scope": "历史Word排名表"
+    },
+    {
+      "ticker": "LUNR",
+      "date": "2026-12-04",
+      "data_date": "2026-12-04",
+      "rebound_state": "短线反弹初步成立",
+      "rebound_score": 4,
+      "short_risk_score": 2,
+      "risk_level": "短线反弹正常",
+      "close": 10.47,
+      "risk_sources": [
+        "跌破MA5",
+        "RSI6掉头向下"
+      ],
+      "detail_source": "美股短线反弹风险监控_2026-12-04.docx",
+      "detail_scope": "历史Word排名表"
+    },
+    {
+      "ticker": "ASTS",
+      "date": "2026-12-04",
+      "data_date": "2026-12-04",
+      "rebound_state": "短线反弹初步成立",
+      "rebound_score": 4,
+      "short_risk_score": 2,
+      "risk_level": "短线反弹正常",
+      "close": 27.94,
+      "risk_sources": [
+        "跌破MA5",
+        "RSI6掉头向下"
+      ],
+      "detail_source": "美股短线反弹风险监控_2026-12-04.docx",
+      "detail_scope": "历史Word排名表"
+    },
+    {
+      "ticker": "RDW",
+      "date": "2026-12-04",
+      "data_date": "2026-12-04",
+      "rebound_state": "短线反弹初步成立",
+      "rebound_score": 4,
+      "short_risk_score": 2,
+      "risk_level": "短线反弹正常",
+      "close": 6.86,
+      "risk_sources": [
+        "跌破MA5",
+        "RSI6掉头向下"
+      ],
+      "detail_source": "美股短线反弹风险监控_2026-12-04.docx",
+      "detail_scope": "历史Word排名表"
+    },
+    {
+      "ticker": "GOOG",
+      "date": "2026-12-04",
+      "data_date": "2026-12-04",
+      "rebound_state": "短线反弹初步成立",
+      "rebound_score": 4,
+      "short_risk_score": 2,
+      "risk_level": "短线反弹正常",
+      "close": 281.75,
+      "risk_sources": [
+        "跌破MA5",
+        "RSI6掉头向下"
+      ],
+      "detail_source": "美股短线反弹风险监控_2026-12-04.docx",
+      "detail_scope": "历史Word排名表"
+    },
+    {
+      "ticker": "QSI",
+      "date": "2026-12-04",
+      "data_date": "2026-12-04",
+      "rebound_state": "短线反弹初步成立",
+      "rebound_score": 4,
+      "short_risk_score": 2,
+      "risk_level": "短线反弹正常",
+      "close": 1.07,
+      "risk_sources": [
+        "近5日涨幅超过15%",
+        "RSI6掉头向下"
+      ],
+      "detail_source": "美股短线反弹风险监控_2026-12-04.docx",
+      "detail_scope": "历史Word排名表"
+    },
+    {
+      "ticker": "IREN",
+      "date": "2026-12-04",
+      "data_date": "2026-12-04",
+      "rebound_state": "短线反弹初步成立",
+      "rebound_score": 4,
+      "short_risk_score": 2,
+      "risk_level": "短线反弹正常",
+      "close": 14.48,
+      "risk_sources": [
+        "跌破MA5",
+        "RSI6掉头向下"
+      ],
+      "detail_source": "美股短线反弹风险监控_2026-12-04.docx",
+      "detail_scope": "历史Word排名表"
+    },
+    {
+      "ticker": "AXTI",
+      "date": "2026-12-04",
+      "data_date": "2026-12-04",
+      "rebound_state": "短线反弹初步成立",
+      "rebound_score": 4,
+      "short_risk_score": 2,
+      "risk_level": "短线反弹正常",
+      "close": 36.7,
+      "risk_sources": [
+        "跌破MA5",
+        "RSI6掉头向下"
+      ],
+      "detail_source": "美股短线反弹风险监控_2026-12-04.docx",
+      "detail_scope": "历史Word排名表"
+    },
+    {
+      "ticker": "META",
+      "date": "2026-12-04",
+      "data_date": "2026-12-04",
+      "rebound_state": "短线反弹初步成立",
+      "rebound_score": 4,
+      "short_risk_score": 2,
+      "risk_level": "短线反弹正常",
+      "close": 625.7,
+      "risk_sources": [
+        "跌破MA5",
+        "RSI6掉头向下"
+      ],
+      "detail_source": "美股短线反弹风险监控_2026-12-04.docx",
+      "detail_scope": "历史Word排名表"
+    },
+    {
+      "ticker": "SMCI",
+      "date": "2026-12-04",
+      "data_date": "2026-12-04",
+      "rebound_state": "短线反弹初步成立",
+      "rebound_score": 4,
+      "short_risk_score": 2,
+      "risk_level": "短线反弹正常",
+      "close": 24.53,
+      "risk_sources": [
+        "跌破MA5",
+        "RSI6掉头向下"
+      ],
+      "detail_source": "美股短线反弹风险监控_2026-12-04.docx",
+      "detail_scope": "历史Word排名表"
+    },
+    {
+      "ticker": "APLD",
+      "date": "2026-12-04",
+      "data_date": "2026-12-04",
+      "rebound_state": "短线反弹初步成立",
+      "rebound_score": 4,
+      "short_risk_score": 2,
+      "risk_level": "短线反弹正常",
+      "close": 14.49,
+      "risk_sources": [
+        "跌破MA5",
+        "RSI6掉头向下"
+      ],
+      "detail_source": "美股短线反弹风险监控_2026-12-04.docx",
+      "detail_scope": "历史Word排名表"
+    },
+    {
+      "ticker": "MANE",
+      "date": "2026-12-04",
+      "data_date": "2026-12-04",
+      "rebound_state": "短线反弹确认",
+      "rebound_score": 7,
+      "short_risk_score": 1,
+      "risk_level": "短线反弹正常",
+      "close": 134.98,
+      "risk_sources": [
+        "RSI6掉头向下"
+      ],
+      "detail_source": "美股短线反弹风险监控_2026-12-04.docx",
+      "detail_scope": "历史Word排名表"
+    },
+    {
+      "ticker": "CRSP",
+      "date": "2026-12-04",
+      "data_date": "2026-12-04",
+      "rebound_state": "短线反弹确认",
+      "rebound_score": 7,
+      "short_risk_score": 1,
+      "risk_level": "短线反弹正常",
+      "close": 46.23,
+      "risk_sources": [
+        "RSI6掉头向下"
+      ],
+      "detail_source": "美股短线反弹风险监控_2026-12-04.docx",
+      "detail_scope": "历史Word排名表"
+    },
+    {
+      "ticker": "DELL",
+      "date": "2026-12-04",
+      "data_date": "2026-12-04",
+      "rebound_state": "短线反弹确认",
+      "rebound_score": 6,
+      "short_risk_score": 1,
+      "risk_level": "短线反弹正常",
+      "close": 355.17,
+      "risk_sources": [
+        "RSI6掉头向下"
+      ],
+      "detail_source": "美股短线反弹风险监控_2026-12-04.docx",
+      "detail_scope": "历史Word排名表"
+    },
+    {
+      "ticker": "ONDS",
+      "date": "2026-12-04",
+      "data_date": "2026-12-04",
+      "rebound_state": "短线反弹确认",
+      "rebound_score": 5,
+      "short_risk_score": 1,
+      "risk_level": "短线反弹正常",
+      "close": 4.34,
+      "risk_sources": [
+        "RSI6掉头向下"
+      ],
+      "detail_source": "美股短线反弹风险监控_2026-12-04.docx",
+      "detail_scope": "历史Word排名表"
+    },
+    {
+      "ticker": "TEM",
+      "date": "2026-12-04",
+      "data_date": "2026-12-04",
+      "rebound_state": "短线反弹确认",
+      "rebound_score": 5,
+      "short_risk_score": 1,
+      "risk_level": "短线反弹正常",
+      "close": 63.09,
+      "risk_sources": [
+        "RSI6掉头向下"
+      ],
+      "detail_source": "美股短线反弹风险监控_2026-12-04.docx",
+      "detail_scope": "历史Word排名表"
+    },
+    {
+      "ticker": "GEHC",
+      "date": "2026-12-04",
+      "data_date": "2026-12-04",
+      "rebound_state": "短线反弹确认",
+      "rebound_score": 6,
+      "short_risk_score": 0,
+      "risk_level": "短线反弹正常",
+      "close": 84.09,
+      "risk_sources": [
+        "短线反弹正常，暂无明显过热衰竭信号"
+      ],
+      "detail_source": "美股短线反弹风险监控_2026-12-04.docx",
+      "detail_scope": "历史Word排名表"
+    },
+    {
+      "ticker": "RDNT",
+      "date": "2026-12-04",
+      "data_date": "2026-12-04",
+      "rebound_state": "短线反弹初步成立",
+      "rebound_score": 4,
+      "short_risk_score": 0,
+      "risk_level": "短线反弹正常",
+      "close": 72.6,
+      "risk_sources": [
+        "短线反弹正常，暂无明显过热衰竭信号"
+      ],
+      "detail_source": "美股短线反弹风险监控_2026-12-04.docx",
+      "detail_scope": "历史Word排名表"
+    },
+    {
+      "ticker": "AMD",
+      "date": "2026-12-04",
+      "data_date": "2026-12-04",
+      "rebound_state": "未形成短线反弹",
+      "rebound_score": 3,
+      "short_risk_score": 0,
+      "risk_level": "未形成短线反弹，不进入过热评分",
+      "close": 451.14,
+      "risk_sources": [
+        "未满足短线反弹过滤条件"
+      ],
+      "detail_source": "美股短线反弹风险监控_2026-12-04.docx",
+      "detail_scope": "历史Word排名表"
+    },
+    {
+      "ticker": "FORM",
+      "date": "2026-12-04",
+      "data_date": "2026-12-04",
+      "rebound_state": "未形成短线反弹",
+      "rebound_score": 3,
+      "short_risk_score": 0,
+      "risk_level": "未形成短线反弹，不进入过热评分",
+      "close": 79.83,
+      "risk_sources": [
+        "未满足短线反弹过滤条件"
+      ],
+      "detail_source": "美股短线反弹风险监控_2026-12-04.docx",
+      "detail_scope": "历史Word排名表"
+    },
+    {
+      "ticker": "MXL",
+      "date": "2026-12-04",
+      "data_date": "2026-12-04",
+      "rebound_state": "未形成短线反弹",
+      "rebound_score": 3,
+      "short_risk_score": 0,
+      "risk_level": "未形成短线反弹，不进入过热评分",
+      "close": 46.4,
+      "risk_sources": [
+        "未满足短线反弹过滤条件"
+      ],
+      "detail_source": "美股短线反弹风险监控_2026-12-04.docx",
+      "detail_scope": "历史Word排名表"
+    },
+    {
+      "ticker": "BWAY",
+      "date": "2026-12-04",
+      "data_date": "2026-12-04",
+      "rebound_state": "未形成短线反弹",
+      "rebound_score": 3,
+      "short_risk_score": 0,
+      "risk_level": "未形成短线反弹，不进入过热评分",
+      "close": 9.48,
+      "risk_sources": [
+        "未满足短线反弹过滤条件"
+      ],
+      "detail_source": "美股短线反弹风险监控_2026-12-04.docx",
+      "detail_scope": "历史Word排名表"
+    },
+    {
+      "ticker": "APP",
+      "date": "2026-12-04",
+      "data_date": "2026-12-04",
+      "rebound_state": "未形成短线反弹",
+      "rebound_score": 3,
+      "short_risk_score": 0,
+      "risk_level": "未形成短线反弹，不进入过热评分",
+      "close": 387.49,
+      "risk_sources": [
+        "未满足短线反弹过滤条件"
+      ],
+      "detail_source": "美股短线反弹风险监控_2026-12-04.docx",
+      "detail_scope": "历史Word排名表"
+    },
+    {
+      "ticker": "ISRG",
+      "date": "2026-12-04",
+      "data_date": "2026-12-04",
+      "rebound_state": "未形成短线反弹",
+      "rebound_score": 3,
+      "short_risk_score": 0,
+      "risk_level": "未形成短线反弹，不进入过热评分",
+      "close": 421.63,
+      "risk_sources": [
+        "未满足短线反弹过滤条件"
+      ],
+      "detail_source": "美股短线反弹风险监控_2026-12-04.docx",
+      "detail_scope": "历史Word排名表"
+    },
+    {
+      "ticker": "SDGR",
+      "date": "2026-12-04",
+      "data_date": "2026-12-04",
+      "rebound_state": "未形成短线反弹",
+      "rebound_score": 3,
+      "short_risk_score": 0,
+      "risk_level": "未形成短线反弹，不进入过热评分",
+      "close": 25.47,
+      "risk_sources": [
+        "未满足短线反弹过滤条件"
+      ],
+      "detail_source": "美股短线反弹风险监控_2026-12-04.docx",
+      "detail_scope": "历史Word排名表"
+    },
+    {
+      "ticker": "IOVA",
+      "date": "2026-12-04",
+      "data_date": "2026-12-04",
+      "rebound_state": "未形成短线反弹",
+      "rebound_score": 3,
+      "short_risk_score": 0,
+      "risk_level": "未形成短线反弹，不进入过热评分",
+      "close": 7.16,
+      "risk_sources": [
+        "未满足短线反弹过滤条件"
+      ],
+      "detail_source": "美股短线反弹风险监控_2026-12-04.docx",
+      "detail_scope": "历史Word排名表"
+    },
+    {
+      "ticker": "XE",
+      "date": "2026-12-04",
+      "data_date": "2026-12-04",
+      "rebound_state": "未形成短线反弹",
+      "rebound_score": 2,
+      "short_risk_score": 0,
+      "risk_level": "未形成短线反弹，不进入过热评分",
+      "close": 8.53,
+      "risk_sources": [
+        "未满足短线反弹过滤条件"
+      ],
+      "detail_source": "美股短线反弹风险监控_2026-12-04.docx",
+      "detail_scope": "历史Word排名表"
+    },
+    {
+      "ticker": "SMR",
+      "date": "2026-12-04",
+      "data_date": "2026-12-04",
+      "rebound_state": "未形成短线反弹",
+      "rebound_score": 2,
+      "short_risk_score": 0,
+      "risk_level": "未形成短线反弹，不进入过热评分",
+      "close": 3.56,
+      "risk_sources": [
+        "未满足短线反弹过滤条件"
+      ],
+      "detail_source": "美股短线反弹风险监控_2026-12-04.docx",
+      "detail_scope": "历史Word排名表"
+    },
+    {
+      "ticker": "AMZN",
+      "date": "2026-12-04",
+      "data_date": "2026-12-04",
+      "rebound_state": "未形成短线反弹",
+      "rebound_score": 2,
+      "short_risk_score": 0,
+      "risk_level": "未形成短线反弹，不进入过热评分",
+      "close": 254.52,
+      "risk_sources": [
+        "未满足短线反弹过滤条件"
+      ],
+      "detail_source": "美股短线反弹风险监控_2026-12-04.docx",
+      "detail_scope": "历史Word排名表"
+    },
+    {
+      "ticker": "AVGO",
+      "date": "2026-12-04",
+      "data_date": "2026-12-04",
+      "rebound_state": "未形成短线反弹",
+      "rebound_score": 2,
+      "short_risk_score": 0,
+      "risk_level": "未形成短线反弹，不进入过热评分",
+      "close": 317.18,
+      "risk_sources": [
+        "未满足短线反弹过滤条件"
+      ],
+      "detail_source": "美股短线反弹风险监控_2026-12-04.docx",
+      "detail_scope": "历史Word排名表"
+    },
+    {
+      "ticker": "LRCX",
+      "date": "2026-12-04",
+      "data_date": "2026-12-04",
+      "rebound_state": "未形成短线反弹",
+      "rebound_score": 2,
+      "short_risk_score": 0,
+      "risk_level": "未形成短线反弹，不进入过热评分",
+      "close": 196.5,
+      "risk_sources": [
+        "未满足短线反弹过滤条件"
+      ],
+      "detail_source": "美股短线反弹风险监控_2026-12-04.docx",
+      "detail_scope": "历史Word排名表"
+    },
+    {
+      "ticker": "TWST",
+      "date": "2026-12-04",
+      "data_date": "2026-12-04",
+      "rebound_state": "未形成短线反弹",
+      "rebound_score": 2,
+      "short_risk_score": 0,
+      "risk_level": "未形成短线反弹，不进入过热评分",
+      "close": 110.08,
+      "risk_sources": [
+        "未满足短线反弹过滤条件"
+      ],
+      "detail_source": "美股短线反弹风险监控_2026-12-04.docx",
+      "detail_scope": "历史Word排名表"
+    },
+    {
+      "ticker": "CORZ",
+      "date": "2026-12-04",
+      "data_date": "2026-12-04",
+      "rebound_state": "未形成短线反弹",
+      "rebound_score": 2,
+      "short_risk_score": 0,
+      "risk_level": "未形成短线反弹，不进入过热评分",
+      "close": 11.71,
+      "risk_sources": [
+        "未满足短线反弹过滤条件"
+      ],
+      "detail_source": "美股短线反弹风险监控_2026-12-04.docx",
+      "detail_scope": "历史Word排名表"
+    },
+    {
+      "ticker": "ARM",
+      "date": "2026-12-04",
+      "data_date": "2026-12-04",
+      "rebound_state": "未形成短线反弹",
+      "rebound_score": 1,
+      "short_risk_score": 0,
+      "risk_level": "未形成短线反弹，不进入过热评分",
+      "close": 161.39,
+      "risk_sources": [
+        "未满足短线反弹过滤条件"
+      ],
+      "detail_source": "美股短线反弹风险监控_2026-12-04.docx",
+      "detail_scope": "历史Word排名表"
+    },
+    {
+      "ticker": "ALAB",
+      "date": "2026-12-04",
+      "data_date": "2026-12-04",
+      "rebound_state": "未形成短线反弹",
+      "rebound_score": 1,
+      "short_risk_score": 0,
+      "risk_level": "未形成短线反弹，不进入过热评分",
+      "close": 201.43,
+      "risk_sources": [
+        "未满足短线反弹过滤条件"
+      ],
+      "detail_source": "美股短线反弹风险监控_2026-12-04.docx",
+      "detail_scope": "历史Word排名表"
+    },
+    {
+      "ticker": "OKLO",
+      "date": "2026-12-04",
+      "data_date": "2026-12-04",
+      "rebound_state": "未形成短线反弹",
+      "rebound_score": 1,
+      "short_risk_score": 0,
+      "risk_level": "未形成短线反弹，不进入过热评分",
+      "close": 19.76,
+      "risk_sources": [
+        "未满足短线反弹过滤条件"
+      ],
+      "detail_source": "美股短线反弹风险监控_2026-12-04.docx",
+      "detail_scope": "历史Word排名表"
+    },
+    {
+      "ticker": "NVDA",
+      "date": "2026-12-04",
+      "data_date": "2026-12-04",
+      "rebound_state": "未形成短线反弹",
+      "rebound_score": 1,
+      "short_risk_score": 0,
+      "risk_level": "未形成短线反弹，不进入过热评分",
+      "close": 138.81,
+      "risk_sources": [
+        "未满足短线反弹过滤条件"
+      ],
+      "detail_source": "美股短线反弹风险监控_2026-12-04.docx",
+      "detail_scope": "历史Word排名表"
+    },
+    {
+      "ticker": "SIVEF",
+      "date": "2026-12-04",
+      "data_date": "2026-12-04",
+      "rebound_state": "未形成短线反弹",
+      "rebound_score": 1,
+      "short_risk_score": 0,
+      "risk_level": "未形成短线反弹，不进入过热评分",
+      "close": 1.21,
+      "risk_sources": [
+        "未满足短线反弹过滤条件"
+      ],
+      "detail_source": "美股短线反弹风险监控_2026-12-04.docx",
+      "detail_scope": "历史Word排名表"
+    },
+    {
+      "ticker": "AAOI",
+      "date": "2026-12-04",
+      "data_date": "2026-12-04",
+      "rebound_state": "未形成短线反弹",
+      "rebound_score": 1,
+      "short_risk_score": 0,
+      "risk_level": "未形成短线反弹，不进入过热评分",
+      "close": 39.25,
+      "risk_sources": [
+        "未满足短线反弹过滤条件"
+      ],
+      "detail_source": "美股短线反弹风险监控_2026-12-04.docx",
+      "detail_scope": "历史Word排名表"
+    },
+    {
+      "ticker": "SPCX",
+      "date": "2026-12-04",
+      "data_date": "2026-12-04",
+      "rebound_state": "未形成短线反弹",
+      "rebound_score": 1,
+      "short_risk_score": 0,
+      "risk_level": "未形成短线反弹，不进入过热评分",
+      "close": 132.01,
+      "risk_sources": [
+        "未满足短线反弹过滤条件"
+      ],
+      "detail_source": "美股短线反弹风险监控_2026-12-04.docx",
+      "detail_scope": "历史Word排名表"
+    },
+    {
+      "ticker": "QCOM",
+      "date": "2026-12-04",
+      "data_date": "2026-12-04",
+      "rebound_state": "未形成短线反弹",
+      "rebound_score": 1,
+      "short_risk_score": 0,
+      "risk_level": "未形成短线反弹，不进入过热评分",
+      "close": 161.97,
+      "risk_sources": [
+        "未满足短线反弹过滤条件"
+      ],
+      "detail_source": "美股短线反弹风险监控_2026-12-04.docx",
+      "detail_scope": "历史Word排名表"
+    },
+    {
+      "ticker": "VELO",
+      "date": "2026-12-04",
+      "data_date": "2026-12-04",
+      "rebound_state": "未形成短线反弹",
+      "rebound_score": 1,
+      "short_risk_score": 0,
+      "risk_level": "未形成短线反弹，不进入过热评分",
+      "close": 3.26,
+      "risk_sources": [
+        "未满足短线反弹过滤条件"
+      ],
+      "detail_source": "美股短线反弹风险监控_2026-12-04.docx",
+      "detail_scope": "历史Word排名表"
+    },
+    {
+      "ticker": "AMAT",
+      "date": "2026-12-04",
+      "data_date": "2026-12-04",
+      "rebound_state": "未形成短线反弹",
+      "rebound_score": 1,
+      "short_risk_score": 0,
+      "risk_level": "未形成短线反弹，不进入过热评分",
+      "close": 321.6,
+      "risk_sources": [
+        "未满足短线反弹过滤条件"
+      ],
+      "detail_source": "美股短线反弹风险监控_2026-12-04.docx",
+      "detail_scope": "历史Word排名表"
+    },
+    {
+      "ticker": "AMKR",
+      "date": "2026-12-04",
+      "data_date": "2026-12-04",
+      "rebound_state": "未形成短线反弹",
+      "rebound_score": 1,
+      "short_risk_score": 0,
+      "risk_level": "未形成短线反弹，不进入过热评分",
+      "close": 33.31,
+      "risk_sources": [
+        "未满足短线反弹过滤条件"
+      ],
+      "detail_source": "美股短线反弹风险监控_2026-12-04.docx",
+      "detail_scope": "历史Word排名表"
+    },
+    {
+      "ticker": "NNE",
+      "date": "2026-12-04",
+      "data_date": "2026-12-04",
+      "rebound_state": "未形成短线反弹",
+      "rebound_score": 1,
+      "short_risk_score": 0,
+      "risk_level": "未形成短线反弹，不进入过热评分",
+      "close": 8.57,
+      "risk_sources": [
+        "未满足短线反弹过滤条件"
+      ],
+      "detail_source": "美股短线反弹风险监控_2026-12-04.docx",
+      "detail_scope": "历史Word排名表"
+    },
+    {
+      "ticker": "ORCL",
+      "date": "2026-12-04",
+      "data_date": "2026-12-04",
+      "rebound_state": "未形成短线反弹",
+      "rebound_score": 0,
+      "short_risk_score": 0,
+      "risk_level": "未形成短线反弹，不进入过热评分",
+      "close": 97.52,
+      "risk_sources": [
+        "未满足短线反弹过滤条件"
+      ],
+      "detail_source": "美股短线反弹风险监控_2026-12-04.docx",
+      "detail_scope": "历史Word排名表"
+    },
+    {
+      "ticker": "CRCL",
+      "date": "2026-12-04",
+      "data_date": "2026-12-04",
+      "rebound_state": "未形成短线反弹",
+      "rebound_score": 0,
+      "short_risk_score": 0,
+      "risk_level": "未形成短线反弹，不进入过热评分",
+      "close": 44.7,
+      "risk_sources": [
+        "未满足短线反弹过滤条件"
+      ],
+      "detail_source": "美股短线反弹风险监控_2026-12-04.docx",
+      "detail_scope": "历史Word排名表"
+    },
+    {
+      "ticker": "COIN",
+      "date": "2026-12-04",
+      "data_date": "2026-12-04",
+      "rebound_state": "未形成短线反弹",
+      "rebound_score": 0,
+      "short_risk_score": 0,
+      "risk_level": "未形成短线反弹，不进入过热评分",
+      "close": 91.32,
+      "risk_sources": [
+        "未满足短线反弹过滤条件"
+      ],
+      "detail_source": "美股短线反弹风险监控_2026-12-04.docx",
+      "detail_scope": "历史Word排名表"
+    },
+    {
+      "ticker": "MSFT",
+      "date": "2026-12-04",
+      "data_date": "2026-12-04",
+      "rebound_state": "未形成短线反弹",
+      "rebound_score": 0,
+      "short_risk_score": 0,
+      "risk_level": "未形成短线反弹，不进入过热评分",
+      "close": 450.0,
+      "risk_sources": [
+        "未满足短线反弹过滤条件"
+      ],
+      "detail_source": "美股短线反弹风险监控_2026-12-04.docx",
+      "detail_scope": "历史Word排名表"
+    },
+    {
+      "ticker": "IBRX",
+      "date": "2026-12-04",
+      "data_date": "2026-12-04",
+      "rebound_state": "未形成短线反弹",
+      "rebound_score": 0,
+      "short_risk_score": 0,
+      "risk_level": "未形成短线反弹，不进入过热评分",
+      "close": 5.38,
+      "risk_sources": [
+        "未满足短线反弹过滤条件"
+      ],
+      "detail_source": "美股短线反弹风险监控_2026-12-04.docx",
+      "detail_scope": "历史Word排名表"
+    },
+    {
+      "ticker": "MSTR",
+      "date": "2026-12-04",
+      "data_date": "2026-12-04",
+      "rebound_state": "未形成短线反弹",
+      "rebound_score": 0,
+      "short_risk_score": 0,
+      "risk_level": "未形成短线反弹，不进入过热评分",
+      "close": 64.4,
+      "risk_sources": [
+        "未满足短线反弹过滤条件"
+      ],
+      "detail_source": "美股短线反弹风险监控_2026-12-04.docx",
+      "detail_scope": "历史Word排名表"
+    },
+    {
+      "ticker": "BMNR",
+      "date": "2026-12-04",
+      "data_date": "2026-12-04",
+      "rebound_state": "未形成短线反弹",
+      "rebound_score": 0,
+      "short_risk_score": 0,
+      "risk_level": "未形成短线反弹，不进入过热评分",
+      "close": 12.27,
+      "risk_sources": [
+        "未满足短线反弹过滤条件"
+      ],
+      "detail_source": "美股短线反弹风险监控_2026-12-04.docx",
+      "detail_scope": "历史Word排名表"
+    }
+  ],
+  "history": [
+    {
+      "ticker": "IBM",
+      "date": "2026-12-04",
+      "data_date": "2026-12-04",
+      "rebound_state": "短线反弹确认",
+      "rebound_score": 7,
+      "short_risk_score": 7,
+      "risk_level": "短线过热，容易回踩",
+      "close": 270.61,
+      "risk_sources": [
+        "偏离MA20超过8%",
+        "RSI6大于75",
+        "RSI12大于65",
+        "J线大于100"
+      ],
+      "detail_source": "美股短线反弹风险监控_2026-12-04.docx",
+      "detail_scope": "历史Word排名表"
+    },
+    {
+      "ticker": "ERAS",
+      "date": "2026-12-04",
+      "data_date": "2026-12-04",
+      "rebound_state": "短线反弹确认",
+      "rebound_score": 7,
+      "short_risk_score": 8,
+      "risk_level": "高位反弹衰竭风险",
+      "close": 19.1,
+      "risk_sources": [
+        "偏离MA20超过15%",
+        "RSI6大于85",
+        "RSI12大于65",
+        "KDJ处于高位"
+      ],
+      "detail_source": "美股短线反弹风险监控_2026-12-04.docx",
+      "detail_scope": "历史Word排名表"
+    },
+    {
+      "ticker": "BE",
+      "date": "2026-12-04",
+      "data_date": "2026-12-04",
+      "rebound_state": "短线反弹确认",
+      "rebound_score": 6,
+      "short_risk_score": 8,
+      "risk_level": "高位反弹衰竭风险",
+      "close": 215.51,
+      "risk_sources": [
+        "偏离MA20超过15%",
+        "J线大于100",
+        "近5日涨幅超过25%",
+        "跌破MA5"
+      ],
+      "detail_source": "美股短线反弹风险监控_2026-12-04.docx",
+      "detail_scope": "历史Word排名表"
+    },
+    {
+      "ticker": "SHAZ",
+      "date": "2026-12-03",
+      "data_date": "2026-12-03",
+      "rebound_state": "短线反弹确认",
+      "rebound_score": 7,
+      "short_risk_score": 8,
+      "risk_level": "高位反弹衰竭风险",
+      "close": 26.7,
+      "risk_sources": [
+        "偏离MA20超过15%",
+        "J线大于100",
+        "近5日涨幅超过25%",
+        "放量冲高后缩量"
+      ],
+      "detail_source": "美股短线反弹风险监控_2026-12-03.docx",
+      "detail_scope": "历史Word排名表"
+    },
+    {
+      "ticker": "RGTI",
+      "date": "2026-12-03",
+      "data_date": "2026-12-03",
+      "rebound_state": "短线反弹确认",
+      "rebound_score": 7,
+      "short_risk_score": 7,
+      "risk_level": "短线过热，容易回踩",
+      "close": 12.03,
+      "risk_sources": [
+        "偏离MA20超过15%",
+        "RSI6大于75",
+        "J线大于100",
+        "近5日涨幅超过25%"
+      ],
+      "detail_source": "美股短线反弹风险监控_2026-12-03.docx",
+      "detail_scope": "历史Word排名表"
+    },
+    {
+      "ticker": "QBTS",
+      "date": "2026-12-03",
+      "data_date": "2026-12-03",
+      "rebound_state": "短线反弹确认",
+      "rebound_score": 7,
+      "short_risk_score": 7,
+      "risk_level": "短线过热，容易回踩",
+      "close": 10.64,
+      "risk_sources": [
+        "偏离MA20超过15%",
+        "RSI6大于75",
+        "J线大于100",
+        "近5日涨幅超过25%"
+      ],
+      "detail_source": "美股短线反弹风险监控_2026-12-03.docx",
+      "detail_scope": "历史Word排名表"
+    },
+    {
+      "ticker": "IONQ",
+      "date": "2026-12-03",
+      "data_date": "2026-12-03",
+      "rebound_state": "短线反弹确认",
+      "rebound_score": 7,
+      "short_risk_score": 7,
+      "risk_level": "短线过热，容易回踩",
+      "close": 34.64,
+      "risk_sources": [
+        "偏离MA20超过15%",
+        "RSI6大于75",
+        "J线大于100",
+        "近5日涨幅超过25%"
+      ],
+      "detail_source": "美股短线反弹风险监控_2026-12-03.docx",
+      "detail_scope": "历史Word排名表"
+    },
+    {
+      "ticker": "ERAS",
+      "date": "2026-12-03",
+      "data_date": "2026-12-03",
+      "rebound_state": "短线反弹确认",
+      "rebound_score": 7,
+      "short_risk_score": 8,
+      "risk_level": "高位反弹衰竭风险",
+      "close": 18.71,
+      "risk_sources": [
+        "偏离MA20超过15%",
+        "RSI6大于75",
+        "RSI12大于65",
+        "KDJ处于高位"
+      ],
+      "detail_source": "美股短线反弹风险监控_2026-12-03.docx",
+      "detail_scope": "历史Word排名表"
+    },
+    {
+      "ticker": "CBRS",
+      "date": "2026-12-03",
+      "data_date": "2026-12-03",
+      "rebound_state": "短线反弹确认",
+      "rebound_score": 7,
+      "short_risk_score": 8,
+      "risk_level": "高位反弹衰竭风险",
+      "close": 128.03,
+      "risk_sources": [
+        "偏离MA20超过15%",
+        "RSI6大于75",
+        "J线大于100",
+        "近5日涨幅超过25%"
+      ],
+      "detail_source": "美股短线反弹风险监控_2026-12-03.docx",
+      "detail_scope": "历史Word排名表"
+    },
+    {
+      "ticker": "BE",
+      "date": "2026-12-03",
+      "data_date": "2026-12-03",
+      "rebound_state": "短线反弹确认",
+      "rebound_score": 7,
+      "short_risk_score": 7,
+      "risk_level": "短线过热，容易回踩",
+      "close": 227.18,
+      "risk_sources": [
+        "偏离MA20超过15%",
+        "J线大于100",
+        "近5日涨幅超过25%",
+        "放量冲高后缩量"
+      ],
+      "detail_source": "美股短线反弹风险监控_2026-12-03.docx",
+      "detail_scope": "历史Word排名表"
+    },
+    {
+      "ticker": "BB",
+      "date": "2026-12-03",
+      "data_date": "2026-12-03",
+      "rebound_state": "短线反弹确认",
+      "rebound_score": 7,
+      "short_risk_score": 8,
+      "risk_level": "高位反弹衰竭风险",
+      "close": 10.83,
+      "risk_sources": [
+        "偏离MA20超过15%",
+        "RSI6大于75",
+        "RSI12大于65",
+        "J线大于100"
+      ],
+      "detail_source": "美股短线反弹风险监控_2026-12-03.docx",
+      "detail_scope": "历史Word排名表"
+    },
+    {
+      "ticker": "SHAZ",
+      "date": "2026-12-02",
+      "data_date": "2026-12-02",
+      "rebound_state": "短线反弹确认",
+      "rebound_score": 7,
+      "short_risk_score": 7,
+      "risk_level": "短线过热，容易回踩",
+      "close": 27.12,
+      "risk_sources": [
+        "偏离MA20超过15%",
+        "J线大于100",
+        "近5日涨幅超过25%",
+        "放量冲高后缩量"
+      ],
+      "detail_source": "美股短线反弹风险监控_2026-12-02.docx",
+      "detail_scope": "历史Word排名表"
+    },
+    {
+      "ticker": "OPTX",
+      "date": "2026-12-02",
+      "data_date": "2026-12-02",
+      "rebound_state": "短线反弹确认",
+      "rebound_score": 7,
+      "short_risk_score": 8,
+      "risk_level": "高位反弹衰竭风险",
+      "close": 9.23,
+      "risk_sources": [
+        "偏离MA20超过15%",
+        "RSI6大于75",
+        "RSI12大于65",
+        "J线大于100"
+      ],
+      "detail_source": "美股短线反弹风险监控_2026-12-02.docx",
+      "detail_scope": "历史Word排名表"
+    },
+    {
+      "ticker": "FLNC",
+      "date": "2026-12-02",
+      "data_date": "2026-12-02",
+      "rebound_state": "短线反弹确认",
+      "rebound_score": 7,
+      "short_risk_score": 8,
+      "risk_level": "高位反弹衰竭风险",
+      "close": 5.86,
+      "risk_sources": [
+        "偏离MA20超过15%",
+        "RSI6大于75",
+        "J线大于100",
+        "近5日涨幅超过25%"
+      ],
+      "detail_source": "美股短线反弹风险监控_2026-12-02.docx",
+      "detail_scope": "历史Word排名表"
+    },
+    {
+      "ticker": "ERAS",
+      "date": "2026-12-02",
+      "data_date": "2026-12-02",
+      "rebound_state": "短线反弹确认",
+      "rebound_score": 7,
+      "short_risk_score": 7,
+      "risk_level": "短线过热，容易回踩",
+      "close": 18.37,
+      "risk_sources": [
+        "偏离MA20超过15%",
+        "RSI6大于75",
+        "RSI12大于65",
+        "J线大于100"
+      ],
+      "detail_source": "美股短线反弹风险监控_2026-12-02.docx",
+      "detail_scope": "历史Word排名表"
+    },
+    {
+      "ticker": "COHR",
+      "date": "2026-12-02",
+      "data_date": "2026-12-02",
+      "rebound_state": "短线反弹确认",
+      "rebound_score": 7,
+      "short_risk_score": 7,
+      "risk_level": "短线过热，容易回踩",
+      "close": 260.64,
+      "risk_sources": [
+        "偏离MA20超过15%",
+        "J线大于100",
+        "近5日涨幅超过25%",
+        "RSI6掉头向下"
+      ],
+      "detail_source": "美股短线反弹风险监控_2026-12-02.docx",
+      "detail_scope": "历史Word排名表"
+    },
+    {
+      "ticker": "BE",
+      "date": "2026-12-02",
+      "data_date": "2026-12-02",
+      "rebound_state": "短线反弹确认",
+      "rebound_score": 7,
+      "short_risk_score": 8,
+      "risk_level": "高位反弹衰竭风险",
+      "close": 225.79,
+      "risk_sources": [
+        "偏离MA20超过15%",
+        "J线大于100",
+        "近5日涨幅超过25%",
+        "放量冲高后缩量"
+      ],
+      "detail_source": "美股短线反弹风险监控_2026-12-02.docx",
+      "detail_scope": "历史Word排名表"
+    },
+    {
+      "ticker": "BB",
+      "date": "2026-12-02",
+      "data_date": "2026-12-02",
+      "rebound_state": "短线反弹确认",
+      "rebound_score": 7,
+      "short_risk_score": 8,
+      "risk_level": "高位反弹衰竭风险",
+      "close": 10.63,
+      "risk_sources": [
+        "偏离MA20超过15%",
+        "RSI6大于75",
+        "RSI12大于65",
+        "J线大于100"
+      ],
+      "detail_source": "美股短线反弹风险监控_2026-12-02.docx",
+      "detail_scope": "历史Word排名表"
+    },
+    {
+      "ticker": "FLNC",
+      "date": "2026-12-01",
+      "data_date": "2026-12-01",
+      "rebound_state": "短线反弹确认",
+      "rebound_score": 7,
+      "short_risk_score": 7,
+      "risk_level": "短线过热，容易回踩",
+      "close": 5.84,
+      "risk_sources": [
+        "偏离MA20超过15%",
+        "RSI6大于75",
+        "J线大于100",
+        "近5日涨幅超过25%"
+      ],
+      "detail_source": "美股短线反弹风险监控_2026-12-01.docx",
+      "detail_scope": "历史Word排名表"
+    },
+    {
+      "ticker": "ERAS",
+      "date": "2026-12-01",
+      "data_date": "2026-12-01",
+      "rebound_state": "短线反弹确认",
+      "rebound_score": 7,
+      "short_risk_score": 8,
+      "risk_level": "高位反弹衰竭风险",
+      "close": 17.63,
+      "risk_sources": [
+        "偏离MA20超过15%",
+        "RSI6大于75",
+        "RSI12大于65",
+        "J线大于100"
+      ],
+      "detail_source": "美股短线反弹风险监控_2026-12-01.docx",
+      "detail_scope": "历史Word排名表"
+    },
+    {
+      "ticker": "BE",
+      "date": "2026-12-01",
+      "data_date": "2026-12-01",
+      "rebound_state": "短线反弹确认",
+      "rebound_score": 7,
+      "short_risk_score": 7,
+      "risk_level": "短线过热，容易回踩",
+      "close": 227.22,
+      "risk_sources": [
+        "偏离MA20超过15%",
+        "RSI6大于75",
+        "J线大于100",
+        "近5日涨幅超过25%"
+      ],
+      "detail_source": "美股短线反弹风险监控_2026-12-01.docx",
+      "detail_scope": "历史Word排名表"
+    },
+    {
+      "ticker": "APP",
+      "date": "2026-11-18",
+      "data_date": "2026-11-18",
+      "rebound_state": "短线反弹初步成立",
+      "rebound_score": 4,
+      "short_risk_score": 7,
+      "risk_level": "短线过热，容易回踩",
+      "close": 390.91,
+      "risk_sources": [
+        "偏离MA20超过15%",
+        "RSI12大于65",
+        "跌破MA5",
+        "RSI6掉头向下"
+      ],
+      "detail_source": "美股短线反弹风险监控_2026-11-18.docx",
+      "detail_scope": "历史Word排名表"
+    },
+    {
+      "ticker": "APP",
+      "date": "2026-11-16",
+      "data_date": "2026-11-16",
+      "rebound_state": "短线反弹确认",
+      "rebound_score": 7,
+      "short_risk_score": 7,
+      "risk_level": "短线过热，容易回踩",
+      "close": 415.22,
+      "risk_sources": [
+        "偏离MA20超过15%",
+        "RSI6大于75",
+        "RSI12大于65",
+        "KDJ处于高位"
+      ],
+      "detail_source": "美股短线反弹风险监控_2026-11-16.docx",
+      "detail_scope": "历史Word排名表"
+    },
+    {
+      "ticker": "FLY",
+      "date": "2026-11-13",
+      "data_date": "2026-11-13",
+      "rebound_state": "短线反弹确认",
+      "rebound_score": 7,
+      "short_risk_score": 7,
+      "risk_level": "短线过热，容易回踩",
+      "close": 25.21,
+      "risk_sources": [
+        "偏离MA20超过15%",
+        "J线大于100",
+        "近5日涨幅超过15%",
+        "放量冲高后缩量"
+      ],
+      "detail_source": "美股短线反弹风险监控_2026-11-13.docx",
+      "detail_scope": "历史Word排名表"
+    },
+    {
+      "ticker": "FLY",
+      "date": "2026-11-12",
+      "data_date": "2026-11-12",
+      "rebound_state": "短线反弹确认",
+      "rebound_score": 7,
+      "short_risk_score": 8,
+      "risk_level": "高位反弹衰竭风险",
+      "close": 25.31,
+      "risk_sources": [
+        "偏离MA20超过15%",
+        "J线大于100",
+        "近5日涨幅超过25%",
+        "放量冲高后缩量"
+      ],
+      "detail_source": "美股短线反弹风险监控_2026-11-12.docx",
+      "detail_scope": "历史Word排名表"
+    },
+    {
+      "ticker": "FLY",
+      "date": "2026-11-11",
+      "data_date": "2026-11-11",
+      "rebound_state": "短线反弹确认",
+      "rebound_score": 7,
+      "short_risk_score": 8,
+      "risk_level": "高位反弹衰竭风险",
+      "close": 26.61,
+      "risk_sources": [
+        "偏离MA20超过15%",
+        "RSI6大于75",
+        "RSI12大于65",
+        "J线大于100"
+      ],
+      "detail_source": "美股短线反弹风险监控_2026-11-11.docx",
+      "detail_scope": "历史Word排名表"
+    },
+    {
+      "ticker": "FLY",
+      "date": "2026-11-10",
+      "data_date": "2026-11-10",
+      "rebound_state": "短线反弹确认",
+      "rebound_score": 7,
+      "short_risk_score": 8,
+      "risk_level": "高位反弹衰竭风险",
+      "close": 23.7,
+      "risk_sources": [
+        "偏离MA20超过15%",
+        "J线大于100",
+        "近5日涨幅超过25%",
+        "放量冲高后缩量"
+      ],
+      "detail_source": "美股短线反弹风险监控_2026-11-10.docx",
+      "detail_scope": "历史Word排名表"
+    },
+    {
+      "ticker": "FLY",
+      "date": "2026-11-09",
+      "data_date": "2026-11-09",
+      "rebound_state": "短线反弹确认",
+      "rebound_score": 7,
+      "short_risk_score": 7,
+      "risk_level": "短线过热，容易回踩",
+      "close": 24.31,
+      "risk_sources": [
+        "偏离MA20超过15%",
+        "RSI6大于75",
+        "RSI12大于65",
+        "近5日涨幅超过25%"
+      ],
+      "detail_source": "美股短线反弹风险监控_2026-11-09.docx",
+      "detail_scope": "历史Word排名表"
+    },
+    {
+      "ticker": "OPTX",
+      "date": "2026-10-06",
+      "data_date": "2026-10-06",
+      "rebound_state": "短线反弹确认",
+      "rebound_score": 7,
+      "short_risk_score": 9,
+      "risk_level": "高位反弹衰竭风险",
+      "close": 9.82,
+      "risk_sources": [
+        "偏离MA20超过15%",
+        "RSI6大于75",
+        "RSI12大于65",
+        "J线大于100"
+      ],
+      "detail_source": "美股短线反弹风险监控_2026-10-06.docx",
+      "detail_scope": "历史Word排名表"
+    },
+    {
+      "ticker": "AAOI",
+      "date": "2026-10-06",
+      "data_date": "2026-10-06",
+      "rebound_state": "短线反弹确认",
+      "rebound_score": 7,
+      "short_risk_score": 9,
+      "risk_level": "高位反弹衰竭风险",
+      "close": 130.16,
+      "risk_sources": [
+        "偏离MA20超过15%",
+        "RSI6大于85",
+        "RSI12大于65",
+        "J线大于100"
+      ],
+      "detail_source": "美股短线反弹风险监控_2026-10-06.docx",
+      "detail_scope": "历史Word排名表"
+    },
+    {
+      "ticker": "OPTX",
+      "date": "2026-10-05",
+      "data_date": "2026-10-05",
+      "rebound_state": "短线反弹确认",
+      "rebound_score": 7,
+      "short_risk_score": 8,
+      "risk_level": "高位反弹衰竭风险",
+      "close": 9.8,
+      "risk_sources": [
+        "偏离MA20超过15%",
+        "RSI6大于75",
+        "RSI12大于65",
+        "J线大于100"
+      ],
+      "detail_source": "美股短线反弹风险监控_2026-10-05.docx",
+      "detail_scope": "历史Word排名表"
+    },
+    {
+      "ticker": "AAOI",
+      "date": "2026-10-05",
+      "data_date": "2026-10-05",
+      "rebound_state": "短线反弹确认",
+      "rebound_score": 7,
+      "short_risk_score": 7,
+      "risk_level": "短线过热，容易回踩",
+      "close": 121.57,
+      "risk_sources": [
+        "偏离MA20超过15%",
+        "RSI6大于75",
+        "J线大于100",
+        "近5日涨幅超过25%"
+      ],
+      "detail_source": "美股短线反弹风险监控_2026-10-05.docx",
+      "detail_scope": "历史Word排名表"
+    },
+    {
+      "ticker": "OPTX",
+      "date": "2026-10-02",
+      "data_date": "2026-10-02",
+      "rebound_state": "短线反弹确认",
+      "rebound_score": 7,
+      "short_risk_score": 7,
+      "risk_level": "短线过热，容易回踩",
+      "close": 9.14,
+      "risk_sources": [
+        "偏离MA20超过15%",
+        "RSI6大于75",
+        "RSI12大于65",
+        "J线大于100"
+      ],
+      "detail_source": "美股短线反弹风险监控_2026-10-02.docx",
+      "detail_scope": "历史Word排名表"
+    },
+    {
+      "ticker": "CRCL",
+      "date": "2026-08-26",
+      "data_date": "2026-08-26",
+      "rebound_state": "短线反弹确认",
+      "rebound_score": 7,
+      "short_risk_score": 7,
+      "risk_level": "短线过热，容易回踩",
+      "close": 89.91,
+      "risk_sources": [
+        "偏离MA20超过15%",
+        "RSI6大于75",
+        "RSI12大于65",
+        "KDJ处于高位"
+      ],
+      "detail_source": "美股短线反弹风险监控_2026-08-26.docx",
+      "detail_scope": "历史Word排名表"
+    },
+    {
+      "ticker": "CRCL",
+      "date": "2026-08-25",
+      "data_date": "2026-08-25",
+      "rebound_state": "短线反弹确认",
+      "rebound_score": 7,
+      "short_risk_score": 10,
+      "risk_level": "高位反弹衰竭风险",
+      "close": 92.02,
+      "risk_sources": [
+        "偏离MA20超过15%",
+        "RSI6大于85",
+        "RSI12大于75",
+        "KDJ处于高位"
+      ],
+      "detail_source": "美股短线反弹风险监控_2026-08-25.docx",
+      "detail_scope": "历史Word排名表"
+    },
+    {
+      "ticker": "CRCL",
+      "date": "2026-08-24",
+      "data_date": "2026-08-24",
+      "rebound_state": "短线反弹确认",
+      "rebound_score": 7,
+      "short_risk_score": 10,
+      "risk_level": "高位反弹衰竭风险",
+      "close": 87.72,
+      "risk_sources": [
+        "偏离MA20超过15%",
+        "RSI6大于75",
+        "RSI12大于65",
+        "KDJ处于高位"
+      ],
+      "detail_source": "美股短线反弹风险监控_2026-08-24.docx",
+      "detail_scope": "历史Word排名表"
+    }
+  ]
+}

@@ -41,7 +41,6 @@ MODULES = [
         label="短线风险",
         folder=BASE_DIR / "drop" / "short-risk",
         trigger_file=BASE_DIR / "drop" / "short-risk" / "RISK.txt",
-        report_patterns=("美股短线反弹风险监控_*.docx",),
     ),
 ]
 
@@ -99,6 +98,15 @@ def load_run_status() -> dict:
 @st.cache_data(ttl=60)
 def load_trigger_records() -> pd.DataFrame:
     rows: list[dict] = []
+    details = {}
+    details_path = BASE_DIR / 'drop' / 'short-risk' / 'signals.json'
+    if details_path.exists():
+        try:
+            payload = json.loads(details_path.read_text(encoding='utf-8'))
+            for item in payload.get('history', []):
+                details[(str(item.get('data_date')), str(item.get('ticker')).upper())] = item
+        except (OSError,ValueError,TypeError):
+            pass
     for module in MODULES:
         if not module.trigger_file:
             continue
@@ -111,6 +119,12 @@ def load_trigger_records() -> pd.DataFrame:
             trigger_date = parse_date(parts[0])
             symbol, count = clean_symbol(parts[1])
             detail = " ".join(parts[2:]).strip() if len(parts) > 2 else ""
+            matched = details.get((str(trigger_date),symbol), {})
+            if matched.get('short_risk_score') is not None:
+                detail = f"{matched['short_risk_score']}分"
+            risks = matched.get('risk_sources') or []
+            if isinstance(risks,str):
+                risks = [risks]
             rows.append(
                 {
                     "模块": module.label,
@@ -119,11 +133,13 @@ def load_trigger_records() -> pd.DataFrame:
                     "触发次数": count,
                     "信号/评分": detail,
                     "原始记录": line,
+                    "风险等级": matched.get('risk_level') or '历史明细未记录',
+                    "主要风险": '；'.join(risks) if risks else '历史明细未记录',
                     "来源文件": str(module.trigger_file),
                 }
             )
     if not rows:
-        return pd.DataFrame(columns=["模块", "日期", "股票", "触发次数", "信号/评分", "原始记录", "来源文件"])
+        return pd.DataFrame(columns=["模块", "日期", "股票", "触发次数", "信号/评分", "风险等级", "主要风险", "原始记录", "来源文件"])
     df = pd.DataFrame(rows)
     df["日期"] = pd.to_datetime(df["日期"], errors="coerce")
     return df.sort_values(["日期", "模块", "股票"], ascending=[False, True, True]).reset_index(drop=True)
@@ -217,8 +233,10 @@ def render_trigger_section(triggers: pd.DataFrame) -> None:
     if isinstance(chosen, tuple) and len(chosen) == 2:
         start, end = pd.to_datetime(chosen[0]), pd.to_datetime(chosen[1])
         triggers = triggers[(triggers["日期"] >= start) & (triggers["日期"] <= end)]
-    display_columns = ["日期", "模块", "股票", "触发次数", "信号/评分", "原始记录"]
-    st.dataframe(triggers[display_columns], use_container_width=True, hide_index=True)
+    display_columns = ["日期", "股票", "触发次数", "信号/评分", "风险等级", "主要风险"]
+    st.dataframe(triggers[display_columns], width='stretch', hide_index=True,
+                 column_config={'风险等级':st.column_config.TextColumn(width='medium'),
+                                '主要风险':st.column_config.TextColumn(width='large')})
 
 
 def render_super_trend(path=None, label="super-trend") -> None:
@@ -420,11 +438,9 @@ def render_reports_section(reports: pd.DataFrame) -> None:
 def render_single_module_page(module_label: str, triggers: pd.DataFrame, reports: pd.DataFrame) -> None:
     st.header(module_label)
     module_triggers = filter_by_modules(triggers, [module_label])
-    module_reports = filter_by_modules(reports, [module_label])
-    render_kpis(module_triggers, module_reports)
+    latest = module_triggers['日期'].max() if not module_triggers.empty else pd.NaT
+    st.caption('最新触发日期：' + (latest.strftime('%Y-%m-%d') if pd.notna(latest) else '暂无'))
     render_trigger_section(module_triggers)
-    with st.expander("查看该模块 Word 报告", expanded=False):
-        render_reports_section(module_reports)
 
 
 def main() -> None:
