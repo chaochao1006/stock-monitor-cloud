@@ -95,18 +95,27 @@ def load_run_status() -> dict:
         return {"状态": "状态文件读取失败", "错误": str(exc)}
 
 
-@st.cache_data(ttl=60)
 def load_trigger_records() -> pd.DataFrame:
+    # This small table is reread on every rerun, including after a cloud checkout.
     rows: list[dict] = []
     details = {}
-    details_path = BASE_DIR / 'drop' / 'short-risk' / 'signals.json'
-    if details_path.exists():
+    configured_path = BASE_DIR / 'drop' / 'short-risk' / 'signals.json'
+    repository_path = Path(__file__).resolve().parent / 'data' / 'drop' / 'short-risk' / 'signals.json'
+    errors = []
+    loaded_paths = []
+    for details_path in dict.fromkeys([repository_path, configured_path]):
+        if not details_path.exists():
+            continue
         try:
-            payload = json.loads(details_path.read_text(encoding='utf-8'))
+            payload = json.loads(details_path.read_text(encoding='utf-8-sig'))
             for item in payload.get('history', []):
-                details[(str(item.get('data_date')), str(item.get('ticker')).upper())] = item
-        except (OSError,ValueError,TypeError):
-            pass
+                day = parse_date(item.get('data_date') or item.get('date'))
+                ticker = str(item.get('ticker') or '').strip().upper()
+                if day is not None and ticker:
+                    details[(day,ticker)] = item
+            loaded_paths.append(str(details_path))
+        except (OSError,ValueError,TypeError,AttributeError) as exc:
+            errors.append(f'{details_path.name}: {exc}')
     for module in MODULES:
         if not module.trigger_file:
             continue
@@ -119,7 +128,7 @@ def load_trigger_records() -> pd.DataFrame:
             trigger_date = parse_date(parts[0])
             symbol, count = clean_symbol(parts[1])
             detail = " ".join(parts[2:]).strip() if len(parts) > 2 else ""
-            matched = details.get((str(trigger_date),symbol), {})
+            matched = details.get((trigger_date,symbol.strip()), {})
             if matched.get('short_risk_score') is not None:
                 detail = f"{matched['short_risk_score']}分"
             risks = matched.get('risk_sources') or []
@@ -142,7 +151,10 @@ def load_trigger_records() -> pd.DataFrame:
         return pd.DataFrame(columns=["模块", "日期", "股票", "触发次数", "信号/评分", "风险等级", "主要风险", "原始记录", "来源文件"])
     df = pd.DataFrame(rows)
     df["日期"] = pd.to_datetime(df["日期"], errors="coerce")
-    return df.sort_values(["日期", "模块", "股票"], ascending=[False, True, True]).reset_index(drop=True)
+    df = df.sort_values(["日期", "模块", "股票"], ascending=[False, True, True]).reset_index(drop=True)
+    if not loaded_paths:
+        df.attrs['risk_details_error'] = ('风险明细读取失败：'+'；'.join(errors)) if errors else '尚未读取到风险明细文件，请等待云端数据同步。'
+    return df
 
 
 @st.cache_data(ttl=60)
@@ -438,6 +450,8 @@ def render_reports_section(reports: pd.DataFrame) -> None:
 def render_single_module_page(module_label: str, triggers: pd.DataFrame, reports: pd.DataFrame) -> None:
     st.header(module_label)
     module_triggers = filter_by_modules(triggers, [module_label])
+    if triggers.attrs.get('risk_details_error'):
+        st.warning(triggers.attrs['risk_details_error'])
     latest = module_triggers['日期'].max() if not module_triggers.empty else pd.NaT
     st.caption('最新触发日期：' + (latest.strftime('%Y-%m-%d') if pd.notna(latest) else '暂无'))
     render_trigger_section(module_triggers)

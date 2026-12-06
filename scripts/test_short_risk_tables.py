@@ -68,3 +68,20 @@ class ShortRiskTableTests(unittest.TestCase):
             self.assertEqual(frame['主要风险'].tolist(),['当日风险','旧日风险'])
             self.assertEqual(len(app.expander),0)
             self.assertFalse(any('报告' in m.label for m in app.metric))
+
+    def test_details_appearing_after_first_render_reload_and_normalize_dates(self):
+        with tempfile.TemporaryDirectory() as folder, patch.dict(os.environ,{'REPORT_BASE_DIR':folder}):
+            target=Path(folder)/'drop'/'short-risk'
+            target.mkdir(parents=True)
+            (target/'RISK.txt').write_text('2026-12-04 TESTCACHE(1) 8分\n',encoding='utf-8')
+            app=AppTest.from_file(str(ROOT/'app.py')).run(timeout=20)
+            app.sidebar.radio[0].set_value('短线风险').run(timeout=20)
+            self.assertEqual(app.dataframe[0].value['主要风险'].iloc[0],'历史明细未记录')
+            (target/'signals.json').write_text(json.dumps({'history':[
+                {'ticker':' testcache ','data_date':'2026-12-04T00:00:00',
+                 'risk_level':'高位反弹衰竭风险','risk_sources':['已同步的风险明细']}
+            ]}),encoding='utf-8-sig')
+            app.run(timeout=20)
+            self.assertFalse(app.exception)
+            self.assertEqual(app.dataframe[0].value['主要风险'].iloc[0],'已同步的风险明细')
+            self.assertEqual(app.dataframe[0].value['风险等级'].iloc[0],'高位反弹衰竭风险')
