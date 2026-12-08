@@ -3,7 +3,7 @@
   "schema_version": 2,
   "data_interval": "1d",
   "latest_date": "2026-12-07",
-  "generated_at_cn": "2026-12-08T10:23:41+08:00",
+  "generated_at_cn": "2026-12-08T16:11:59+08:00",
   "atr_length": 10,
   "multiplier": 3.0,
   "stock_pool_count": 29,
@@ -2931,7 +2931,7 @@
       "data_date": "2016-11-02",
       "signal": "卖出",
       "close": 125.9636,
-      "supertrend": 133.3165
+      "supertrend": 133.3166
     },
     {
       "ticker": "META",
@@ -2965,14 +2965,14 @@
       "ticker": "META",
       "data_date": "2018-02-08",
       "signal": "卖出",
-      "close": 169.9522,
-      "supertrend": 192.0046
+      "close": 169.9523,
+      "supertrend": 192.0047
     },
     {
       "ticker": "META",
       "data_date": "2018-07-26",
       "signal": "卖出",
-      "close": 174.5878,
+      "close": 174.5879,
       "supertrend": 198.3679
     },
     {
@@ -2994,13 +2994,13 @@
       "data_date": "2019-08-02",
       "signal": "卖出",
       "close": 187.2268,
-      "supertrend": 204.2586
+      "supertrend": 204.2585
     },
     {
       "ticker": "META",
       "data_date": "2020-01-30",
       "signal": "卖出",
-      "close": 207.5422,
+      "close": 207.5423,
       "supertrend": 222.0081
     },
     {
@@ -3014,8 +3014,8 @@
       "ticker": "META",
       "data_date": "2020-09-10",
       "signal": "卖出",
-      "close": 265.5467,
-      "supertrend": 303.6384
+      "close": 265.5466,
+      "supertrend": 303.6383
     },
     {
       "ticker": "META",
@@ -3029,7 +3029,7 @@
       "data_date": "2021-02-25",
       "signal": "卖出",
       "close": 252.2738,
-      "supertrend": 278.5311
+      "supertrend": 278.531
     },
     {
       "ticker": "META",
@@ -3049,14 +3049,14 @@
       "ticker": "META",
       "data_date": "2021-12-01",
       "signal": "卖出",
-      "close": 307.6534,
+      "close": 307.6535,
       "supertrend": 349.773
     },
     {
       "ticker": "META",
       "data_date": "2022-01-18",
       "signal": "卖出",
-      "close": 315.1317,
+      "close": 315.1318,
       "supertrend": 349.248
     },
     {
@@ -3091,7 +3091,7 @@
       "ticker": "META",
       "data_date": "2023-10-25",
       "signal": "卖出",
-      "close": 296.6884,
+      "close": 296.6885,
       "supertrend": 329.8476
     },
     {
@@ -3119,7 +3119,7 @@
       "ticker": "META",
       "data_date": "2024-11-15",
       "signal": "卖出",
-      "close": 550.476,
+      "close": 550.4761,
       "supertrend": 596.3549
     },
     {
@@ -3127,21 +3127,21 @@
       "data_date": "2024-12-20",
       "signal": "卖出",
       "close": 581.9122,
-      "supertrend": 639.4466
+      "supertrend": 639.4467
     },
     {
       "ticker": "META",
       "data_date": "2025-02-24",
       "signal": "卖出",
-      "close": 664.3196,
-      "supertrend": 727.5012
+      "close": 664.3195,
+      "supertrend": 727.5011
     },
     {
       "ticker": "META",
       "data_date": "2025-07-30",
       "signal": "卖出",
-      "close": 692.3924,
-      "supertrend": 737.0073
+      "close": 692.3925,
+      "supertrend": 737.0074
     },
     {
       "ticker": "META",
@@ -3498,7 +3498,7 @@
       "data_date": "2018-03-23",
       "signal": "卖出",
       "close": 52.8539,
-      "supertrend": 62.5918
+      "supertrend": 62.5917
     },
     {
       "ticker": "MU",
@@ -3540,7 +3540,7 @@
       "data_date": "2019-08-01",
       "signal": "卖出",
       "close": 42.5093,
-      "supertrend": 48.3826
+      "supertrend": 48.3827
     },
     {
       "ticker": "MU",
@@ -3561,14 +3561,14 @@
       "data_date": "2020-01-31",
       "signal": "卖出",
       "close": 51.7619,
-      "supertrend": 58.2342
+      "supertrend": 58.2343
     },
     {
       "ticker": "MU",
       "data_date": "2020-02-25",
       "signal": "卖出",
-      "close": 50.7966,
-      "supertrend": 59.7541
+      "close": 50.7967,
+      "supertrend": 59.7542
     },
     {
       "ticker": "MU",
@@ -3735,7 +3735,7 @@
       "ticker": "MU",
       "data_date": "2025-11-20",
       "signal": "卖出",
-      "close": 201.1415,
+      "close": 201.1416,
       "supertrend": 255.3001
     },
     {
@@ -3749,8 +3749,8 @@
       "ticker": "MU",
       "data_date": "2026-06-05",
       "signal": "卖出",
-      "close": 863.7412,
-      "supertrend": 1108.5493
+      "close": 863.7411,
+      "supertrend": 1108.5494
     },
     {
       "ticker": "MU",
@@ -4072,7 +4072,7 @@
       "data_date": "2025-09-05",
       "signal": "卖出",
       "close": 166.3456,
-      "supertrend": 181.2832
+      "supertrend": 181.2831
     },
     {
       "ticker": "NVDA",
@@ -4085,7 +4085,7 @@
       "ticker": "NVDA",
       "data_date": "2026-02-04",
       "signal": "卖出",
-      "close": 173.5061,
+      "close": 173.506,
       "supertrend": 192.8939
     },
     {
@@ -4260,7 +4260,7 @@
       "ticker": "ORCL",
       "data_date": "2020-10-26",
       "signal": "卖出",
-      "close": 52.9156,
+      "close": 52.9155,
       "supertrend": 56.3331
     },
     {
@@ -4281,8 +4281,8 @@
       "ticker": "ORCL",
       "data_date": "2021-04-22",
       "signal": "卖出",
-      "close": 69.4756,
-      "supertrend": 74.5495
+      "close": 69.4757,
+      "supertrend": 74.5496
     },
     {
       "ticker": "ORCL",
@@ -4316,7 +4316,7 @@
       "ticker": "ORCL",
       "data_date": "2022-04-22",
       "signal": "卖出",
-      "close": 71.7712,
+      "close": 71.7711,
       "supertrend": 79.0891
     },
     {
@@ -4337,7 +4337,7 @@
       "ticker": "ORCL",
       "data_date": "2023-07-07",
       "signal": "卖出",
-      "close": 109.8412,
+      "close": 109.8413,
       "supertrend": 118.1258
     },
     {
@@ -4373,21 +4373,21 @@
       "data_date": "2024-05-30",
       "signal": "卖出",
       "close": 113.8281,
-      "supertrend": 123.5188
+      "supertrend": 123.5187
     },
     {
       "ticker": "ORCL",
       "data_date": "2024-07-30",
       "signal": "卖出",
       "close": 132.2628,
-      "supertrend": 142.9692
+      "supertrend": 142.9693
     },
     {
       "ticker": "ORCL",
       "data_date": "2024-12-02",
       "signal": "卖出",
       "close": 177.2518,
-      "supertrend": 191.2098
+      "supertrend": 191.2097
     },
     {
       "ticker": "ORCL",

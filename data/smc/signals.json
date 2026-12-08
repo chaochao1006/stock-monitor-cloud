@@ -3,7 +3,7 @@
   "data_interval": "1d",
   "swing_length": 50,
   "latest_date": "2026-12-07",
-  "generated_at_cn": "2026-12-08T10:23:46+08:00",
+  "generated_at_cn": "2026-12-08T16:12:05+08:00",
   "records": [
     {
       "ticker": "NOK",
@@ -932,7 +932,7 @@
       "ticker": "GLW",
       "data_date": "2024-10-09",
       "signal": "Swing BOS",
-      "close": 45.2393,
+      "close": 45.2394,
       "level": 44.6099
     },
     {
@@ -1268,7 +1268,7 @@
       "ticker": "ORCL",
       "data_date": "2017-06-22",
       "signal": "Swing BOS",
-      "close": 43.6887,
+      "close": 43.6886,
       "level": 40.6386
     },
     {
@@ -1465,7 +1465,7 @@
       "data_date": "2026-03-24",
       "signal": "Swing BOS",
       "close": 175.8298,
-      "level": 166.3261
+      "level": 166.326
     },
     {
       "ticker": "BB",
@@ -1724,7 +1724,7 @@
       "data_date": "2026-10-05",
       "signal": "Swing BOS",
       "close": 238.5188,
-      "level": 235.624
+      "level": 235.6239
     },
     {
       "ticker": "AMZN",
@@ -2074,7 +2074,7 @@
       "data_date": "2019-04-17",
       "signal": "Swing BOS",
       "close": 66.1348,
-      "level": 62.5626
+      "level": 62.5625
     },
     {
       "ticker": "QCOM",
@@ -2109,13 +2109,13 @@
       "data_date": "2023-12-07",
       "signal": "Swing CHoCH",
       "close": 124.8583,
-      "level": 123.2248
+      "level": 123.2247
     },
     {
       "ticker": "QCOM",
       "data_date": "2025-10-27",
       "signal": "Swing CHoCH",
-      "close": 182.836,
+      "close": 182.8361,
       "level": 169.5181
     },
     {
@@ -2206,8 +2206,8 @@
       "ticker": "MSFT",
       "data_date": "2023-04-26",
       "signal": "Swing CHoCH",
-      "close": 286.8182,
-      "level": 283.5464
+      "close": 286.8183,
+      "level": 283.5463
     },
     {
       "ticker": "MSFT",
@@ -2227,7 +2227,7 @@
       "ticker": "MSFT",
       "data_date": "2025-05-19",
       "signal": "Swing CHoCH",
-      "close": 453.5023,
+      "close": 453.5024,
       "level": 449.0975
     },
     {
@@ -2325,7 +2325,7 @@
       "ticker": "AVGO",
       "data_date": "2018-06-15",
       "signal": "Swing BOS",
-      "close": 21.5802,
+      "close": 21.5801,
       "level": 21.5534
     },
     {
@@ -2557,7 +2557,7 @@
       "data_date": "2025-06-12",
       "signal": "Swing CHoCH",
       "close": 90.688,
-      "level": 90.4744
+      "level": 90.4743
     },
     {
       "ticker": "MU",
@@ -2598,7 +2598,7 @@
       "ticker": "MU",
       "data_date": "2022-01-14",
       "signal": "Swing BOS",
-      "close": 95.1585,
+      "close": 95.1584,
       "level": 94.5344
     },
     {
@@ -2745,7 +2745,7 @@
       "ticker": "IBM",
       "data_date": "2019-07-18",
       "signal": "Swing CHoCH",
-      "close": 105.0651,
+      "close": 105.065,
       "level": 100.8895
     },
     {
@@ -2773,7 +2773,7 @@
       "ticker": "IBM",
       "data_date": "2022-11-11",
       "signal": "Swing BOS",
-      "close": 124.8962,
+      "close": 124.8963,
       "level": 123.2171
     },
     {
@@ -3457,9 +3457,9 @@
     },
     {
       "ticker": "VRT",
-      "data_date": "2019-12-09",
+      "data_date": "2019-12-06",
       "signal": "Swing BOS",
-      "close": 10.3866,
+      "close": 10.327,
       "level": 10.327
     },
     {
@@ -3502,7 +3502,7 @@
       "data_date": "2025-10-01",
       "signal": "Swing CHoCH",
       "close": 161.3315,
-      "level": 155.4273
+      "level": 155.4272
     },
     {
       "ticker": "VRT",
@@ -4040,8 +4040,8 @@
       "ticker": "META",
       "data_date": "2016-05-02",
       "signal": "Swing BOS",
-      "close": 117.4451,
-      "level": 116.4744
+      "close": 117.4452,
+      "level": 116.4745
     },
     {
       "ticker": "META",
@@ -4103,8 +4103,8 @@
       "ticker": "META",
       "data_date": "2024-07-05",
       "signal": "Swing BOS",
-      "close": 535.8869,
-      "level": 527.0064
+      "close": 535.8868,
+      "level": 527.0065
     },
     {
       "ticker": "META",
