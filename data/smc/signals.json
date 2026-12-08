@@ -2,12 +2,12 @@
   "module": "smc",
   "data_interval": "1d",
   "swing_length": 50,
-  "latest_date": "2026-12-04",
-  "generated_at_cn": "2026-12-05T12:21:17+08:00",
+  "latest_date": "2026-12-07",
+  "generated_at_cn": "2026-12-08T10:23:46+08:00",
   "records": [
     {
       "ticker": "NOK",
-      "data_date": "2026-12-04",
+      "data_date": "2026-12-07",
       "health": "正常",
       "data_source": "Yahoo Chart API query1.finance.yahoo.com (verified 1d)",
       "last_event": "Swing BOS",
@@ -15,7 +15,7 @@
     },
     {
       "ticker": "XE",
-      "data_date": "2026-12-04",
+      "data_date": "2026-12-07",
       "health": "正常",
       "data_source": "Yahoo Chart API query1.finance.yahoo.com (verified 1d)",
       "last_event": null,
@@ -23,7 +23,7 @@
     },
     {
       "ticker": "RKLB",
-      "data_date": "2026-12-04",
+      "data_date": "2026-12-07",
       "health": "正常",
       "data_source": "Yahoo Chart API query1.finance.yahoo.com (verified 1d)",
       "last_event": "Swing BOS",
@@ -31,7 +31,7 @@
     },
     {
       "ticker": "NBIS",
-      "data_date": "2026-12-04",
+      "data_date": "2026-12-07",
       "health": "正常",
       "data_source": "Yahoo Chart API query1.finance.yahoo.com (verified 1d)",
       "last_event": "Swing BOS",
@@ -39,7 +39,7 @@
     },
     {
       "ticker": "ARM",
-      "data_date": "2026-12-04",
+      "data_date": "2026-12-07",
       "health": "正常",
       "data_source": "Yahoo Chart API query1.finance.yahoo.com (verified 1d)",
       "last_event": "Swing CHoCH",
@@ -47,7 +47,7 @@
     },
     {
       "ticker": "OPTX",
-      "data_date": "2026-12-04",
+      "data_date": "2026-12-07",
       "health": "正常",
       "data_source": "Yahoo Chart API query1.finance.yahoo.com (verified 1d)",
       "last_event": "Swing BOS",
@@ -55,7 +55,7 @@
     },
     {
       "ticker": "GLW",
-      "data_date": "2026-12-04",
+      "data_date": "2026-12-07",
       "health": "正常",
       "data_source": "Yahoo Chart API query1.finance.yahoo.com (verified 1d)",
       "last_event": "Swing CHoCH",
@@ -63,7 +63,7 @@
     },
     {
       "ticker": "COHR",
-      "data_date": "2026-12-04",
+      "data_date": "2026-12-07",
       "health": "正常",
       "data_source": "Yahoo Chart API query1.finance.yahoo.com (verified 1d)",
       "last_event": "Swing BOS",
@@ -71,7 +71,7 @@
     },
     {
       "ticker": "LITE",
-      "data_date": "2026-12-04",
+      "data_date": "2026-12-07",
       "health": "正常",
       "data_source": "Yahoo Chart API query1.finance.yahoo.com (verified 1d)",
       "last_event": "Swing BOS",
@@ -79,7 +79,7 @@
     },
     {
       "ticker": "MRVL",
-      "data_date": "2026-12-04",
+      "data_date": "2026-12-07",
       "health": "正常",
       "data_source": "Yahoo Chart API query1.finance.yahoo.com (verified 1d)",
       "last_event": "Swing CHoCH",
@@ -87,7 +87,7 @@
     },
     {
       "ticker": "INTC",
-      "data_date": "2026-12-04",
+      "data_date": "2026-12-07",
       "health": "正常",
       "data_source": "Yahoo Chart API query1.finance.yahoo.com (verified 1d)",
       "last_event": "Swing BOS",
@@ -95,7 +95,7 @@
     },
     {
       "ticker": "ALAB",
-      "data_date": "2026-12-04",
+      "data_date": "2026-12-07",
       "health": "正常",
       "data_source": "Yahoo Chart API query1.finance.yahoo.com (verified 1d)",
       "last_event": "Swing CHoCH",
@@ -103,7 +103,7 @@
     },
     {
       "ticker": "CRWV",
-      "data_date": "2026-12-04",
+      "data_date": "2026-12-07",
       "health": "正常",
       "data_source": "Yahoo Chart API query1.finance.yahoo.com (verified 1d)",
       "last_event": "Swing BOS",
@@ -111,7 +111,7 @@
     },
     {
       "ticker": "ORCL",
-      "data_date": "2026-12-04",
+      "data_date": "2026-12-07",
       "health": "正常",
       "data_source": "Yahoo Chart API query1.finance.yahoo.com (verified 1d)",
       "last_event": "Swing BOS",
@@ -119,7 +119,7 @@
     },
     {
       "ticker": "NVTS",
-      "data_date": "2026-12-04",
+      "data_date": "2026-12-07",
       "health": "正常",
       "data_source": "Yahoo Chart API query1.finance.yahoo.com (verified 1d)",
       "last_event": "Swing BOS",
@@ -127,7 +127,7 @@
     },
     {
       "ticker": "POET",
-      "data_date": "2026-12-04",
+      "data_date": "2026-12-07",
       "health": "正常",
       "data_source": "Yahoo Chart API query1.finance.yahoo.com (verified 1d)",
       "last_event": "Swing CHoCH",
@@ -135,7 +135,7 @@
     },
     {
       "ticker": "DELL",
-      "data_date": "2026-12-04",
+      "data_date": "2026-12-07",
       "health": "正常",
       "data_source": "Yahoo Chart API query1.finance.yahoo.com (verified 1d)",
       "last_event": "Swing BOS",
@@ -143,7 +143,7 @@
     },
     {
       "ticker": "BB",
-      "data_date": "2026-12-04",
+      "data_date": "2026-12-07",
       "health": "正常",
       "data_source": "Yahoo Chart API query1.finance.yahoo.com (verified 1d)",
       "last_event": "Swing CHoCH",
@@ -151,7 +151,7 @@
     },
     {
       "ticker": "ONDS",
-      "data_date": "2026-12-04",
+      "data_date": "2026-12-07",
       "health": "正常",
       "data_source": "Yahoo Chart API query1.finance.yahoo.com (verified 1d)",
       "last_event": "Swing BOS",
@@ -159,7 +159,7 @@
     },
     {
       "ticker": "SMR",
-      "data_date": "2026-12-04",
+      "data_date": "2026-12-07",
       "health": "正常",
       "data_source": "Yahoo Chart API query1.finance.yahoo.com (verified 1d)",
       "last_event": "Swing BOS",
@@ -167,7 +167,7 @@
     },
     {
       "ticker": "OKLO",
-      "data_date": "2026-12-04",
+      "data_date": "2026-12-07",
       "health": "正常",
       "data_source": "Yahoo Chart API query1.finance.yahoo.com (verified 1d)",
       "last_event": "Swing BOS",
@@ -175,7 +175,7 @@
     },
     {
       "ticker": "IONQ",
-      "data_date": "2026-12-04",
+      "data_date": "2026-12-07",
       "health": "正常",
       "data_source": "Yahoo Chart API query1.finance.yahoo.com (verified 1d)",
       "last_event": "Swing BOS",
@@ -183,7 +183,7 @@
     },
     {
       "ticker": "QBTS",
-      "data_date": "2026-12-04",
+      "data_date": "2026-12-07",
       "health": "正常",
       "data_source": "Yahoo Chart API query1.finance.yahoo.com (verified 1d)",
       "last_event": "Swing BOS",
@@ -191,7 +191,7 @@
     },
     {
       "ticker": "NVDA",
-      "data_date": "2026-12-04",
+      "data_date": "2026-12-07",
       "health": "正常",
       "data_source": "Yahoo Chart API query1.finance.yahoo.com (verified 1d)",
       "last_event": "Swing BOS",
@@ -199,7 +199,7 @@
     },
     {
       "ticker": "AMZN",
-      "data_date": "2026-12-04",
+      "data_date": "2026-12-07",
       "health": "正常",
       "data_source": "Yahoo Chart API query1.finance.yahoo.com (verified 1d)",
       "last_event": "Swing BOS",
@@ -207,7 +207,7 @@
     },
     {
       "ticker": "AMD",
-      "data_date": "2026-12-04",
+      "data_date": "2026-12-07",
       "health": "正常",
       "data_source": "Yahoo Chart API query1.finance.yahoo.com (verified 1d)",
       "last_event": "Swing BOS",
@@ -215,7 +215,7 @@
     },
     {
       "ticker": "CRCL",
-      "data_date": "2026-12-04",
+      "data_date": "2026-12-07",
       "health": "正常",
       "data_source": "Yahoo Chart API query1.finance.yahoo.com (verified 1d)",
       "last_event": null,
@@ -223,7 +223,7 @@
     },
     {
       "ticker": "FLY",
-      "data_date": "2026-12-04",
+      "data_date": "2026-12-07",
       "health": "正常",
       "data_source": "Yahoo Chart API query1.finance.yahoo.com (verified 1d)",
       "last_event": "Swing BOS",
@@ -231,7 +231,7 @@
     },
     {
       "ticker": "CBRS",
-      "data_date": "2026-12-04",
+      "data_date": "2026-12-07",
       "health": "正常",
       "data_source": "Yahoo Chart API query1.finance.yahoo.com (verified 1d)",
       "last_event": null,
@@ -239,7 +239,7 @@
     },
     {
       "ticker": "SIVEF",
-      "data_date": "2026-12-04",
+      "data_date": "2026-12-07",
       "health": "正常",
       "data_source": "Yahoo Chart API query1.finance.yahoo.com (verified 1d)",
       "last_event": null,
@@ -247,7 +247,7 @@
     },
     {
       "ticker": "SHAZ",
-      "data_date": "2026-12-04",
+      "data_date": "2026-12-07",
       "health": "正常",
       "data_source": "Yahoo Chart API query1.finance.yahoo.com (verified 1d)",
       "last_event": null,
@@ -255,7 +255,7 @@
     },
     {
       "ticker": "LUNR",
-      "data_date": "2026-12-04",
+      "data_date": "2026-12-07",
       "health": "正常",
       "data_source": "Yahoo Chart API query1.finance.yahoo.com (verified 1d)",
       "last_event": "Swing BOS",
@@ -263,7 +263,7 @@
     },
     {
       "ticker": "ASTS",
-      "data_date": "2026-12-04",
+      "data_date": "2026-12-07",
       "health": "正常",
       "data_source": "Yahoo Chart API query1.finance.yahoo.com (verified 1d)",
       "last_event": "Swing BOS",
@@ -271,7 +271,7 @@
     },
     {
       "ticker": "AAOI",
-      "data_date": "2026-12-04",
+      "data_date": "2026-12-07",
       "health": "正常",
       "data_source": "Yahoo Chart API query1.finance.yahoo.com (verified 1d)",
       "last_event": "Swing BOS",
@@ -279,7 +279,7 @@
     },
     {
       "ticker": "SPCX",
-      "data_date": "2026-12-04",
+      "data_date": "2026-12-07",
       "health": "正常",
       "data_source": "Yahoo Chart API query1.finance.yahoo.com (verified 1d)",
       "last_event": null,
@@ -287,7 +287,7 @@
     },
     {
       "ticker": "RDW",
-      "data_date": "2026-12-04",
+      "data_date": "2026-12-07",
       "health": "正常",
       "data_source": "Yahoo Chart API query1.finance.yahoo.com (verified 1d)",
       "last_event": "Swing CHoCH",
@@ -295,7 +295,7 @@
     },
     {
       "ticker": "QCOM",
-      "data_date": "2026-12-04",
+      "data_date": "2026-12-07",
       "health": "正常",
       "data_source": "Yahoo Chart API query1.finance.yahoo.com (verified 1d)",
       "last_event": "Swing BOS",
@@ -303,7 +303,7 @@
     },
     {
       "ticker": "COIN",
-      "data_date": "2026-12-04",
+      "data_date": "2026-12-07",
       "health": "正常",
       "data_source": "Yahoo Chart API query1.finance.yahoo.com (verified 1d)",
       "last_event": "Swing BOS",
@@ -311,7 +311,7 @@
     },
     {
       "ticker": "VELO",
-      "data_date": "2026-12-04",
+      "data_date": "2026-12-07",
       "health": "正常",
       "data_source": "Yahoo Chart API query1.finance.yahoo.com (verified 1d)",
       "last_event": "Swing BOS",
@@ -319,7 +319,7 @@
     },
     {
       "ticker": "MSFT",
-      "data_date": "2026-12-04",
+      "data_date": "2026-12-07",
       "health": "正常",
       "data_source": "Yahoo Chart API query1.finance.yahoo.com (verified 1d)",
       "last_event": "Swing CHoCH",
@@ -327,7 +327,7 @@
     },
     {
       "ticker": "GOOG",
-      "data_date": "2026-12-04",
+      "data_date": "2026-12-07",
       "health": "正常",
       "data_source": "Yahoo Chart API query1.finance.yahoo.com (verified 1d)",
       "last_event": "Swing BOS",
@@ -335,7 +335,7 @@
     },
     {
       "ticker": "AVGO",
-      "data_date": "2026-12-04",
+      "data_date": "2026-12-07",
       "health": "正常",
       "data_source": "Yahoo Chart API query1.finance.yahoo.com (verified 1d)",
       "last_event": "Swing BOS",
@@ -343,7 +343,7 @@
     },
     {
       "ticker": "AMAT",
-      "data_date": "2026-12-04",
+      "data_date": "2026-12-07",
       "health": "正常",
       "data_source": "Yahoo Chart API query1.finance.yahoo.com (verified 1d)",
       "last_event": "Swing CHoCH",
@@ -351,7 +351,7 @@
     },
     {
       "ticker": "AMKR",
-      "data_date": "2026-12-04",
+      "data_date": "2026-12-07",
       "health": "正常",
       "data_source": "Yahoo Chart API query1.finance.yahoo.com (verified 1d)",
       "last_event": "Swing CHoCH",
@@ -359,7 +359,7 @@
     },
     {
       "ticker": "LRCX",
-      "data_date": "2026-12-04",
+      "data_date": "2026-12-07",
       "health": "正常",
       "data_source": "Yahoo Chart API query1.finance.yahoo.com (verified 1d)",
       "last_event": "Swing CHoCH",
@@ -367,7 +367,7 @@
     },
     {
       "ticker": "SNDK",
-      "data_date": "2026-12-04",
+      "data_date": "2026-12-07",
       "health": "正常",
       "data_source": "Yahoo Chart API query1.finance.yahoo.com (verified 1d)",
       "last_event": null,
@@ -375,7 +375,7 @@
     },
     {
       "ticker": "MU",
-      "data_date": "2026-12-04",
+      "data_date": "2026-12-07",
       "health": "正常",
       "data_source": "Yahoo Chart API query1.finance.yahoo.com (verified 1d)",
       "last_event": "Swing CHoCH",
@@ -383,7 +383,7 @@
     },
     {
       "ticker": "TSLA",
-      "data_date": "2026-12-04",
+      "data_date": "2026-12-07",
       "health": "正常",
       "data_source": "Yahoo Chart API query1.finance.yahoo.com (verified 1d)",
       "last_event": "Swing BOS",
@@ -391,7 +391,7 @@
     },
     {
       "ticker": "PLTR",
-      "data_date": "2026-12-04",
+      "data_date": "2026-12-07",
       "health": "正常",
       "data_source": "Yahoo Chart API query1.finance.yahoo.com (verified 1d)",
       "last_event": "Swing CHoCH",
@@ -399,7 +399,7 @@
     },
     {
       "ticker": "IBM",
-      "data_date": "2026-12-04",
+      "data_date": "2026-12-07",
       "health": "正常",
       "data_source": "Yahoo Chart API query1.finance.yahoo.com (verified 1d)",
       "last_event": "Swing CHoCH",
@@ -407,7 +407,7 @@
     },
     {
       "ticker": "FORM",
-      "data_date": "2026-12-04",
+      "data_date": "2026-12-07",
       "health": "正常",
       "data_source": "Yahoo Chart API query1.finance.yahoo.com (verified 1d)",
       "last_event": "Swing CHoCH",
@@ -415,7 +415,7 @@
     },
     {
       "ticker": "MXL",
-      "data_date": "2026-12-04",
+      "data_date": "2026-12-07",
       "health": "正常",
       "data_source": "Yahoo Chart API query1.finance.yahoo.com (verified 1d)",
       "last_event": "Swing CHoCH",
@@ -423,7 +423,7 @@
     },
     {
       "ticker": "MRNA",
-      "data_date": "2026-12-04",
+      "data_date": "2026-12-07",
       "health": "正常",
       "data_source": "Yahoo Chart API query1.finance.yahoo.com (verified 1d)",
       "last_event": "Swing BOS",
@@ -431,7 +431,7 @@
     },
     {
       "ticker": "BE",
-      "data_date": "2026-12-04",
+      "data_date": "2026-12-07",
       "health": "正常",
       "data_source": "Yahoo Chart API query1.finance.yahoo.com (verified 1d)",
       "last_event": "Swing BOS",
@@ -439,7 +439,7 @@
     },
     {
       "ticker": "NNE",
-      "data_date": "2026-12-04",
+      "data_date": "2026-12-07",
       "health": "正常",
       "data_source": "Yahoo Chart API query1.finance.yahoo.com (verified 1d)",
       "last_event": "Swing BOS",
@@ -447,7 +447,7 @@
     },
     {
       "ticker": "INSP",
-      "data_date": "2026-12-04",
+      "data_date": "2026-12-07",
       "health": "正常",
       "data_source": "Yahoo Chart API query1.finance.yahoo.com (verified 1d)",
       "last_event": "Swing BOS",
@@ -455,7 +455,7 @@
     },
     {
       "ticker": "BWAY",
-      "data_date": "2026-12-04",
+      "data_date": "2026-12-07",
       "health": "正常",
       "data_source": "Yahoo Chart API query1.finance.yahoo.com (verified 1d)",
       "last_event": "Swing BOS",
@@ -463,7 +463,7 @@
     },
     {
       "ticker": "MANE",
-      "data_date": "2026-12-04",
+      "data_date": "2026-12-07",
       "health": "正常",
       "data_source": "Yahoo Chart API query1.finance.yahoo.com (verified 1d)",
       "last_event": "Swing BOS",
@@ -471,7 +471,7 @@
     },
     {
       "ticker": "CRSP",
-      "data_date": "2026-12-04",
+      "data_date": "2026-12-07",
       "health": "正常",
       "data_source": "Yahoo Chart API query1.finance.yahoo.com (verified 1d)",
       "last_event": "Swing CHoCH",
@@ -479,7 +479,7 @@
     },
     {
       "ticker": "TEM",
-      "data_date": "2026-12-04",
+      "data_date": "2026-12-07",
       "health": "正常",
       "data_source": "Yahoo Chart API query1.finance.yahoo.com (verified 1d)",
       "last_event": "Swing BOS",
@@ -487,7 +487,7 @@
     },
     {
       "ticker": "QSI",
-      "data_date": "2026-12-04",
+      "data_date": "2026-12-07",
       "health": "正常",
       "data_source": "Yahoo Chart API query1.finance.yahoo.com (verified 1d)",
       "last_event": "Swing CHoCH",
@@ -495,7 +495,7 @@
     },
     {
       "ticker": "ABCL",
-      "data_date": "2026-12-04",
+      "data_date": "2026-12-07",
       "health": "正常",
       "data_source": "Yahoo Chart API query1.finance.yahoo.com (verified 1d)",
       "last_event": "Swing BOS",
@@ -503,7 +503,7 @@
     },
     {
       "ticker": "IBRX",
-      "data_date": "2026-12-04",
+      "data_date": "2026-12-07",
       "health": "正常",
       "data_source": "Yahoo Chart API query1.finance.yahoo.com (verified 1d)",
       "last_event": "Swing BOS",
@@ -511,7 +511,7 @@
     },
     {
       "ticker": "TWST",
-      "data_date": "2026-12-04",
+      "data_date": "2026-12-07",
       "health": "正常",
       "data_source": "Yahoo Chart API query1.finance.yahoo.com (verified 1d)",
       "last_event": "Swing CHoCH",
@@ -519,7 +519,7 @@
     },
     {
       "ticker": "ERAS",
-      "data_date": "2026-12-04",
+      "data_date": "2026-12-07",
       "health": "正常",
       "data_source": "Yahoo Chart API query1.finance.yahoo.com (verified 1d)",
       "last_event": "Swing CHoCH",
@@ -527,7 +527,7 @@
     },
     {
       "ticker": "VST",
-      "data_date": "2026-12-04",
+      "data_date": "2026-12-07",
       "health": "正常",
       "data_source": "Yahoo Chart API query1.finance.yahoo.com (verified 1d)",
       "last_event": "Swing BOS",
@@ -535,7 +535,7 @@
     },
     {
       "ticker": "CORZ",
-      "data_date": "2026-12-04",
+      "data_date": "2026-12-07",
       "health": "正常",
       "data_source": "Yahoo Chart API query1.finance.yahoo.com (verified 1d)",
       "last_event": "Swing BOS",
@@ -543,7 +543,7 @@
     },
     {
       "ticker": "VRT",
-      "data_date": "2026-12-04",
+      "data_date": "2026-12-07",
       "health": "正常",
       "data_source": "Yahoo Chart API query1.finance.yahoo.com (verified 1d)",
       "last_event": "Swing BOS",
@@ -551,7 +551,7 @@
     },
     {
       "ticker": "IREN",
-      "data_date": "2026-12-04",
+      "data_date": "2026-12-07",
       "health": "正常",
       "data_source": "Yahoo Chart API query1.finance.yahoo.com (verified 1d)",
       "last_event": "Swing CHoCH",
@@ -559,7 +559,7 @@
     },
     {
       "ticker": "FLNC",
-      "data_date": "2026-12-04",
+      "data_date": "2026-12-07",
       "health": "正常",
       "data_source": "Yahoo Chart API query1.finance.yahoo.com (verified 1d)",
       "last_event": "Swing CHoCH",
@@ -567,7 +567,7 @@
     },
     {
       "ticker": "AXTI",
-      "data_date": "2026-12-04",
+      "data_date": "2026-12-07",
       "health": "正常",
       "data_source": "Yahoo Chart API query1.finance.yahoo.com (verified 1d)",
       "last_event": "Swing CHoCH",
@@ -575,7 +575,7 @@
     },
     {
       "ticker": "APP",
-      "data_date": "2026-12-04",
+      "data_date": "2026-12-07",
       "health": "正常",
       "data_source": "Yahoo Chart API query1.finance.yahoo.com (verified 1d)",
       "last_event": "Swing BOS",
@@ -583,7 +583,7 @@
     },
     {
       "ticker": "RDNT",
-      "data_date": "2026-12-04",
+      "data_date": "2026-12-07",
       "health": "正常",
       "data_source": "Yahoo Chart API query1.finance.yahoo.com (verified 1d)",
       "last_event": "Swing BOS",
@@ -591,7 +591,7 @@
     },
     {
       "ticker": "GEHC",
-      "data_date": "2026-12-04",
+      "data_date": "2026-12-07",
       "health": "正常",
       "data_source": "Yahoo Chart API query1.finance.yahoo.com (verified 1d)",
       "last_event": "Swing CHoCH",
@@ -599,7 +599,7 @@
     },
     {
       "ticker": "ISRG",
-      "data_date": "2026-12-04",
+      "data_date": "2026-12-07",
       "health": "正常",
       "data_source": "Yahoo Chart API query1.finance.yahoo.com (verified 1d)",
       "last_event": "Swing BOS",
@@ -607,7 +607,7 @@
     },
     {
       "ticker": "SDGR",
-      "data_date": "2026-12-04",
+      "data_date": "2026-12-07",
       "health": "正常",
       "data_source": "Yahoo Chart API query1.finance.yahoo.com (verified 1d)",
       "last_event": "Swing CHoCH",
@@ -615,7 +615,7 @@
     },
     {
       "ticker": "RXRX",
-      "data_date": "2026-12-04",
+      "data_date": "2026-12-07",
       "health": "正常",
       "data_source": "Yahoo Chart API query1.finance.yahoo.com (verified 1d)",
       "last_event": "Swing CHoCH",
@@ -623,7 +623,7 @@
     },
     {
       "ticker": "ABSI",
-      "data_date": "2026-12-04",
+      "data_date": "2026-12-07",
       "health": "正常",
       "data_source": "Yahoo Chart API query1.finance.yahoo.com (verified 1d)",
       "last_event": "Swing BOS",
@@ -631,7 +631,7 @@
     },
     {
       "ticker": "RVMD",
-      "data_date": "2026-12-04",
+      "data_date": "2026-12-07",
       "health": "正常",
       "data_source": "Yahoo Chart API query1.finance.yahoo.com (verified 1d)",
       "last_event": "Swing BOS",
@@ -639,7 +639,7 @@
     },
     {
       "ticker": "BNTX",
-      "data_date": "2026-12-04",
+      "data_date": "2026-12-07",
       "health": "正常",
       "data_source": "Yahoo Chart API query1.finance.yahoo.com (verified 1d)",
       "last_event": "Swing CHoCH",
@@ -647,7 +647,7 @@
     },
     {
       "ticker": "IOVA",
-      "data_date": "2026-12-04",
+      "data_date": "2026-12-07",
       "health": "正常",
       "data_source": "Yahoo Chart API query1.finance.yahoo.com (verified 1d)",
       "last_event": "Swing BOS",
@@ -655,7 +655,7 @@
     },
     {
       "ticker": "META",
-      "data_date": "2026-12-04",
+      "data_date": "2026-12-07",
       "health": "正常",
       "data_source": "Yahoo Chart API query1.finance.yahoo.com (verified 1d)",
       "last_event": "Swing CHoCH",
@@ -663,7 +663,7 @@
     },
     {
       "ticker": "MSTR",
-      "data_date": "2026-12-04",
+      "data_date": "2026-12-07",
       "health": "正常",
       "data_source": "Yahoo Chart API query1.finance.yahoo.com (verified 1d)",
       "last_event": "Swing BOS",
@@ -671,7 +671,7 @@
     },
     {
       "ticker": "SMCI",
-      "data_date": "2026-12-04",
+      "data_date": "2026-12-07",
       "health": "正常",
       "data_source": "Yahoo Chart API query1.finance.yahoo.com (verified 1d)",
       "last_event": "Swing BOS",
@@ -679,7 +679,7 @@
     },
     {
       "ticker": "APLD",
-      "data_date": "2026-12-04",
+      "data_date": "2026-12-07",
       "health": "正常",
       "data_source": "Yahoo Chart API query1.finance.yahoo.com (verified 1d)",
       "last_event": "Swing BOS",
@@ -687,7 +687,7 @@
     },
     {
       "ticker": "BMNR",
-      "data_date": "2026-12-04",
+      "data_date": "2026-12-07",
       "health": "正常",
       "data_source": "Yahoo Chart API query1.finance.yahoo.com (verified 1d)",
       "last_event": "Swing CHoCH",
@@ -695,7 +695,7 @@
     },
     {
       "ticker": "SKHY",
-      "data_date": "2026-12-04",
+      "data_date": "2026-12-07",
       "health": "正常",
       "data_source": "Yahoo Chart API query1.finance.yahoo.com (verified 1d)",
       "last_event": null,
@@ -703,7 +703,7 @@
     },
     {
       "ticker": "RGTI",
-      "data_date": "2026-12-04",
+      "data_date": "2026-12-07",
       "health": "正常",
       "data_source": "Yahoo Chart API query1.finance.yahoo.com (verified 1d)",
       "last_event": "Swing BOS",
@@ -1087,7 +1087,7 @@
       "data_date": "2016-07-20",
       "signal": "Swing BOS",
       "close": 10.4441,
-      "level": 10.1613
+      "level": 10.1614
     },
     {
       "ticker": "MRVL",
@@ -1150,7 +1150,7 @@
       "data_date": "2024-10-15",
       "signal": "Swing CHoCH",
       "close": 79.0291,
-      "level": 77.9343
+      "level": 77.9344
     },
     {
       "ticker": "MRVL",
@@ -1268,7 +1268,7 @@
       "ticker": "ORCL",
       "data_date": "2017-06-22",
       "signal": "Swing BOS",
-      "close": 43.6886,
+      "close": 43.6887,
       "level": 40.6386
     },
     {
@@ -2095,21 +2095,21 @@
       "data_date": "2021-07-23",
       "signal": "Swing BOS",
       "close": 128.6374,
-      "level": 128.3553
+      "level": 128.3554
     },
     {
       "ticker": "QCOM",
       "data_date": "2021-11-04",
       "signal": "Swing BOS",
-      "close": 139.254,
+      "close": 139.2539,
       "level": 135.2078
     },
     {
       "ticker": "QCOM",
       "data_date": "2023-12-07",
       "signal": "Swing CHoCH",
-      "close": 124.8584,
-      "level": 123.2247
+      "close": 124.8583,
+      "level": 123.2248
     },
     {
       "ticker": "QCOM",
@@ -2207,7 +2207,7 @@
       "data_date": "2023-04-26",
       "signal": "Swing CHoCH",
       "close": 286.8182,
-      "level": 283.5463
+      "level": 283.5464
     },
     {
       "ticker": "MSFT",
@@ -2220,7 +2220,7 @@
       "ticker": "MSFT",
       "data_date": "2024-12-05",
       "signal": "Swing BOS",
-      "close": 435.767,
+      "close": 435.7671,
       "level": 434.14
     },
     {
@@ -2228,7 +2228,7 @@
       "data_date": "2025-05-19",
       "signal": "Swing CHoCH",
       "close": 453.5023,
-      "level": 449.0974
+      "level": 449.0975
     },
     {
       "ticker": "MSFT",
@@ -2241,78 +2241,78 @@
       "ticker": "GOOG",
       "data_date": "2016-08-01",
       "signal": "Swing BOS",
-      "close": 38.2814,
-      "level": 38.1338
+      "close": 38.2515,
+      "level": 38.104
     },
     {
       "ticker": "GOOG",
       "data_date": "2017-01-23",
       "signal": "Swing BOS",
-      "close": 40.5811,
-      "level": 40.4509
+      "close": 40.5494,
+      "level": 40.4193
     },
     {
       "ticker": "GOOG",
       "data_date": "2017-10-11",
       "signal": "Swing BOS",
-      "close": 48.9984,
-      "level": 48.8473
+      "close": 48.9601,
+      "level": 48.8092
     },
     {
       "ticker": "GOOG",
       "data_date": "2018-07-13",
       "signal": "Swing BOS",
-      "close": 58.8833,
-      "level": 58.7877
+      "close": 58.8373,
+      "level": 58.7418
     },
     {
       "ticker": "GOOG",
       "data_date": "2019-04-29",
       "signal": "Swing CHoCH",
-      "close": 63.7749,
-      "level": 63.0969
+      "close": 63.7252,
+      "level": 63.0476
     },
     {
       "ticker": "GOOG",
       "data_date": "2019-10-28",
       "signal": "Swing BOS",
-      "close": 63.8948,
-      "level": 62.6838
+      "close": 63.8449,
+      "level": 62.6348
     },
     {
       "ticker": "GOOG",
       "data_date": "2020-07-10",
       "signal": "Swing CHoCH",
-      "close": 76.3637,
-      "level": 75.8865
+      "close": 76.3041,
+      "level": 75.8273
     },
     {
       "ticker": "GOOG",
       "data_date": "2023-05-18",
       "signal": "Swing CHoCH",
-      "close": 122.361,
-      "level": 122.1035
+      "close": 122.2655,
+      "level": 122.0081
     },
     {
       "ticker": "GOOG",
       "data_date": "2024-12-11",
       "signal": "Swing BOS",
-      "close": 195.5645,
-      "level": 191.7141
+      "close": 195.4118,
+      "level": 191.5644
     },
     {
       "ticker": "GOOG",
       "data_date": "2025-08-25",
       "signal": "Swing CHoCH",
-      "close": 208.4291,
-      "level": 207.4846
+      "close": 208.2664,
+      "level": 207.3226
     },
     {
       "ticker": "GOOG",
       "data_date": "2026-04-30",
       "signal": "Swing BOS",
-      "close": 381.4626,
-      "level": 349.4662
+      "close": 381.1648,
+      "level": 349.1933
     },
     {
       "ticker": "AVGO",
@@ -2515,7 +2515,7 @@
       "data_date": "2020-11-05",
       "signal": "Swing BOS",
       "close": 37.5797,
-      "level": 36.3098
+      "level": 36.3097
     },
     {
       "ticker": "LRCX",
@@ -2557,7 +2557,7 @@
       "data_date": "2025-06-12",
       "signal": "Swing CHoCH",
       "close": 90.688,
-      "level": 90.4743
+      "level": 90.4744
     },
     {
       "ticker": "MU",
@@ -2746,7 +2746,7 @@
       "data_date": "2019-07-18",
       "signal": "Swing CHoCH",
       "close": 105.0651,
-      "level": 100.8894
+      "level": 100.8895
     },
     {
       "ticker": "IBM",
@@ -2773,7 +2773,7 @@
       "ticker": "IBM",
       "data_date": "2022-11-11",
       "signal": "Swing BOS",
-      "close": 124.8963,
+      "close": 124.8962,
       "level": 123.2171
     },
     {
@@ -2787,7 +2787,7 @@
       "ticker": "IBM",
       "data_date": "2024-08-20",
       "signal": "Swing BOS",
-      "close": 184.5373,
+      "close": 184.5372,
       "level": 184.0498
     },
     {
@@ -2802,7 +2802,7 @@
       "data_date": "2026-05-28",
       "signal": "Swing CHoCH",
       "close": 260.5367,
-      "level": 254.8744
+      "level": 254.8743
     },
     {
       "ticker": "FORM",
@@ -3502,14 +3502,14 @@
       "data_date": "2025-10-01",
       "signal": "Swing CHoCH",
       "close": 161.3315,
-      "level": 155.4272
+      "level": 155.4273
     },
     {
       "ticker": "VRT",
       "data_date": "2026-02-11",
       "signal": "Swing BOS",
       "close": 248.205,
-      "level": 202.1262
+      "level": 202.1261
     },
     {
       "ticker": "IREN",
@@ -4040,14 +4040,14 @@
       "ticker": "META",
       "data_date": "2016-05-02",
       "signal": "Swing BOS",
-      "close": 117.4452,
+      "close": 117.4451,
       "level": 116.4744
     },
     {
       "ticker": "META",
       "data_date": "2017-02-08",
       "signal": "Swing BOS",
-      "close": 132.9268,
+      "close": 132.9269,
       "level": 132.2335
     },
     {
@@ -4103,7 +4103,7 @@
       "ticker": "META",
       "data_date": "2024-07-05",
       "signal": "Swing BOS",
-      "close": 535.887,
+      "close": 535.8869,
       "level": 527.0064
     },
     {
@@ -4111,7 +4111,7 @@
       "data_date": "2025-07-31",
       "signal": "Swing BOS",
       "close": 770.3054,
-      "level": 736.6844
+      "level": 736.6845
     },
     {
       "ticker": "META",
