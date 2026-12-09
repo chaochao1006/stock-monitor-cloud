@@ -2,7 +2,7 @@
   "module": "short-risk",
   "schema_version": 1,
   "latest_date": "2026-12-08",
-  "generated_at_cn": "2026-12-09T12:23:11.183206+08:00",
+  "generated_at_cn": "2026-12-09T15:42:06.772398+08:00",
   "records": [
     {
       "ticker": "NOK",
@@ -1045,7 +1045,7 @@
       "deviation20": -8.065187495995762,
       "return5": -6.2015446567252885,
       "return10": -5.468744906829559,
-      "volume_ratio": 0.10763314158461211,
+      "volume_ratio": 0.40914903714116185,
       "rebound_score": 1,
       "rebound_state": "未形成短线反弹",
       "short_risk_score": 0,
@@ -1056,7 +1056,7 @@
       "rebound_reasons": [
         "收盘价站上MA5"
       ],
-      "indicator_summary": "RSI6/RSI12=43.6/40.3；K/D/J=31.3/33.3/27.4；偏离MA20=-8.07%；近5日涨幅=-6.20%；量能=0.11倍。",
+      "indicator_summary": "RSI6/RSI12=43.6/40.3；K/D/J=31.3/33.3/27.4；偏离MA20=-8.07%；近5日涨幅=-6.20%；量能=0.41倍。",
       "observation": "当前价格 1.21；MA5 1.20；MA10 1.24；MA20 1.32。若跌破MA5，短线反弹降温；若跌破MA20，反弹结构可能明显转弱。",
       "error": "",
       "data_warning": "",
