@@ -10,6 +10,11 @@ from pathlib import Path
 import re
 from zoneinfo import ZoneInfo
 
+try:
+    from .history_retention import trim_payload
+except ImportError:
+    from history_retention import trim_payload
+
 if __package__:
     from . import super_trend_monitor as st_monitor, smc_monitor
 else:
@@ -94,6 +99,7 @@ def build_snapshots(pool, now=None, max_workers=4):
 
 
 def write_json(path, payload):
+    payload = trim_payload(payload)
     path.parent.mkdir(parents=True, exist_ok=True)
     temporary = path.with_suffix('.tmp')
     temporary.write_text(json.dumps(payload, ensure_ascii=False, indent=2, allow_nan=False), encoding='utf-8')

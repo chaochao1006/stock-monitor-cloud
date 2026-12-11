@@ -10,6 +10,11 @@ from datetime import datetime, timedelta
 from pathlib import Path
 from zoneinfo import ZoneInfo
 
+try:
+    from .history_retention import trim_payload
+except ImportError:
+    from history_retention import trim_payload
+
 import numpy as np
 import pandas as pd
 import pandas_market_calendars as mcal
@@ -275,7 +280,7 @@ def snapshot_exit_code(payload, label):
 
 
 def main():
-    payload = build_snapshot()
+    payload = trim_payload(build_snapshot())
     OUTPUT.mkdir(parents=True, exist_ok=True)
     path = OUTPUT / "signals.json"
     temporary = path.with_suffix(".tmp")

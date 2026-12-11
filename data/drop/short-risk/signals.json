@@ -3869,5 +3869,9 @@
       "detail_source": "美股短线反弹风险监控_2026-08-24.docx",
       "detail_scope": "历史Word排名表"
     }
-  ]
+  ],
+  "history_retention": {
+    "calendar_years_back": 3,
+    "start_date": "2023-01-01"
+  }
 }

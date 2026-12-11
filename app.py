@@ -10,6 +10,7 @@ from typing import Iterable
 
 import pandas as pd
 import streamlit as st
+from scripts.history_retention import history_cutoff, keep_history
 
 try:
     from docx import Document
@@ -126,6 +127,8 @@ def load_trigger_records() -> pd.DataFrame:
             if len(parts) < 2:
                 continue
             trigger_date = parse_date(parts[0])
+            if trigger_date is None or trigger_date.isoformat() < history_cutoff():
+                continue
             symbol, count = clean_symbol(parts[1])
             detail = " ".join(parts[2:]).strip() if len(parts) > 2 else ""
             matched = details.get((trigger_date,symbol.strip()), {})
@@ -314,7 +317,7 @@ def render_super_trend(path=None, label="super-trend") -> None:
         with st.expander("获取失败详情"):
             st.dataframe(pd.DataFrame(payload["failures"]), use_container_width=True, hide_index=True)
     with st.expander("历史买卖触发"):
-        history = pd.DataFrame(payload.get("history", []))
+        history = pd.DataFrame(keep_history(payload.get("history", [])))
         if not history.empty:
             st.dataframe(history.sort_values(["data_date", "ticker"], ascending=[False, True]).rename(columns=rename), use_container_width=True, hide_index=True)
 
@@ -365,7 +368,7 @@ def render_st_dip() -> None:
         if payload.get('failures'):
             st.dataframe(pd.DataFrame(payload['failures']), use_container_width=True, hide_index=True)
     with st.expander('历史卖出触发'):
-        history = [r for r in payload.get('history', []) if r.get('signal') == '卖出']
+        history = [r for r in keep_history(payload.get('history', [])) if r.get('signal') == '卖出']
         if history:
             st.dataframe(pd.DataFrame(history).sort_values(['data_date', 'ticker'], ascending=[False, True])
                          .reindex(columns=columns[:-1]).rename(columns=rename), use_container_width=True, hide_index=True)
@@ -423,8 +426,8 @@ def render_smc(path=None, label="SMC", module="smc") -> None:
         st.dataframe(pd.DataFrame(records).reindex(columns=columns).rename(columns=labels),
                      width="stretch", hide_index=True)
     with st.expander("历史触发"):
-        if payload["history"]:
-            history = pd.DataFrame(payload["history"]).sort_values(["data_date", "ticker"], ascending=[False, True])
+        if keep_history(payload["history"]):
+            history = pd.DataFrame(keep_history(payload["history"])).sort_values(["data_date", "ticker"], ascending=[False, True])
             st.dataframe(history.rename(columns=labels), width="stretch", hide_index=True)
         else:
             st.info("暂无历史触发。")

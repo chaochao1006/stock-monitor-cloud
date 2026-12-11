@@ -12,6 +12,11 @@ from datetime import datetime
 from pathlib import Path
 from zoneinfo import ZoneInfo
 
+try:
+    from .history_retention import trim_payload
+except ImportError:
+    from history_retention import trim_payload
+
 import numpy as np
 
 if __package__:
@@ -109,7 +114,7 @@ def build_snapshot(symbols=STOCK_POOL):
 
 
 def main():
-    payload = build_snapshot()
+    payload = trim_payload(build_snapshot())
     OUTPUT.mkdir(parents=True, exist_ok=True)
     path = OUTPUT / "signals.json"
     temporary = path.with_suffix(".tmp")

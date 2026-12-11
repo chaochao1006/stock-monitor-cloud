@@ -12,6 +12,11 @@ from pathlib import Path
 from typing import Dict, List, Optional, Tuple
 from zoneinfo import ZoneInfo
 
+try:
+    from .history_retention import trim_payload, history_cutoff
+except ImportError:
+    from history_retention import trim_payload, history_cutoff
+
 import numpy as np
 import pandas as pd
 import yfinance as yf
@@ -472,6 +477,11 @@ def append_risk_txt(results: List[ShortRiskResult], report_date: dt.date) -> Pat
     """分数大于6时写入RISK.txt，格式：日期 股票代码(次数) 得分。"""
 
     txt_path = OUTPUT_DIR / TRIGGER_TXT_NAME
+    if txt_path.exists():
+        lines = txt_path.read_text(encoding='utf-8-sig').splitlines()
+        kept = [line for line in lines if line.strip() and line.split()[0] >= history_cutoff()]
+        if len(kept) != len(lines):
+            txt_path.write_text('\n'.join(kept)+('\n' if kept else ''),encoding='utf-8-sig')
     existing_keys = set()
     symbol_counts: Dict[str, int] = {}
 
@@ -485,7 +495,9 @@ def append_risk_txt(results: List[ShortRiskResult], report_date: dt.date) -> Pat
                 if not symbol:
                     continue
                 existing_keys.add(f"{parts[0]}\t{symbol}")
-                symbol_counts[symbol] = symbol_counts.get(symbol, 0) + 1
+                saved_count = parts[1].rstrip(')）').replace('（','(').rsplit('(',1)[-1]
+                saved_count = int(saved_count) if saved_count.isdigit() else symbol_counts.get(symbol,0)+1
+                symbol_counts[symbol] = max(symbol_counts.get(symbol,0),saved_count)
         except Exception as exc:
             logging.warning("读取RISK.txt失败，将仅按本次结果写入：%s", exc)
             existing_keys = set()
@@ -536,6 +548,7 @@ def save_signal_details(results: List[ShortRiskResult], target_day: dt.date) -> 
                'generated_at_cn':dt.datetime.now(ZoneInfo('Asia/Shanghai')).isoformat(),
                'records':records,'history':sorted(history.values(),
                     key=lambda row:(row['data_date'],row['ticker']),reverse=True)}
+    payload = trim_payload(payload)
     temporary = path.with_suffix('.json.tmp')
     temporary.write_text(json.dumps(payload,ensure_ascii=False,indent=2,allow_nan=False),encoding='utf-8')
     temporary.replace(path)

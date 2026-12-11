@@ -1,6 +1,8 @@
 from __future__ import annotations
 
 import os
+import json
+from scripts.history_retention import trim_payload, history_cutoff
 from datetime import datetime, timedelta
 from pathlib import Path
 
@@ -28,6 +30,31 @@ def delete_older_than(pattern: str, cutoff: datetime) -> list[Path]:
     return deleted
 
 
+def prune_trigger_history():
+    cutoff = history_cutoff()
+    removed = {}
+    for module in ['super-trend','st-dip','smc','st-pick','smc-pick','drop/short-risk']:
+        path = DATA_DIR / module / 'signals.json'
+        if not path.exists():
+            continue
+        original = json.loads(path.read_text(encoding='utf-8-sig'))
+        updated = trim_payload(original)
+        removed[module] = len(original.get('history', []))-len(updated.get('history', []))
+        if updated != original:
+            temp = path.with_suffix('.tmp')
+            temp.write_text(json.dumps(updated,ensure_ascii=False,indent=2,allow_nan=False),encoding='utf-8')
+            temp.replace(path)
+    txt = DATA_DIR / 'drop' / 'short-risk' / 'RISK.txt'
+    if txt.exists():
+        lines = txt.read_text(encoding='utf-8-sig').splitlines()
+        retained = [line for line in lines if line.strip() and line.split()[0] >= cutoff]
+        removed['RISK.txt'] = len(lines)-len(retained)
+        if len(lines) != len(retained):
+            txt.write_text('\n'.join(retained)+('\n' if retained else ''),encoding='utf-8-sig')
+    print(f'历史触发保留 {cutoff} 起，删除数量：{removed}')
+    return removed
+
+
 def main() -> None:
     """清理云端输出，避免 GitHub 仓库长期无限变大。"""
     now = datetime.now()
@@ -45,7 +72,8 @@ def main() -> None:
     for path in deleted_logs:
         print(f"  deleted log: {path.relative_to(DATA_DIR)}")
 
-    print("Excel 和触发记录 TXT 不参与清理。")
+    prune_trigger_history()
+    print("Excel 不参与清理。")
 
 
 if __name__ == "__main__":
