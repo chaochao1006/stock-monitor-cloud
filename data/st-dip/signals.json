@@ -3,14 +3,14 @@
   "schema_version": 2,
   "data_interval": "1d",
   "latest_date": "2026-12-15",
-  "generated_at_cn": "2026-12-16T09:19:14+08:00",
+  "generated_at_cn": "2026-12-16T18:13:13+08:00",
   "atr_length": 10,
   "multiplier": 3.0,
   "stock_pool_count": 29,
   "price_basis": "Yahoo adjusted OHLC; fixed calculation start 2016-01-01 or listing",
-  "success_count": 27,
+  "success_count": 26,
   "failure_count": 0,
-  "stale_count": 2,
+  "stale_count": 3,
   "records": [
     {
       "ticker": "AAOI",
@@ -18,7 +18,7 @@
       "state": "观望",
       "event": "",
       "close": 31.72,
-      "supertrend": 45.1923,
+      "supertrend": 45.1913,
       "last_event_date": "2026-10-12",
       "last_event": "卖出",
       "execution_date": "2026-12-16",
@@ -334,18 +334,18 @@
     },
     {
       "ticker": "ORCL",
-      "data_date": "2026-12-15",
+      "data_date": "2026-12-14",
       "state": "观望",
       "event": "",
-      "close": 108.32,
+      "close": 98.6,
       "supertrend": 115.5191,
       "last_event_date": "2026-11-05",
       "last_event": "卖出",
-      "execution_date": "2026-12-16",
-      "data_source": "Yahoo Chart API query1.finance.yahoo.com (verified 1d); latest 1d OHLCV verified from complete regular session and closing quote",
-      "health": "正常",
+      "execution_date": "2026-12-15",
+      "data_source": "Yahoo Chart API query1.finance.yahoo.com (verified 1d)",
+      "health": "行情过期",
       "data_interval": "1d",
-      "daily_bar_count": 2754,
+      "daily_bar_count": 2753,
       "history_start": "2016-01-15"
     },
     {
@@ -1638,7 +1638,7 @@
       "ticker": "META",
       "data_date": "2023-12-06",
       "signal": "卖出",
-      "close": 314.1982,
+      "close": 314.1983,
       "supertrend": 337.3034
     },
     {
@@ -1659,14 +1659,14 @@
       "ticker": "META",
       "data_date": "2024-11-15",
       "signal": "卖出",
-      "close": 550.0555,
+      "close": 550.0557,
       "supertrend": 595.8993
     },
     {
       "ticker": "META",
       "data_date": "2024-12-20",
       "signal": "卖出",
-      "close": 581.4677,
+      "close": 581.4678,
       "supertrend": 638.9582
     },
     {
@@ -1681,7 +1681,7 @@
       "data_date": "2025-07-30",
       "signal": "卖出",
       "close": 691.8636,
-      "supertrend": 736.4443
+      "supertrend": 736.4444
     },
     {
       "ticker": "META",
@@ -1694,7 +1694,7 @@
       "ticker": "META",
       "data_date": "2026-01-14",
       "signal": "卖出",
-      "close": 613.4705,
+      "close": 613.4706,
       "supertrend": 664.1368
     },
     {
@@ -1702,7 +1702,7 @@
       "data_date": "2026-02-12",
       "signal": "卖出",
       "close": 647.6464,
-      "supertrend": 728.788
+      "supertrend": 728.7879
     },
     {
       "ticker": "META",
@@ -1716,7 +1716,7 @@
       "data_date": "2026-07-29",
       "signal": "卖出",
       "close": 584.7012,
-      "supertrend": 657.6876
+      "supertrend": 657.6875
     },
     {
       "ticker": "META",
@@ -1876,7 +1876,7 @@
       "ticker": "MU",
       "data_date": "2024-09-03",
       "signal": "卖出",
-      "close": 88.0126,
+      "close": 88.0125,
       "supertrend": 104.7857
     },
     {
@@ -1925,7 +1925,7 @@
       "ticker": "MU",
       "data_date": "2025-11-20",
       "signal": "卖出",
-      "close": 201.1416,
+      "close": 201.1415,
       "supertrend": 255.3001
     },
     {
@@ -2080,7 +2080,7 @@
       "data_date": "2025-09-05",
       "signal": "卖出",
       "close": 166.3456,
-      "supertrend": 181.2832
+      "supertrend": 181.2831
     },
     {
       "ticker": "NVDA",
@@ -2101,7 +2101,7 @@
       "data_date": "2026-02-27",
       "signal": "卖出",
       "close": 176.4943,
-      "supertrend": 198.4266
+      "supertrend": 198.4265
     },
     {
       "ticker": "NVDA",
@@ -2128,7 +2128,7 @@
       "ticker": "ORCL",
       "data_date": "2023-07-07",
       "signal": "卖出",
-      "close": 109.8412,
+      "close": 109.8413,
       "supertrend": 118.1258
     },
     {
@@ -2156,7 +2156,7 @@
       "ticker": "ORCL",
       "data_date": "2024-04-15",
       "signal": "卖出",
-      "close": 116.5403,
+      "close": 116.5404,
       "supertrend": 125.1167
     },
     {
@@ -2170,8 +2170,8 @@
       "ticker": "ORCL",
       "data_date": "2024-07-30",
       "signal": "卖出",
-      "close": 132.2629,
-      "supertrend": 142.9693
+      "close": 132.2628,
+      "supertrend": 142.9692
     },
     {
       "ticker": "ORCL",
@@ -2199,7 +2199,7 @@
       "data_date": "2025-10-21",
       "signal": "卖出",
       "close": 271.5172,
-      "supertrend": 317.0911
+      "supertrend": 317.0912
     },
     {
       "ticker": "ORCL",
