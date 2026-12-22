@@ -23,6 +23,7 @@ MONITORS = [
     ("SMC", SCRIPTS_DIR / "smc_monitor.py", DATA_DIR / "smc" / "signals.json"),
     ("ST-pick", SCRIPTS_DIR / "st_pick_monitor.py", DATA_DIR / "st-pick" / "signals.json"),
     ("SMC-pick", SCRIPTS_DIR / "smc_pick_monitor.py", DATA_DIR / "smc-pick" / "signals.json"),
+    ("爆量大涨", SCRIPTS_DIR / "volume_surge.py", DATA_DIR / "volume-surge" / "signals.json"),
     ("短线风险", SCRIPTS_DIR / "short-risk.py", DATA_DIR / "drop" / "short-risk" / "RISK.txt"),
 ]
 
@@ -109,7 +110,17 @@ def run_monitor(label: str, script_path: Path, trigger_file: Path) -> dict:
     finished_at = now_bj()
     after_lines = read_trigger_lines(trigger_file)
     print(f"========== {label} 运行结束，退出码：{result.returncode} ==========")
+    extra = {}
+    if label == "爆量大涨":
+        payload = json.loads(trigger_file.read_text(encoding="utf-8")) if trigger_file.exists() else {}
+        extra = {"触发数量": len(payload.get("triggers", [])), "股票池": payload.get("pool_size"),
+                 "行情日期": payload.get("latest_date"), "异常/过期": payload.get("failure_count", 0)}
+        if result.returncode:
+            extra["说明"] = "更新失败，显示上次成功数据"
+        elif extra["异常/过期"]:
+            extra["说明"] = "部分行情不可用"
     return {
+        **extra,
         "模块": label,
         "状态": "成功" if result.returncode == 0 else "失败",
         "退出码": result.returncode,
@@ -117,8 +128,11 @@ def run_monitor(label: str, script_path: Path, trigger_file: Path) -> dict:
         "结束时间": finished_at.strftime("%Y-%m-%d %H:%M:%S"),
         "耗时秒": round((finished_at - started_at).total_seconds(), 1),
         "触发记录数": len(after_lines),
-        "本次新增触发": max(len(after_lines) - len(before_lines), 0),
-        "最新触发日期": latest_output_date(trigger_file, after_lines),
+        "本次新增触发": (len({(r["data_date"], r["ticker"]) for r in payload.get("history", [])}
+                         - {(r["data_date"], r["ticker"]) for r in map(json.loads, before_lines)})
+                         if label == "爆量大涨" and not result.returncode else max(len(after_lines) - len(before_lines), 0)),
+        "最新触发日期": (max((r["data_date"] for r in payload.get("history", [])), default="")
+                         if label == "爆量大涨" else latest_output_date(trigger_file, after_lines)),
     }
 
 
