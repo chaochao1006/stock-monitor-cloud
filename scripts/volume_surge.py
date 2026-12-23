@@ -4,6 +4,7 @@ import math
 import os
 import re
 import time
+from threading import local
 from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime
 from pathlib import Path
@@ -12,6 +13,13 @@ from zoneinfo import ZoneInfo
 import pandas as pd
 import pandas_market_calendars as mcal
 import requests
+
+if __package__:
+    from .super_trend_monitor import complete_latest_session
+else:
+    from super_trend_monitor import complete_latest_session
+
+_clients = local()
 
 ROOT = Path(os.getenv("REPORT_BASE_DIR", Path(__file__).resolve().parents[1] / "data"))
 FILE = ROOT / "volume-surge" / "signals.json"
@@ -60,7 +68,7 @@ def load_pool(day):
             time.sleep(4)
 
 
-def bars(ticker, payload, day):
+def bars(ticker, payload, day, schedule=None):
     if payload["meta"]["symbol"].upper() != ticker or payload["meta"]["dataGranularity"] != "1d":
         raise ValueError("行情代码或周期不一致")
     data = payload["indicators"]
@@ -70,6 +78,20 @@ def bars(ticker, payload, day):
     a = a.loc[:day].dropna()
     if not a.index.is_unique or not a.index.is_monotonic_increasing or a.empty:
         raise ValueError("日线缺失或日期异常")
+    # Repair before normalization so yesterday's adjustment factor stays intact.
+    if schedule is not None and a.index[-1] != pd.Timestamp(day):
+        prev = schedule.index[schedule.index < pd.Timestamp(day)][-1]
+        if a.index[-1] != prev:
+            raise ValueError("历史行情缺口超过一个交易日")
+        raw = a[["open", "high", "low", "close", "adj", "volume"]].copy()
+        raw.columns = ["Open", "High", "Low", "Close", "Adjusted Close", "Volume"]
+        hourly = chart(ticker, "5d", "60m")
+        if hourly["chart"]["result"][0]["meta"]["symbol"].upper() != ticker:
+            raise ValueError("备用行情代码不一致")
+        fixed = complete_latest_session(raw, hourly, day, schedule)
+        fixed.columns = ["open", "high", "low", "close", "adj", "volume"]
+        a = fixed
+        a.attrs["recovered"] = True
     scale = a.adj / a.close
     cols = ["open", "high", "low", "close"]
     a[cols] = a[cols].mul(scale/scale.iloc[-1], axis=0)
@@ -102,20 +124,53 @@ def signal(ticker, cap, a, day, prev):
                 position_pct=round(float(pos*100),4), cap_usd_yi=round(cap/1e8,2))
 
 
-def fetch(ticker, day):
-    for attempt in range(3):
+def chart(ticker, period, interval):
+    if not hasattr(_clients, "session"):
+        _clients.session = requests.Session()
+    params = {"range": period, "interval": interval, "includePrePost": "false"}
+    for host in ("query1", "query2"):
         try:
-            url = f"https://query{1+attempt%2}.finance.yahoo.com/v8/finance/chart/{ticker}"
-            r = requests.get(url, params={"range":"2y","interval":"1d"}, headers=HEADERS, timeout=12)
+            url = f"https://{host}.finance.yahoo.com/v8/finance/chart/{ticker}"
+            r = _clients.session.get(url, params=params, headers=HEADERS, timeout=12)
             r.raise_for_status()
-            frame = bars(ticker, r.json()["chart"]["result"][0], day)
-            if frame.index[-1] != pd.Timestamp(day):
-                raise ValueError("行情未更新")
-            return frame
+            result = r.json()
+            if not result["chart"]["result"]:
+                raise ValueError("缺少行情")
+            return result
         except Exception:
-            if attempt == 2:
+            if host == "query2":
                 raise
-            time.sleep(2+attempt*3)
+            time.sleep(1)
+
+
+def below_volume_threshold(block, day, schedule):
+    """Only rule out a non-hit when the dated volume and final quote agree."""
+    meta = block["meta"]
+    dates = schedule.index[schedule.index <= pd.Timestamp(day)][-21:]
+    stamps = block.get("timestamp") or []
+    if len(dates) != 21 or len(stamps) < 21 or meta.get("dataGranularity") != "1d":
+        return False
+    if meta.get("exchangeTimezoneName") != "America/New_York":
+        return False
+    close = schedule.loc[day, "market_close"]
+    quoted = pd.Timestamp(meta.get("regularMarketTime", 0), unit="s", tz="UTC")
+    if quoted < close - pd.Timedelta(minutes=1) or quoted.tz_convert("America/New_York").date().isoformat() != day:
+        return False
+    actual = pd.to_datetime(stamps[-21:], unit="s", utc=True).tz_convert("America/New_York").tz_localize(None).normalize()
+    volumes = block["indicators"]["quote"][0]["volume"][-21:]
+    if len(volumes) != 21 or not actual.equals(dates) or any(not x or x <= 0 for x in volumes):
+        return False
+    return volumes[-1] == meta.get("regularMarketVolume") and 20*volumes[-1] < 3*sum(volumes[:-1])
+
+
+def fetch(ticker, day, schedule):
+    daily = chart(ticker, "2y", "1d")
+    block = daily["chart"]["result"][0]
+    if block["meta"]["symbol"].upper() != ticker:
+        raise ValueError("行情代码不一致")
+    if below_volume_threshold(block, day, schedule):
+        return None
+    return bars(ticker, block, day, schedule)
 
 
 def merge(old, updates, cutoff, day, failed):
@@ -139,7 +194,9 @@ def run(snapshot=None, cache=None, now=None, path=FILE):
     pairs = {d:p for p,d in zip(sessions,sessions[1:]) if d >= start}
     def scan(t):
         try:
-            frame = bars(t,json.loads((cache/(t+".json")).read_text()),day) if cache else fetch(t,day)
+            frame = bars(t,json.loads((cache/(t+".json")).read_text()),day) if cache else fetch(t,day,schedule)
+            if frame is None:
+                return [], None, False, True
             if frame.index[-1] != pd.Timestamp(day):
                 raise ValueError("行情未更新")
             if cache:
@@ -148,21 +205,27 @@ def run(snapshot=None, cache=None, now=None, path=FILE):
             else:
                 days = [day]
             hits = [signal(t,stocks[t],frame.loc[:k],k,pairs[k]) for k in days]
-            return [h for h in hits if h],None
+            return [h for h in hits if h], None, frame.attrs.get('recovered', False), False
         except Exception as exc:
-            return [],str(exc)[:120]
-    updates, failed = [], {}
+            return [], str(exc)[:120], False, False
+    updates, failed, recovered, excluded = [], {}, 0, 0
     with ThreadPoolExecutor(4 if cache else 8) as executor:
-        for t,(hits,error) in zip(stocks,executor.map(scan,stocks)):
+        for i,(t,(hits,error,used,below)) in enumerate(zip(stocks,executor.map(scan,stocks)),1):
+            excluded += int(below)
+            recovered += int(used)
+            if i % 200 == 0:
+                print(i, '补齐', recovered, '失败', len(failed), flush=True)
             if error:
                 failed[t] = error
             updates.extend(hits)
     if not stocks or len(failed) > .05*len(stocks):
         raise RuntimeError(f"数据覆盖不足，保留上次结果。失败 {len(failed)}/{len(stocks)}，示例 {list(failed.items())[:2]}")
+    if failed:
+        print('未通过校验', list(failed.items())[:10])
     history = merge(prior.get("history",[]),updates,cutoff,day,failed)
     payload = dict(module="volume-surge",latest_date=day,history_start=cutoff,pool_size=len(stocks),
                    run_time_cn=datetime.now(ZoneInfo("Asia/Shanghai")).isoformat(timespec="seconds"),
-                   failure_count=len(failed),failed_tickers=sorted(failed),history=history,
+                   below_volume_count=excluded, recovered_count=recovered, failure_count=len(failed),failed_tickers=sorted(failed),history=history,
                    triggers=[r for r in history if r["data_date"]==day],
                    initial_cap_date=day if cache else prior.get("initial_cap_date"))
     path.parent.mkdir(parents=True,exist_ok=True)

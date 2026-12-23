@@ -32,6 +32,45 @@ class DailyRecoveryTests(unittest.TestCase):
                              index=pd.bdate_range(end='2026-11-19', periods=20))
         return frame, payload, day, schedule
 
+    def test_volume_surge_repair_before_adjustment(self):
+        import volume_surge as surge
+        frame, hourly, day, schedule = self.fixture()
+        hourly['chart']['result'][0]['meta']['symbol'] = 'XYZ'
+        dates = frame.index.append(pd.DatetimeIndex([pd.Timestamp(day)]))
+        quote = {k.lower(): frame[k].tolist()+[None] for k in ['Open','High','Low','Close','Volume']}
+        daily = {'meta':{'symbol':'XYZ','dataGranularity':'1d'},
+                 'timestamp':[int(d.tz_localize('America/New_York').timestamp()) for d in dates],
+                 'indicators':{'quote':[quote], 'adjclose':[{'adjclose':[95.]*len(frame)+[None]}]}}
+        with patch.object(surge,'chart',return_value=hourly) as get:
+            a=surge.bars('XYZ',daily,day,schedule)
+            get.assert_called_once_with('XYZ','5d','60m')
+            self.assertAlmostEqual(a.close.iloc[-2],95.)
+            self.assertEqual(a.close.iloc[-1],101.)
+            self.assertEqual(a.volume.iloc[-1],9000.)
+            self.assertTrue(a.attrs['recovered'])
+            hourly['chart']['result'][0]['meta']['symbol']='BAD'
+            with self.assertRaisesRegex(ValueError,'代码不一致'):
+                surge.bars('XYZ',daily,day,schedule)
+            for k in quote:
+                quote[k][-1]=quote[k][0]
+            daily['indicators']['adjclose'][0]['adjclose'][-1]=101.
+            get.reset_mock()
+            surge.bars('XYZ',daily,day,schedule)
+            get.assert_not_called()
+
+    def test_float32_at_quote_boundary(self):
+        frame, payload, day, schedule = self.fixture()
+        block=payload['chart']['result'][0]
+        prices=block['indicators']['quote'][0]
+        block['meta']['regularMarketDayLow']=99.02
+        prices['low']=[float(np.float32(99.02))]*len(prices['low'])
+        prices['open'][0]=prices['low'][0]
+        self.assertLess(prices['open'][0],99.02)
+        self.assertEqual(st.complete_latest_session(frame,payload,day,schedule).Open.iloc[-1],99.02)
+        prices['open'][0]=prices['low'][0]=99.01
+        with self.assertRaisesRegex(ValueError,'OHLC关系无效'):
+            st.complete_latest_session(frame,payload,day,schedule)
+
     def test_full_regular_session_only_preserves_adjusted_history(self):
         for early in (False, True):
             frame, payload, day, schedule = self.fixture(early)

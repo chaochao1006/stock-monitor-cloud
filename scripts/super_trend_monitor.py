@@ -108,6 +108,11 @@ def complete_latest_session(frame, payload, expected, schedule):
             or not np.isclose(prices.close.iloc[-1], close, rtol=1e-5, atol=1e-4)):
         raise ValueError('备用时段OHLC与最终常规交易日报价不一致')
     open_price = float(prices.open.iloc[0])
+    # Yahoo's hourly OHLC is float32; the quote uses decimal precision.
+    if open_price < low and np.float32(open_price) == np.float32(low):
+        open_price = low
+    if open_price > high and np.float32(open_price) == np.float32(high):
+        open_price = high
     if high < max(open_price, close, low) or low > min(open_price, close, high):
         raise ValueError('备用日线OHLC关系无效')
     # The quoted session must be the most recent actual market session. Its adjusted

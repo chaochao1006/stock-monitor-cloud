@@ -1,11 +1,18 @@
 {
   "module": "volume-surge",
-  "latest_date": "2026-12-21",
-  "history_start": "2026-09-22",
+  "latest_date": "2026-12-22",
+  "history_start": "2026-09-23",
   "pool_size": 1340,
-  "run_time_cn": "2026-12-22T18:20:38+08:00",
-  "failure_count": 0,
-  "failed_tickers": [],
+  "run_time_cn": "2026-12-23T11:19:18+08:00",
+  "below_volume_count": 1328,
+  "recovered_count": 4,
+  "failure_count": 4,
+  "failed_tickers": [
+    "BIO-B",
+    "MOG-B",
+    "TAP-A",
+    "WSO-B"
+  ],
   "history": [
     {
       "ticker": "ASTS",
@@ -688,17 +695,6 @@
       "cap_usd_yi": 76.71
     }
   ],
-  "triggers": [
-    {
-      "ticker": "ASTS",
-      "data_date": "2026-12-21",
-      "category": "低位爆量",
-      "close": 32.83,
-      "change_pct": 16.7496,
-      "volume_multiple20": 3.4726,
-      "position_pct": 5.6886,
-      "cap_usd_yi": 128.07
-    }
-  ],
+  "triggers": [],
   "initial_cap_date": "2026-12-21"
 }
