@@ -1,17 +1,14 @@
 {
   "module": "volume-surge",
-  "latest_date": "2026-12-22",
-  "history_start": "2026-09-23",
-  "pool_size": 1340,
-  "run_time_cn": "2026-12-23T11:19:18+08:00",
-  "below_volume_count": 1328,
-  "recovered_count": 4,
-  "failure_count": 4,
+  "latest_date": "2026-12-23",
+  "history_start": "2026-09-24",
+  "pool_size": 1333,
+  "run_time_cn": "2026-12-24T11:15:04+08:00",
+  "below_volume_count": 430,
+  "recovered_count": 1,
+  "failure_count": 1,
   "failed_tickers": [
-    "BIO-B",
-    "MOG-B",
-    "TAP-A",
-    "WSO-B"
+    "CIG-C"
   ],
   "history": [
     {
