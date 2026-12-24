@@ -16,9 +16,9 @@ import super_trend_monitor as st
 
 class DipTests(unittest.TestCase):
     def test_same_supertrend_rules_sell_only_and_exact_pool(self):
-        expected_pool = set('AAOI AMD AMZN APLD AXTI BE BMNR CBRS COHR COIN CRCL CRWV IONQ IREN LITE META MSTR MU NBIS NVDA ORCL PLTR QBTS RGTI SKHY SMCI SNDK SPCX TSLA'.split())
+        expected_pool = set('AAOI AMD AMZN ANT APLD AXTI BE BMNR CBRS COHR COIN CRCL CRWV IONQ IREN LITE META MSTR MU NBIS NVDA ORCL PLTR QBTS RGTI SKHY SMCI SNDK SPCX TSLA'.split())
         self.assertEqual(set(dip.STOCK_POOL), expected_pool)
-        self.assertEqual(len(dip.STOCK_POOL), 29)
+        self.assertEqual(len(dip.STOCK_POOL), 30)
         close = np.r_[np.full(10, 100.), 110., 90., 120., 70.]
         data = pd.DataFrame({'Open':close, 'High':close+1, 'Low':close-1, 'Close':close,
                              'Adjusted Close':close, 'Volume':1000},
@@ -32,7 +32,7 @@ class DipTests(unittest.TestCase):
         self.assertTrue(any(r['signal'] == '买入' for r in original['history']))
         self.assertEqual(actual['triggers'], [r for r in original['triggers'] if r['signal'] == '卖出'])
         self.assertEqual(actual['history'], [r for r in original['history'] if r['signal'] == '卖出'])
-        self.assertEqual(len(actual['triggers']), 29)
+        self.assertEqual(len(actual['triggers']), 30)
         self.assertEqual(actual['atr_length'], 10)
         self.assertEqual(actual['multiplier'], 3.)
         for row, old in zip(actual['records'], original['records']):
@@ -43,7 +43,7 @@ class DipTests(unittest.TestCase):
              patch.object(st, 'session_dates', return_value=(str(schedule.index[len(data)].date()), schedule)):
             stale = dip.build_snapshot()
         self.assertEqual(stale['triggers'], [])
-        self.assertEqual(stale['stale_count'], 29)
+        self.assertEqual(stale['stale_count'], 30)
         with tempfile.TemporaryDirectory() as folder, patch.object(dip, 'OUTPUT', Path(folder)), \
              patch.object(dip, 'build_snapshot', return_value=actual):
             self.assertEqual(dip.main(), 0)
@@ -55,7 +55,7 @@ class DipTests(unittest.TestCase):
                'health':'正常','signal':'卖出','execution_date':'2026-11-23'}
         payload = {'module':'st-dip','schema_version':2,'data_interval':'1d','signal_filter':'sell_only',
                    'latest_date':'2026-11-20','generated_at_cn':'2026-11-23T12:00:00+08:00',
-                   'stock_pool_count':29,'success_count':29,'failure_count':0,'stale_count':0,
+                   'stock_pool_count':30,'success_count':30,'failure_count':0,'stale_count':0,
                    'records':[row], 'triggers':[row,dict(row,ticker='AMD',signal='买入'),
                                               dict(row,ticker='BE',health='行情过期')],
                    'history':[row,dict(row,ticker='AMD',signal='买入')]}

@@ -325,7 +325,7 @@ def render_super_trend(path=None, label="super-trend") -> None:
 def render_st_dip() -> None:
     st.header('ST-dip')
     st.caption('日线 Supertrend · Wilder ATR(10) × 3 · 只监控多头转空头的卖出信号；收盘确认，计划下一交易日开盘执行。')
-    st.caption('独立股票池为29只原股票。持续空头不会每天重复触发。')
+    st.caption('独立股票池为30只原股票。持续空头不会每天重复触发。')
     if not ST_DIP_PATH.exists():
         st.info('等待首次 ST-dip 云端更新。')
         return

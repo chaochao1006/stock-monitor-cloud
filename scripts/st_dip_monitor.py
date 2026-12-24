@@ -1,4 +1,4 @@
-"""Daily Supertrend sell flips for a separate 29-stock watchlist."""
+"""Daily Supertrend sell flips for a separate sell-signal watchlist."""
 from pathlib import Path
 import os
 
@@ -11,7 +11,7 @@ else:
 
 
 STOCK_POOL = [
-    'AAOI', 'AMD', 'AMZN', 'APLD', 'AXTI', 'BE', 'BMNR', 'CBRS', 'COHR', 'COIN',
+    'AAOI', 'AMD', 'AMZN', 'ANT', 'APLD', 'AXTI', 'BE', 'BMNR', 'CBRS', 'COHR', 'COIN',
     'CRCL', 'CRWV', 'IONQ', 'IREN', 'LITE', 'META', 'MSTR', 'MU', 'NBIS', 'NVDA',
     'ORCL', 'PLTR', 'QBTS', 'RGTI', 'SKHY', 'SMCI', 'SNDK', 'SPCX', 'TSLA',
 ]
