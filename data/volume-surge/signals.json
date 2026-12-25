@@ -1,15 +1,13 @@
 {
   "module": "volume-surge",
-  "latest_date": "2026-12-23",
-  "history_start": "2026-09-24",
-  "pool_size": 1333,
-  "run_time_cn": "2026-12-24T11:15:04+08:00",
-  "below_volume_count": 430,
-  "recovered_count": 1,
-  "failure_count": 1,
-  "failed_tickers": [
-    "CIG-C"
-  ],
+  "latest_date": "2026-12-24",
+  "history_start": "2026-09-25",
+  "pool_size": 1338,
+  "run_time_cn": "2026-12-25T11:04:32+08:00",
+  "below_volume_count": 13,
+  "recovered_count": 0,
+  "failure_count": 0,
+  "failed_tickers": [],
   "history": [
     {
       "ticker": "ASTS",
