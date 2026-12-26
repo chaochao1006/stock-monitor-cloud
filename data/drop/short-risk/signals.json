@@ -1,8 +1,8 @@
 {
   "module": "short-risk",
   "schema_version": 1,
-  "latest_date": "2026-12-24",
-  "generated_at_cn": "2026-12-25T11:46:13.441756+08:00",
+  "latest_date": "2026-12-25",
+  "generated_at_cn": "2026-12-26T10:59:53.788132+08:00",
   "records": [
     {
       "ticker": "NOK",
@@ -42,7 +42,7 @@
       "error": "",
       "data_warning": "",
       "data_date": "2026-12-24",
-      "health": "正常"
+      "health": "行情过期"
     },
     {
       "ticker": "XE",
@@ -83,7 +83,7 @@
       "error": "",
       "data_warning": "",
       "data_date": "2026-12-24",
-      "health": "正常"
+      "health": "行情过期"
     },
     {
       "ticker": "RKLB",
@@ -117,7 +117,7 @@
       "error": "",
       "data_warning": "",
       "data_date": "2026-12-24",
-      "health": "正常"
+      "health": "行情过期"
     },
     {
       "ticker": "NBIS",
@@ -153,7 +153,7 @@
       "error": "",
       "data_warning": "",
       "data_date": "2026-12-24",
-      "health": "正常"
+      "health": "行情过期"
     },
     {
       "ticker": "ARM",
@@ -192,7 +192,7 @@
       "error": "",
       "data_warning": "",
       "data_date": "2026-12-24",
-      "health": "正常"
+      "health": "行情过期"
     },
     {
       "ticker": "OPTX",
@@ -227,7 +227,7 @@
       "error": "",
       "data_warning": "",
       "data_date": "2026-12-24",
-      "health": "正常"
+      "health": "行情过期"
     },
     {
       "ticker": "GLW",
@@ -263,7 +263,7 @@
       "error": "",
       "data_warning": "",
       "data_date": "2026-12-24",
-      "health": "正常"
+      "health": "行情过期"
     },
     {
       "ticker": "COHR",
@@ -301,7 +301,7 @@
       "error": "",
       "data_warning": "",
       "data_date": "2026-12-24",
-      "health": "正常"
+      "health": "行情过期"
     },
     {
       "ticker": "LITE",
@@ -339,7 +339,7 @@
       "error": "",
       "data_warning": "",
       "data_date": "2026-12-24",
-      "health": "正常"
+      "health": "行情过期"
     },
     {
       "ticker": "MRVL",
@@ -377,7 +377,7 @@
       "error": "",
       "data_warning": "",
       "data_date": "2026-12-24",
-      "health": "正常"
+      "health": "行情过期"
     },
     {
       "ticker": "INTC",
@@ -413,7 +413,7 @@
       "error": "",
       "data_warning": "",
       "data_date": "2026-12-24",
-      "health": "正常"
+      "health": "行情过期"
     },
     {
       "ticker": "ALAB",
@@ -449,7 +449,7 @@
       "error": "",
       "data_warning": "",
       "data_date": "2026-12-24",
-      "health": "正常"
+      "health": "行情过期"
     },
     {
       "ticker": "CRWV",
@@ -490,7 +490,7 @@
       "error": "",
       "data_warning": "",
       "data_date": "2026-12-24",
-      "health": "正常"
+      "health": "行情过期"
     },
     {
       "ticker": "ORCL",
@@ -530,7 +530,7 @@
       "error": "",
       "data_warning": "",
       "data_date": "2026-12-24",
-      "health": "正常"
+      "health": "行情过期"
     },
     {
       "ticker": "NVTS",
@@ -565,7 +565,7 @@
       "error": "",
       "data_warning": "",
       "data_date": "2026-12-24",
-      "health": "正常"
+      "health": "行情过期"
     },
     {
       "ticker": "POET",
@@ -599,7 +599,7 @@
       "error": "",
       "data_warning": "",
       "data_date": "2026-12-24",
-      "health": "正常"
+      "health": "行情过期"
     },
     {
       "ticker": "DELL",
@@ -640,7 +640,7 @@
       "error": "",
       "data_warning": "",
       "data_date": "2026-12-24",
-      "health": "正常"
+      "health": "行情过期"
     },
     {
       "ticker": "BB",
@@ -685,7 +685,7 @@
       "error": "",
       "data_warning": "",
       "data_date": "2026-12-24",
-      "health": "正常"
+      "health": "行情过期"
     },
     {
       "ticker": "ONDS",
@@ -726,7 +726,7 @@
       "error": "",
       "data_warning": "",
       "data_date": "2026-12-24",
-      "health": "正常"
+      "health": "行情过期"
     },
     {
       "ticker": "SMR",
@@ -764,7 +764,7 @@
       "error": "",
       "data_warning": "",
       "data_date": "2026-12-24",
-      "health": "正常"
+      "health": "行情过期"
     },
     {
       "ticker": "OKLO",
@@ -803,7 +803,7 @@
       "error": "",
       "data_warning": "",
       "data_date": "2026-12-24",
-      "health": "正常"
+      "health": "行情过期"
     },
     {
       "ticker": "IONQ",
@@ -841,7 +841,7 @@
       "error": "",
       "data_warning": "",
       "data_date": "2026-12-24",
-      "health": "正常"
+      "health": "行情过期"
     },
     {
       "ticker": "QBTS",
@@ -875,7 +875,7 @@
       "error": "",
       "data_warning": "",
       "data_date": "2026-12-24",
-      "health": "正常"
+      "health": "行情过期"
     },
     {
       "ticker": "NVDA",
@@ -914,7 +914,7 @@
       "error": "",
       "data_warning": "",
       "data_date": "2026-12-24",
-      "health": "正常"
+      "health": "行情过期"
     },
     {
       "ticker": "AMZN",
@@ -957,7 +957,7 @@
       "error": "",
       "data_warning": "",
       "data_date": "2026-12-24",
-      "health": "正常"
+      "health": "行情过期"
     },
     {
       "ticker": "AMD",
@@ -996,7 +996,7 @@
       "error": "",
       "data_warning": "",
       "data_date": "2026-12-24",
-      "health": "正常"
+      "health": "行情过期"
     },
     {
       "ticker": "CRCL",
@@ -1035,7 +1035,7 @@
       "error": "",
       "data_warning": "",
       "data_date": "2026-12-24",
-      "health": "正常"
+      "health": "行情过期"
     },
     {
       "ticker": "FLY",
@@ -1071,7 +1071,7 @@
       "error": "",
       "data_warning": "",
       "data_date": "2026-12-24",
-      "health": "正常"
+      "health": "行情过期"
     },
     {
       "ticker": "CBRS",
@@ -1110,7 +1110,7 @@
       "error": "",
       "data_warning": "",
       "data_date": "2026-12-24",
-      "health": "正常"
+      "health": "行情过期"
     },
     {
       "ticker": "SIVEF",
@@ -1148,7 +1148,7 @@
       "error": "",
       "data_warning": "",
       "data_date": "2026-12-24",
-      "health": "正常"
+      "health": "行情过期"
     },
     {
       "ticker": "SHAZ",
@@ -1188,7 +1188,7 @@
       "error": "",
       "data_warning": "",
       "data_date": "2026-12-24",
-      "health": "正常"
+      "health": "行情过期"
     },
     {
       "ticker": "LUNR",
@@ -1226,7 +1226,7 @@
       "error": "",
       "data_warning": "",
       "data_date": "2026-12-24",
-      "health": "正常"
+      "health": "行情过期"
     },
     {
       "ticker": "ASTS",
@@ -1266,7 +1266,7 @@
       "error": "",
       "data_warning": "",
       "data_date": "2026-12-24",
-      "health": "正常"
+      "health": "行情过期"
     },
     {
       "ticker": "AAOI",
@@ -1298,7 +1298,7 @@
       "error": "",
       "data_warning": "",
       "data_date": "2026-12-24",
-      "health": "正常"
+      "health": "行情过期"
     },
     {
       "ticker": "SPCX",
@@ -1339,7 +1339,7 @@
       "error": "",
       "data_warning": "",
       "data_date": "2026-12-24",
-      "health": "正常"
+      "health": "行情过期"
     },
     {
       "ticker": "RDW",
@@ -1375,7 +1375,7 @@
       "error": "",
       "data_warning": "",
       "data_date": "2026-12-24",
-      "health": "正常"
+      "health": "行情过期"
     },
     {
       "ticker": "QCOM",
@@ -1414,7 +1414,7 @@
       "error": "",
       "data_warning": "",
       "data_date": "2026-12-24",
-      "health": "正常"
+      "health": "行情过期"
     },
     {
       "ticker": "COIN",
@@ -1453,7 +1453,7 @@
       "error": "",
       "data_warning": "",
       "data_date": "2026-12-24",
-      "health": "正常"
+      "health": "行情过期"
     },
     {
       "ticker": "VELO",
@@ -1485,7 +1485,7 @@
       "error": "",
       "data_warning": "",
       "data_date": "2026-12-24",
-      "health": "正常"
+      "health": "行情过期"
     },
     {
       "ticker": "MSFT",
@@ -1526,7 +1526,7 @@
       "error": "",
       "data_warning": "",
       "data_date": "2026-12-24",
-      "health": "正常"
+      "health": "行情过期"
     },
     {
       "ticker": "GOOG",
@@ -1567,7 +1567,7 @@
       "error": "",
       "data_warning": "",
       "data_date": "2026-12-24",
-      "health": "正常"
+      "health": "行情过期"
     },
     {
       "ticker": "AVGO",
@@ -1611,7 +1611,7 @@
       "error": "",
       "data_warning": "",
       "data_date": "2026-12-24",
-      "health": "正常"
+      "health": "行情过期"
     },
     {
       "ticker": "AMAT",
@@ -1646,7 +1646,7 @@
       "error": "",
       "data_warning": "",
       "data_date": "2026-12-24",
-      "health": "正常"
+      "health": "行情过期"
     },
     {
       "ticker": "AMKR",
@@ -1681,7 +1681,7 @@
       "error": "",
       "data_warning": "",
       "data_date": "2026-12-24",
-      "health": "正常"
+      "health": "行情过期"
     },
     {
       "ticker": "LRCX",
@@ -1716,7 +1716,7 @@
       "error": "",
       "data_warning": "",
       "data_date": "2026-12-24",
-      "health": "正常"
+      "health": "行情过期"
     },
     {
       "ticker": "SNDK",
@@ -1751,7 +1751,7 @@
       "error": "",
       "data_warning": "",
       "data_date": "2026-12-24",
-      "health": "正常"
+      "health": "行情过期"
     },
     {
       "ticker": "MU",
@@ -1789,7 +1789,7 @@
       "error": "",
       "data_warning": "",
       "data_date": "2026-12-24",
-      "health": "正常"
+      "health": "行情过期"
     },
     {
       "ticker": "TSLA",
@@ -1829,7 +1829,7 @@
       "error": "",
       "data_warning": "",
       "data_date": "2026-12-24",
-      "health": "正常"
+      "health": "行情过期"
     },
     {
       "ticker": "PLTR",
@@ -1873,7 +1873,7 @@
       "error": "",
       "data_warning": "",
       "data_date": "2026-12-24",
-      "health": "正常"
+      "health": "行情过期"
     },
     {
       "ticker": "IBM",
@@ -1914,7 +1914,7 @@
       "error": "",
       "data_warning": "",
       "data_date": "2026-12-24",
-      "health": "正常"
+      "health": "行情过期"
     },
     {
       "ticker": "FORM",
@@ -1949,7 +1949,7 @@
       "error": "",
       "data_warning": "",
       "data_date": "2026-12-24",
-      "health": "正常"
+      "health": "行情过期"
     },
     {
       "ticker": "MXL",
@@ -1985,7 +1985,7 @@
       "error": "",
       "data_warning": "",
       "data_date": "2026-12-24",
-      "health": "正常"
+      "health": "行情过期"
     },
     {
       "ticker": "MRNA",
@@ -2026,7 +2026,7 @@
       "error": "",
       "data_warning": "",
       "data_date": "2026-12-24",
-      "health": "正常"
+      "health": "行情过期"
     },
     {
       "ticker": "BE",
@@ -2066,7 +2066,7 @@
       "error": "",
       "data_warning": "",
       "data_date": "2026-12-24",
-      "health": "正常"
+      "health": "行情过期"
     },
     {
       "ticker": "NNE",
@@ -2104,7 +2104,7 @@
       "error": "",
       "data_warning": "",
       "data_date": "2026-12-24",
-      "health": "正常"
+      "health": "行情过期"
     },
     {
       "ticker": "INSP",
@@ -2138,7 +2138,7 @@
       "error": "",
       "data_warning": "",
       "data_date": "2026-12-24",
-      "health": "正常"
+      "health": "行情过期"
     },
     {
       "ticker": "BWAY",
@@ -2174,7 +2174,7 @@
       "error": "",
       "data_warning": "",
       "data_date": "2026-12-24",
-      "health": "正常"
+      "health": "行情过期"
     },
     {
       "ticker": "MANE",
@@ -2216,7 +2216,7 @@
       "error": "",
       "data_warning": "",
       "data_date": "2026-12-24",
-      "health": "正常"
+      "health": "行情过期"
     },
     {
       "ticker": "CRSP",
@@ -2248,7 +2248,7 @@
       "error": "",
       "data_warning": "",
       "data_date": "2026-12-24",
-      "health": "正常"
+      "health": "行情过期"
     },
     {
       "ticker": "TEM",
@@ -2288,7 +2288,7 @@
       "error": "",
       "data_warning": "",
       "data_date": "2026-12-24",
-      "health": "正常"
+      "health": "行情过期"
     },
     {
       "ticker": "QSI",
@@ -2325,7 +2325,7 @@
       "error": "",
       "data_warning": "",
       "data_date": "2026-12-24",
-      "health": "正常"
+      "health": "行情过期"
     },
     {
       "ticker": "ABCL",
@@ -2359,7 +2359,7 @@
       "error": "",
       "data_warning": "",
       "data_date": "2026-12-24",
-      "health": "正常"
+      "health": "行情过期"
     },
     {
       "ticker": "IBRX",
@@ -2391,7 +2391,7 @@
       "error": "",
       "data_warning": "",
       "data_date": "2026-12-24",
-      "health": "正常"
+      "health": "行情过期"
     },
     {
       "ticker": "TWST",
@@ -2431,7 +2431,7 @@
       "error": "",
       "data_warning": "",
       "data_date": "2026-12-24",
-      "health": "正常"
+      "health": "行情过期"
     },
     {
       "ticker": "ERAS",
@@ -2471,7 +2471,7 @@
       "error": "",
       "data_warning": "",
       "data_date": "2026-12-24",
-      "health": "正常"
+      "health": "行情过期"
     },
     {
       "ticker": "VST",
@@ -2514,7 +2514,7 @@
       "error": "",
       "data_warning": "",
       "data_date": "2026-12-24",
-      "health": "正常"
+      "health": "行情过期"
     },
     {
       "ticker": "CORZ",
@@ -2553,7 +2553,7 @@
       "error": "",
       "data_warning": "",
       "data_date": "2026-12-24",
-      "health": "正常"
+      "health": "行情过期"
     },
     {
       "ticker": "VRT",
@@ -2591,7 +2591,7 @@
       "error": "",
       "data_warning": "",
       "data_date": "2026-12-24",
-      "health": "正常"
+      "health": "行情过期"
     },
     {
       "ticker": "IREN",
@@ -2629,7 +2629,7 @@
       "error": "",
       "data_warning": "",
       "data_date": "2026-12-24",
-      "health": "正常"
+      "health": "行情过期"
     },
     {
       "ticker": "FLNC",
@@ -2669,7 +2669,7 @@
       "error": "",
       "data_warning": "",
       "data_date": "2026-12-24",
-      "health": "正常"
+      "health": "行情过期"
     },
     {
       "ticker": "AXTI",
@@ -2704,7 +2704,7 @@
       "error": "",
       "data_warning": "",
       "data_date": "2026-12-24",
-      "health": "正常"
+      "health": "行情过期"
     },
     {
       "ticker": "APP",
@@ -2748,7 +2748,7 @@
       "error": "",
       "data_warning": "",
       "data_date": "2026-12-24",
-      "health": "正常"
+      "health": "行情过期"
     },
     {
       "ticker": "RDNT",
@@ -2780,7 +2780,7 @@
       "error": "",
       "data_warning": "",
       "data_date": "2026-12-24",
-      "health": "正常"
+      "health": "行情过期"
     },
     {
       "ticker": "GEHC",
@@ -2820,7 +2820,7 @@
       "error": "",
       "data_warning": "",
       "data_date": "2026-12-24",
-      "health": "正常"
+      "health": "行情过期"
     },
     {
       "ticker": "ISRG",
@@ -2862,7 +2862,7 @@
       "error": "",
       "data_warning": "",
       "data_date": "2026-12-24",
-      "health": "正常"
+      "health": "行情过期"
     },
     {
       "ticker": "SDGR",
@@ -2898,7 +2898,7 @@
       "error": "",
       "data_warning": "",
       "data_date": "2026-12-24",
-      "health": "正常"
+      "health": "行情过期"
     },
     {
       "ticker": "RXRX",
@@ -2934,7 +2934,7 @@
       "error": "",
       "data_warning": "",
       "data_date": "2026-12-24",
-      "health": "正常"
+      "health": "行情过期"
     },
     {
       "ticker": "ABSI",
@@ -2966,7 +2966,7 @@
       "error": "",
       "data_warning": "",
       "data_date": "2026-12-24",
-      "health": "正常"
+      "health": "行情过期"
     },
     {
       "ticker": "RVMD",
@@ -3006,7 +3006,7 @@
       "error": "",
       "data_warning": "",
       "data_date": "2026-12-24",
-      "health": "正常"
+      "health": "行情过期"
     },
     {
       "ticker": "BNTX",
@@ -3038,7 +3038,7 @@
       "error": "",
       "data_warning": "",
       "data_date": "2026-12-24",
-      "health": "正常"
+      "health": "行情过期"
     },
     {
       "ticker": "IOVA",
@@ -3073,7 +3073,7 @@
       "error": "",
       "data_warning": "",
       "data_date": "2026-12-24",
-      "health": "正常"
+      "health": "行情过期"
     },
     {
       "ticker": "META",
@@ -3116,7 +3116,7 @@
       "error": "",
       "data_warning": "",
       "data_date": "2026-12-24",
-      "health": "正常"
+      "health": "行情过期"
     },
     {
       "ticker": "MSTR",
@@ -3154,7 +3154,7 @@
       "error": "",
       "data_warning": "",
       "data_date": "2026-12-24",
-      "health": "正常"
+      "health": "行情过期"
     },
     {
       "ticker": "SMCI",
@@ -3196,7 +3196,7 @@
       "error": "",
       "data_warning": "",
       "data_date": "2026-12-24",
-      "health": "正常"
+      "health": "行情过期"
     },
     {
       "ticker": "APLD",
@@ -3234,7 +3234,7 @@
       "error": "",
       "data_warning": "",
       "data_date": "2026-12-24",
-      "health": "正常"
+      "health": "行情过期"
     },
     {
       "ticker": "BMNR",
@@ -3275,7 +3275,7 @@
       "error": "",
       "data_warning": "",
       "data_date": "2026-12-24",
-      "health": "正常"
+      "health": "行情过期"
     },
     {
       "ticker": "SKHY",
@@ -3309,7 +3309,7 @@
       "error": "",
       "data_warning": "历史数据偏短，当前仅118个交易日。",
       "data_date": "2026-12-24",
-      "health": "正常"
+      "health": "行情过期"
     },
     {
       "ticker": "RGTI",
@@ -3344,7 +3344,7 @@
       "error": "",
       "data_warning": "",
       "data_date": "2026-12-24",
-      "health": "正常"
+      "health": "行情过期"
     },
     {
       "ticker": "ANT",
