@@ -19,6 +19,20 @@ spec.loader.exec_module(risk)
 
 
 class ShortRiskTableTests(unittest.TestCase):
+    def test_closed_session_matches_supertrend(self):
+        for stamp, expected in [
+            ('2026-12-24T13:14:59-05:00','2026-12-23'),
+            ('2026-12-24T13:15:00-05:00','2026-12-24'),
+            ('2026-12-25T18:00:00-05:00','2026-12-24'),
+            ('2026-12-27T22:00:00-05:00','2026-12-24'),
+            ('2026-12-28T16:14:00-05:00','2026-12-24'),
+            ('2026-12-28T16:15:00-05:00','2026-12-28'),
+            ('2027-01-01T20:00:00-05:00','2026-12-31'),
+        ]:
+            with self.subTest(stamp=stamp):
+                self.assertEqual(risk.latest_closed_us_trading_day(dt.datetime.fromisoformat(stamp)),
+                                 dt.date.fromisoformat(expected))
+
     def setUp(self):
         st.cache_data.clear()
 

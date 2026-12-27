@@ -120,31 +120,13 @@ def safe_float(value) -> Optional[float]:
         return None
 
 
-def eastern_now() -> dt.datetime:
-    """获取当前美东时间。"""
-
-    return dt.datetime.now(ZoneInfo("America/New_York"))
-
-
-def previous_weekday(day: dt.date) -> dt.date:
-    """返回指定日期之前最近的工作日。"""
-
-    day = day - dt.timedelta(days=1)
-    while day.weekday() >= 5:
-        day = day - dt.timedelta(days=1)
-    return day
-
-
 def latest_closed_us_trading_day(now_et: Optional[dt.datetime] = None) -> dt.date:
-    """估算最近一个已收盘美股交易日，节假日由行情数据自动回退到上一个可用交易日。"""
-
-    now_et = now_et or eastern_now()
-    today = now_et.date()
-    if today.weekday() >= 5:
-        return previous_weekday(today + dt.timedelta(days=1))
-    if now_et.time() < dt.time(17, 0):
-        return previous_weekday(today)
-    return today
+    """与 Supertrend 共用 NYSE 日历和实际收盘后 15 分钟的确认时间。"""
+    if __package__:
+        from .super_trend_monitor import session_dates
+    else:
+        from super_trend_monitor import session_dates
+    return dt.date.fromisoformat(session_dates(now_et)[0])
 
 
 def flatten_yfinance_columns(df: pd.DataFrame) -> pd.DataFrame:
@@ -455,13 +437,6 @@ def analyze_stock(ticker: str, target_day: dt.date) -> ShortRiskResult:
     return result
 
 
-def report_date_from_results(results: List[ShortRiskResult]) -> dt.date:
-    """使用最新有效交易日作为报告日期。"""
-
-    dates = [r.date for r in results if r.date is not None]
-    return max(dates) if dates else dt.date.today()
-
-
 def parse_trigger_symbol(symbol_text: str) -> str:
     """从RISK.txt的股票字段中提取纯股票代码。"""
 
@@ -555,11 +530,11 @@ def save_signal_details(results: List[ShortRiskResult], target_day: dt.date) -> 
     return path
 
 
-def run_monitor() -> Tuple[Path, Path, List[ShortRiskResult]]:
+def run_monitor(target_day: Optional[dt.date] = None) -> Tuple[Path, Path, List[ShortRiskResult]]:
     """执行完整短线风险监控流程。"""
 
     setup_logging()
-    target_day = latest_closed_us_trading_day()
+    target_day = target_day or latest_closed_us_trading_day()
     logging.info("开始短线反弹风险监控，共%s只股票；目标交易日：%s。", len(TICKERS), target_day)
     results: List[ShortRiskResult] = []
     for idx, ticker in enumerate(TICKERS, start=1):
@@ -572,8 +547,7 @@ def run_monitor() -> Tuple[Path, Path, List[ShortRiskResult]]:
         results.append(result)
         time.sleep(REQUEST_PAUSE_SECONDS)
 
-    report_date = report_date_from_results(results)
-    txt_path = append_risk_txt(results, report_date)
+    txt_path = append_risk_txt(results, target_day)
     json_path = save_signal_details(results, target_day)
     logging.info("监控完成：JSON=%s TXT=%s", json_path, txt_path)
     return json_path, txt_path, results
@@ -582,7 +556,8 @@ def run_monitor() -> Tuple[Path, Path, List[ShortRiskResult]]:
 def main() -> int:
     """程序入口，供Spyder、命令行和计划任务直接运行。"""
 
-    json_path, txt_path, results = run_monitor()
+    target = latest_closed_us_trading_day()
+    json_path, txt_path, results = run_monitor(target)
     print("")
     print("美股短线反弹风险监控完成：")
     print(f"表格数据：{json_path}")
@@ -591,7 +566,6 @@ def main() -> int:
         from .super_trend_monitor import snapshot_exit_code
     else:
         from super_trend_monitor import snapshot_exit_code
-    target = latest_closed_us_trading_day()
     fresh = sum(not row.error and row.date == target for row in results)
     print(f'短线风险：{fresh}/{len(results)} 最新交易日行情正常', flush=True)
     return snapshot_exit_code({'stock_pool_count':len(results),'success_count':fresh}, '短线风险')
