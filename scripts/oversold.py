@@ -11,10 +11,8 @@ import pandas as pd
 
 if __package__:
     from . import super_trend_monitor as st
-    from .history_retention import history_cutoff
 else:
     import super_trend_monitor as st
-    from history_retention import history_cutoff
 
 OUTPUT = Path(os.environ.get("REPORT_BASE_DIR", Path(__file__).resolve().parents[1]/"data"))/"oversold"/"signals.json"
 ZONES = ("", "一般超跌", "深度超跌", "极度超跌")
@@ -135,9 +133,13 @@ def analyze(ticker, frame, day, cutoff):
     return events,current
 
 
+def history_start(day):
+    return (pd.Timestamp(day) - pd.DateOffset(months=6)).date().isoformat()
+
+
 def build(fetch=st.fetch_daily):
     day = st.session_dates()[0]
-    cutoff = history_cutoff()
+    cutoff = history_start(day)
     pool = list(dict.fromkeys(st.STOCK_POOL))
     old = json.loads(OUTPUT.read_text(encoding='utf8')) if OUTPUT.exists() else {}
     if old.get('latest_date','') > day:

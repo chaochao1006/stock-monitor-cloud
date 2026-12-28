@@ -6,6 +6,11 @@ import oversold as wt
 
 
 class OversoldTests(unittest.TestCase):
+    def test_rolling_six_months(self):
+        self.assertEqual(wt.history_start('2026-12-24'), '2026-06-24')
+        self.assertEqual(wt.history_start('2027-01-04'), '2026-07-04')
+        self.assertEqual(wt.history_start('2024-08-31'), '2024-02-29')
+
     def test_boundaries(self):
         self.assertEqual([wt.zone(x) for x in [-52.99,-53,-59.99,-60,-69.99,-70]], [0,1,1,2,2,3])
 
