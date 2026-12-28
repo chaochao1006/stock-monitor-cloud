@@ -11,8 +11,10 @@ import pandas as pd
 
 if __package__:
     from . import super_trend_monitor as st
+    from .bullish_ob import ob_status
 else:
     import super_trend_monitor as st
+    from bullish_ob import ob_status
 
 OUTPUT = Path(os.environ.get("REPORT_BASE_DIR", Path(__file__).resolve().parents[1]/"data"))/"oversold"/"signals.json"
 ZONES = ("", "一般超跌", "深度超跌", "极度超跌")
@@ -130,6 +132,7 @@ def analyze(ticker, frame, day, cutoff):
             else:
                 state = '等待金叉'
             current = dict(row,score=points,score_reason=reasons,state=state+(' · 绿Bull确认' if i in bull else ''))
+            current.update(ob_status(frame))
     return events,current
 
 

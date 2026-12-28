@@ -3,7 +3,7 @@
   "schema_version": 1,
   "latest_date": "2026-12-24",
   "history_start": "2026-06-24",
-  "generated_at_cn": "2026-12-28T14:41:49.288359+08:00",
+  "generated_at_cn": "2026-12-28T15:19:49.135359+08:00",
   "pool_size": 89,
   "stock_pool_count": 89,
   "success_count": 89,
@@ -4782,7 +4782,9 @@
       "signal": "",
       "score": 5,
       "score_reason": "WT1≤-60 +1、RSI6≤20 +1、低于MA20至少10% +1、近3日绿叉且快线在上 +2",
-      "state": "快线在上"
+      "state": "快线在上",
+      "swing_ob": "未触及 1.95–2.13",
+      "internal_ob": "未触及 1.95–2"
     },
     {
       "ticker": "RDNT",
@@ -4794,7 +4796,9 @@
       "signal": "深度超跌",
       "score": 3,
       "score_reason": "WT1≤-60 +1、触及布林下轨 +1、MACD负柱缩短 +1",
-      "state": "超跌加深"
+      "state": "超跌加深",
+      "swing_ob": "未触及 50.76–54.57",
+      "internal_ob": "未触及 57.75–61.045"
     }
   ]
 }
