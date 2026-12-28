@@ -25,6 +25,7 @@ MONITORS = [
     ("SMC-pick", SCRIPTS_DIR / "smc_pick_monitor.py", DATA_DIR / "smc-pick" / "signals.json"),
     ("爆量大涨", SCRIPTS_DIR / "volume_surge.py", DATA_DIR / "volume-surge" / "signals.json"),
     ("超跌", SCRIPTS_DIR / "oversold.py", DATA_DIR / "oversold" / "signals.json"),
+    ("多头订单块", SCRIPTS_DIR / "ob_monitor.py", DATA_DIR / "bullish-ob" / "signals.json"),
     ("短线风险", SCRIPTS_DIR / "short-risk.py", DATA_DIR / "drop" / "short-risk" / "RISK.txt"),
 ]
 
@@ -112,7 +113,7 @@ def run_monitor(label: str, script_path: Path, trigger_file: Path) -> dict:
     after_lines = read_trigger_lines(trigger_file)
     print(f"========== {label} 运行结束，退出码：{result.returncode} ==========")
     extra = {}
-    if label in ("爆量大涨", "超跌"):
+    if label in ("爆量大涨", "超跌", "多头订单块"):
         payload = json.loads(trigger_file.read_text(encoding="utf-8")) if trigger_file.exists() else {}
         extra = {"触发数量": len(payload.get("triggers", [])), "股票池": payload.get("pool_size"),
                  "行情日期": payload.get("latest_date"), "异常/过期": payload.get("failure_count", 0)}
@@ -131,9 +132,9 @@ def run_monitor(label: str, script_path: Path, trigger_file: Path) -> dict:
         "触发记录数": len(after_lines),
         "本次新增触发": (len({(r["data_date"], r["ticker"]) for r in payload.get("history", [])}
                          - {(r["data_date"], r["ticker"]) for r in map(json.loads, before_lines)})
-                         if label in ("爆量大涨", "超跌") and not result.returncode else max(len(after_lines) - len(before_lines), 0)),
+                         if label in ("爆量大涨", "超跌", "多头订单块") and not result.returncode else max(len(after_lines) - len(before_lines), 0)),
         "最新触发日期": (max((r["data_date"] for r in payload.get("history", [])), default="")
-                         if label in ("爆量大涨", "超跌") else latest_output_date(trigger_file, after_lines)),
+                         if label in ("爆量大涨", "超跌", "多头订单块") else latest_output_date(trigger_file, after_lines)),
     }
 
 

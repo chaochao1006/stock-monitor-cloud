@@ -15,7 +15,7 @@ class Block(NamedTuple):
     created: int
 
 
-def active_blocks(frame):
+def active_blocks(frame, *, timeline=None):
     high, low, close = (frame[k].to_numpy(dtype=float) for k in ('High', 'Low', 'Close'))
     previous = np.r_[close[0], close[:-1]]
     tr = np.maximum(high-low, np.maximum(abs(high-previous), abs(low-previous)))
@@ -28,12 +28,17 @@ def active_blocks(frame):
     parsed_high = np.where(wide, low, high)
     parsed_low = np.where(wide, high, low)
 
+    if timeline is not None:
+        timeline.update(visible=[[] for _ in high], lows=[[] for _ in high], breaks={}, atr=atr)
+
     def structure(length, swing=None):
+        kind = 'Swing' if swing is None else 'Internal'
         levels = {1: np.nan, -1: np.nan}
         origins, crossed = {}, set()
         leg = 0
         blocks = []
         trace = []
+        bias = 0
         for i in range(len(frame)):
             old = levels.copy()
             start = i-length
@@ -49,6 +54,8 @@ def active_blocks(frame):
                     levels[side] = low[start] if leg else high[start]
                     origins[side] = start
                     crossed.discard(side)
+                    if timeline is not None and side == -1:
+                        timeline['lows'][i].append((kind+' Low',low[start]))
             trace.append(levels.copy())
             for side in (1, -1):
                 if side in crossed or not (side*close[i] > side*levels[side]
@@ -59,11 +66,16 @@ def active_blocks(frame):
                     if not np.isfinite(outer) or levels[side] == outer:
                         continue
                 crossed.add(side)
+                if timeline is not None and swing is not None and side == 1:
+                    timeline['breaks'][i] = 'CHoCH' if bias == -1 else 'BOS'
+                bias = side
                 j = origins[side]
                 j += int(np.argmin(parsed_low[j:i]) if side==1 else np.argmax(parsed_high[j:i]))
                 blocks.insert(0, Block(parsed_high[j], parsed_low[j], side, i))
                 del blocks[100:]
             blocks = [b for b in blocks if (low[i]>=b.low if b.direction==1 else high[i]<=b.high)]
+            if timeline is not None:
+                timeline['visible'][i].extend((kind,b) for b in blocks[:5] if b.direction==1)
         # Wickline applies the display limit before separating bullish and bearish blocks.
         return trace, blocks[:5]
 
