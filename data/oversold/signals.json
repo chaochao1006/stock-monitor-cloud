@@ -1,15 +1,45 @@
 {
   "module": "oversold",
   "schema_version": 1,
-  "latest_date": "2026-12-24",
-  "history_start": "2026-06-24",
-  "generated_at_cn": "2026-12-28T15:19:49.135359+08:00",
+  "latest_date": "2026-12-28",
+  "history_start": "2026-06-28",
+  "generated_at_cn": "2026-12-29T11:25:38.434308+08:00",
   "pool_size": 89,
   "stock_pool_count": 89,
   "success_count": 89,
   "failure_count": 0,
   "failures": [],
   "history": [
+    {
+      "ticker": "VELO",
+      "data_date": "2026-12-28",
+      "close": 2.84,
+      "wt1": -49.2416,
+      "wt2": -49.594,
+      "zone": "区外",
+      "signal": "绿Bull",
+      "pivot_date": "2026-12-18"
+    },
+    {
+      "ticker": "RDW",
+      "data_date": "2026-12-28",
+      "close": 6.15,
+      "wt1": -26.7405,
+      "wt2": -29.2704,
+      "zone": "区外",
+      "signal": "绿Bull",
+      "pivot_date": "2026-12-18"
+    },
+    {
+      "ticker": "COIN",
+      "data_date": "2026-12-28",
+      "close": 98.08,
+      "wt1": -33.2146,
+      "wt2": -42.7817,
+      "zone": "区外",
+      "signal": "绿Bull",
+      "pivot_date": "2026-12-18"
+    },
     {
       "ticker": "SMR",
       "data_date": "2026-12-24",
@@ -4634,171 +4664,68 @@
       "zone": "区外",
       "signal": "绿Bull",
       "pivot_date": "2026-06-23"
-    },
-    {
-      "ticker": "MSTR",
-      "data_date": "2026-06-26",
-      "close": 82.31,
-      "wt1": -60.1086,
-      "wt2": -54.5905,
-      "zone": "深度超跌",
-      "signal": "深度超跌"
-    },
-    {
-      "ticker": "CRCL",
-      "data_date": "2026-06-26",
-      "close": 73.57,
-      "wt1": -53.8071,
-      "wt2": -50.9089,
-      "zone": "一般超跌",
-      "signal": "一般超跌"
-    },
-    {
-      "ticker": "BMNR",
-      "data_date": "2026-06-26",
-      "close": 13.56,
-      "wt1": -60.9821,
-      "wt2": -55.201,
-      "zone": "深度超跌",
-      "signal": "深度超跌"
-    },
-    {
-      "ticker": "MSTR",
-      "data_date": "2026-06-25",
-      "close": 85.33,
-      "wt1": -56.1555,
-      "wt2": -51.3835,
-      "zone": "一般超跌",
-      "signal": "一般超跌"
-    },
-    {
-      "ticker": "BMNR",
-      "data_date": "2026-06-25",
-      "close": 13.32,
-      "wt1": -56.2825,
-      "wt2": -52.6089,
-      "zone": "一般超跌",
-      "signal": "一般超跌"
-    },
-    {
-      "ticker": "SMR",
-      "data_date": "2026-06-24",
-      "close": 10.21,
-      "wt1": -12.2858,
-      "wt2": -19.1411,
-      "zone": "区外",
-      "signal": "绿Bull",
-      "pivot_date": "2026-06-16"
-    },
-    {
-      "ticker": "ISRG",
-      "data_date": "2026-06-24",
-      "close": 401.83,
-      "wt1": -53.0919,
-      "wt2": -48.3723,
-      "zone": "一般超跌",
-      "signal": "一般超跌"
     }
   ],
   "triggers": [
     {
-      "ticker": "SMR",
-      "data_date": "2026-12-24",
-      "close": 3.03,
-      "wt1": -46.2386,
-      "wt2": -51.5661,
+      "ticker": "VELO",
+      "data_date": "2026-12-28",
+      "close": 2.84,
+      "wt1": -49.2416,
+      "wt2": -49.594,
       "zone": "区外",
       "signal": "绿Bull",
-      "pivot_date": "2026-12-17"
+      "pivot_date": "2026-12-18"
     },
     {
-      "ticker": "RDNT",
-      "data_date": "2026-12-24",
-      "close": 62.95,
-      "wt1": -60.6937,
-      "wt2": -58.3639,
-      "zone": "深度超跌",
-      "signal": "深度超跌"
-    },
-    {
-      "ticker": "INTC",
-      "data_date": "2026-12-24",
-      "close": 57.07,
-      "wt1": -9.8006,
-      "wt2": -17.1501,
+      "ticker": "RDW",
+      "data_date": "2026-12-28",
+      "close": 6.15,
+      "wt1": -26.7405,
+      "wt2": -29.2704,
       "zone": "区外",
       "signal": "绿Bull",
-      "pivot_date": "2026-12-17"
+      "pivot_date": "2026-12-18"
     },
     {
-      "ticker": "GOOG",
-      "data_date": "2026-12-24",
-      "close": 289.2,
-      "wt1": -11.9486,
-      "wt2": -25.3156,
+      "ticker": "COIN",
+      "data_date": "2026-12-28",
+      "close": 98.08,
+      "wt1": -33.2146,
+      "wt2": -42.7817,
       "zone": "区外",
       "signal": "绿Bull",
-      "pivot_date": "2026-12-17"
-    },
-    {
-      "ticker": "CRCL",
-      "data_date": "2026-12-24",
-      "close": 47.91,
-      "wt1": -31.8432,
-      "wt2": -41.5914,
-      "zone": "区外",
-      "signal": "绿Bull",
-      "pivot_date": "2026-12-17"
-    },
-    {
-      "ticker": "APLD",
-      "data_date": "2026-12-24",
-      "close": 11.76,
-      "wt1": -42.4946,
-      "wt2": -43.9891,
-      "zone": "区外",
-      "signal": "绿Bull",
-      "pivot_date": "2026-12-17"
-    },
-    {
-      "ticker": "AAOI",
-      "data_date": "2026-12-24",
-      "close": 32.19,
-      "wt1": -45.4505,
-      "wt2": -44.1092,
-      "zone": "区外",
-      "signal": "绿Bull",
-      "pivot_date": "2026-12-17"
+      "pivot_date": "2026-12-18"
     }
   ],
   "records": [
     {
-      "ticker": "IBRX",
-      "data_date": "2026-12-24",
-      "close": 3.86,
-      "wt1": -62.9151,
-      "wt2": -65.4125,
+      "ticker": "RDNT",
+      "data_date": "2026-12-28",
+      "close": 62.16,
+      "wt1": -61.0664,
+      "wt2": -59.7132,
       "zone": "深度超跌",
       "signal": "",
-      "score": 5,
-      "score_reason": "WT1≤-60 +1、RSI6≤20 +1、低于MA20至少10% +1、近3日绿叉且快线在上 +2",
-      "state": "快线在上",
-      "swing_ob": "未触及 1.95–2.13",
-      "internal_ob": "未触及 1.95–2"
-    },
-    {
-      "ticker": "RDNT",
-      "data_date": "2026-12-24",
-      "close": 62.95,
-      "wt1": -60.6937,
-      "wt2": -58.3639,
-      "zone": "深度超跌",
-      "signal": "深度超跌",
       "score": 3,
       "score_reason": "WT1≤-60 +1、触及布林下轨 +1、MACD负柱缩短 +1",
       "state": "超跌加深",
       "swing_ob": "未触及 50.76–54.57",
       "internal_ob": "未触及 57.75–61.045"
+    },
+    {
+      "ticker": "IBRX",
+      "data_date": "2026-12-28",
+      "close": 3.79,
+      "wt1": -61.1796,
+      "wt2": -63.8297,
+      "zone": "深度超跌",
+      "signal": "",
+      "score": 2,
+      "score_reason": "WT1≤-60 +1、低于MA20至少10% +1",
+      "state": "快线在上",
+      "swing_ob": "未触及 1.95–2.13",
+      "internal_ob": "未触及 1.95–2"
     }
   ]
 }

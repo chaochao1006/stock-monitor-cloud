@@ -1,10 +1,10 @@
 {
   "module": "volume-surge",
-  "latest_date": "2026-12-24",
-  "history_start": "2026-09-26",
+  "latest_date": "2026-12-28",
+  "history_start": "2026-09-29",
   "pool_size": 1341,
-  "run_time_cn": "2026-12-26T10:59:00+08:00",
-  "below_volume_count": 15,
+  "run_time_cn": "2026-12-29T11:25:33+08:00",
+  "below_volume_count": 8,
   "recovered_count": 0,
   "failure_count": 0,
   "failed_tickers": [],
@@ -678,16 +678,6 @@
       "volume_multiple20": 5.436,
       "position_pct": 39.5472,
       "cap_usd_yi": 1290.05
-    },
-    {
-      "ticker": "KOD",
-      "data_date": "2026-09-28",
-      "category": "中位爆量",
-      "close": 89.92,
-      "change_pct": 177.9598,
-      "volume_multiple20": 44.9497,
-      "position_pct": 58.0217,
-      "cap_usd_yi": 76.71
     }
   ],
   "triggers": [],
