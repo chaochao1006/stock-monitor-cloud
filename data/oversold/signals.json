@@ -1,9 +1,9 @@
 {
   "module": "oversold",
   "schema_version": 1,
-  "latest_date": "2026-12-28",
-  "history_start": "2026-06-28",
-  "generated_at_cn": "2026-12-29T12:39:50.150171+08:00",
+  "latest_date": "2026-12-29",
+  "history_start": "2026-06-29",
+  "generated_at_cn": "2026-12-30T11:32:04.529507+08:00",
   "pool_size": 89,
   "stock_pool_count": 89,
   "success_count": 89,
@@ -4666,60 +4666,29 @@
       "pivot_date": "2026-06-23"
     }
   ],
-  "triggers": [
-    {
-      "ticker": "VELO",
-      "data_date": "2026-12-28",
-      "close": 2.84,
-      "wt1": -49.2416,
-      "wt2": -49.594,
-      "zone": "区外",
-      "signal": "绿Bull",
-      "pivot_date": "2026-12-18"
-    },
-    {
-      "ticker": "RDW",
-      "data_date": "2026-12-28",
-      "close": 6.15,
-      "wt1": -26.7405,
-      "wt2": -29.2704,
-      "zone": "区外",
-      "signal": "绿Bull",
-      "pivot_date": "2026-12-18"
-    },
-    {
-      "ticker": "COIN",
-      "data_date": "2026-12-28",
-      "close": 98.08,
-      "wt1": -33.2146,
-      "wt2": -42.7817,
-      "zone": "区外",
-      "signal": "绿Bull",
-      "pivot_date": "2026-12-18"
-    }
-  ],
+  "triggers": [],
   "records": [
     {
       "ticker": "RDNT",
-      "data_date": "2026-12-28",
-      "close": 62.16,
-      "wt1": -61.0664,
-      "wt2": -59.7132,
+      "data_date": "2026-12-29",
+      "close": 61.67,
+      "wt1": -60.7689,
+      "wt2": -60.4982,
       "zone": "深度超跌",
       "signal": "",
       "score": 3,
       "score_reason": "WT1≤-60 +1、触及布林下轨 +1、MACD负柱缩短 +1",
-      "state": "超跌加深",
+      "state": "拐头向上",
       "swing_ob": "未触及 50.76–54.57",
-      "internal_ob": "未触及 57.75–61.045"
+      "internal_ob": "触及后收回上方 57.75–61.045"
     },
     {
       "ticker": "IBRX",
-      "data_date": "2026-12-28",
-      "close": 3.79,
-      "wt1": -61.1796,
-      "wt2": -63.8297,
-      "zone": "深度超跌",
+      "data_date": "2026-12-29",
+      "close": 3.75,
+      "wt1": -59.5879,
+      "wt2": -62.1215,
+      "zone": "一般超跌",
       "signal": "",
       "score": 2,
       "score_reason": "WT1≤-60 +1、低于MA20至少10% +1",
