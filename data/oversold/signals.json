@@ -1,15 +1,24 @@
 {
   "module": "oversold",
   "schema_version": 1,
-  "latest_date": "2026-12-29",
-  "history_start": "2026-06-29",
-  "generated_at_cn": "2026-12-30T11:32:04.529507+08:00",
+  "latest_date": "2026-12-30",
+  "history_start": "2026-06-30",
+  "generated_at_cn": "2026-12-31T11:43:11.236649+08:00",
   "pool_size": 89,
   "stock_pool_count": 89,
   "success_count": 89,
   "failure_count": 0,
   "failures": [],
   "history": [
+    {
+      "ticker": "RDNT",
+      "data_date": "2026-12-30",
+      "close": 59.09,
+      "wt1": -60.8324,
+      "wt2": -60.8403,
+      "zone": "深度超跌",
+      "signal": "绿叉"
+    },
     {
       "ticker": "VELO",
       "data_date": "2026-12-28",
@@ -4666,32 +4675,42 @@
       "pivot_date": "2026-06-23"
     }
   ],
-  "triggers": [],
+  "triggers": [
+    {
+      "ticker": "RDNT",
+      "data_date": "2026-12-30",
+      "close": 59.09,
+      "wt1": -60.8324,
+      "wt2": -60.8403,
+      "zone": "深度超跌",
+      "signal": "绿叉"
+    }
+  ],
   "records": [
     {
       "ticker": "RDNT",
-      "data_date": "2026-12-29",
-      "close": 61.67,
-      "wt1": -60.7689,
-      "wt2": -60.4982,
+      "data_date": "2026-12-30",
+      "close": 59.09,
+      "wt1": -60.8324,
+      "wt2": -60.8403,
       "zone": "深度超跌",
-      "signal": "",
-      "score": 3,
-      "score_reason": "WT1≤-60 +1、触及布林下轨 +1、MACD负柱缩短 +1",
-      "state": "拐头向上",
+      "signal": "绿叉",
+      "score": 5,
+      "score_reason": "WT1≤-60 +1、RSI6≤20 +1、低于MA20至少10% +1、近3日绿叉且快线在上 +2",
+      "state": "绿叉出现",
       "swing_ob": "未触及 50.76–54.57",
-      "internal_ob": "触及后收回上方 57.75–61.045"
+      "internal_ob": "收盘在区内 57.75–61.045"
     },
     {
       "ticker": "IBRX",
-      "data_date": "2026-12-29",
-      "close": 3.75,
-      "wt1": -59.5879,
-      "wt2": -62.1215,
+      "data_date": "2026-12-30",
+      "close": 3.62,
+      "wt1": -58.1697,
+      "wt2": -60.4631,
       "zone": "一般超跌",
       "signal": "",
-      "score": 2,
-      "score_reason": "WT1≤-60 +1、低于MA20至少10% +1",
+      "score": 3,
+      "score_reason": "WT1≤-60 +1、RSI6≤20 +1、低于MA20至少10% +1",
       "state": "快线在上",
       "swing_ob": "未触及 1.95–2.13",
       "internal_ob": "未触及 1.95–2"
