@@ -1,9 +1,9 @@
 {
   "module": "oversold",
   "schema_version": 1,
-  "latest_date": "2026-12-30",
+  "latest_date": "2026-12-31",
   "history_start": "2026-06-30",
-  "generated_at_cn": "2026-12-31T11:43:11.236649+08:00",
+  "generated_at_cn": "2027-01-01T11:48:18.916922+08:00",
   "pool_size": 89,
   "stock_pool_count": 89,
   "success_count": 89,
@@ -4675,38 +4675,28 @@
       "pivot_date": "2026-06-23"
     }
   ],
-  "triggers": [
-    {
-      "ticker": "RDNT",
-      "data_date": "2026-12-30",
-      "close": 59.09,
-      "wt1": -60.8324,
-      "wt2": -60.8403,
-      "zone": "深度超跌",
-      "signal": "绿叉"
-    }
-  ],
+  "triggers": [],
   "records": [
     {
       "ticker": "RDNT",
-      "data_date": "2026-12-30",
-      "close": 59.09,
-      "wt1": -60.8324,
-      "wt2": -60.8403,
+      "data_date": "2026-12-31",
+      "close": 58.17,
+      "wt1": -61.9758,
+      "wt2": -61.1609,
       "zone": "深度超跌",
-      "signal": "绿叉",
-      "score": 5,
-      "score_reason": "WT1≤-60 +1、RSI6≤20 +1、低于MA20至少10% +1、近3日绿叉且快线在上 +2",
-      "state": "绿叉出现",
+      "signal": "",
+      "score": 3,
+      "score_reason": "WT1≤-60 +1、RSI6≤20 +1、低于MA20至少10% +1",
+      "state": "超跌加深",
       "swing_ob": "未触及 50.76–54.57",
       "internal_ob": "收盘在区内 57.75–61.045"
     },
     {
       "ticker": "IBRX",
-      "data_date": "2026-12-30",
-      "close": 3.62,
-      "wt1": -58.1697,
-      "wt2": -60.4631,
+      "data_date": "2026-12-31",
+      "close": 3.65,
+      "wt1": -57.0194,
+      "wt2": -58.9891,
       "zone": "一般超跌",
       "signal": "",
       "score": 3,

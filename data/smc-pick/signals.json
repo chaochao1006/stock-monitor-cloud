@@ -1,14 +1,14 @@
 {
   "data_interval": "1d",
-  "latest_date": "2026-12-30",
-  "generated_at_cn": "2026-12-31T11:42:34+08:00",
+  "latest_date": "2026-12-31",
+  "generated_at_cn": "2027-01-01T11:47:44+08:00",
   "stock_pool_count": 175,
   "pool_source": "标普500与纳指100_细分行业市值排序_20261116.xlsx",
   "module": "smc-pick",
   "records": [
     {
       "ticker": "AAPL",
-      "data_date": "2026-12-30",
+      "data_date": "2026-12-31",
       "health": "正常",
       "data_source": "Yahoo Chart API query1.finance.yahoo.com (verified 1d)",
       "last_event": "Swing BOS",
@@ -24,7 +24,7 @@
     },
     {
       "ticker": "DELL",
-      "data_date": "2026-12-30",
+      "data_date": "2026-12-31",
       "health": "正常",
       "data_source": "Yahoo Chart API query1.finance.yahoo.com (verified 1d)",
       "last_event": "Swing BOS",
@@ -39,7 +39,7 @@
     },
     {
       "ticker": "SNDK",
-      "data_date": "2026-12-30",
+      "data_date": "2026-12-31",
       "health": "正常",
       "data_source": "Yahoo Chart API query1.finance.yahoo.com (verified 1d)",
       "last_event": null,
@@ -55,7 +55,7 @@
     },
     {
       "ticker": "STX",
-      "data_date": "2026-12-30",
+      "data_date": "2026-12-31",
       "health": "正常",
       "data_source": "Yahoo Chart API query1.finance.yahoo.com (verified 1d)",
       "last_event": "Swing CHoCH",
@@ -71,7 +71,7 @@
     },
     {
       "ticker": "WDC",
-      "data_date": "2026-12-30",
+      "data_date": "2026-12-31",
       "health": "正常",
       "data_source": "Yahoo Chart API query1.finance.yahoo.com (verified 1d)",
       "last_event": "Swing CHoCH",
@@ -87,7 +87,7 @@
     },
     {
       "ticker": "HPE",
-      "data_date": "2026-12-30",
+      "data_date": "2026-12-31",
       "health": "正常",
       "data_source": "Yahoo Chart API query1.finance.yahoo.com (verified 1d)",
       "last_event": "Swing BOS",
@@ -102,7 +102,7 @@
     },
     {
       "ticker": "P",
-      "data_date": "2026-12-30",
+      "data_date": "2026-12-31",
       "health": "正常",
       "data_source": "Yahoo Chart API query1.finance.yahoo.com (verified 1d)",
       "last_event": "Swing BOS",
@@ -117,7 +117,7 @@
     },
     {
       "ticker": "NTAP",
-      "data_date": "2026-12-30",
+      "data_date": "2026-12-31",
       "health": "正常",
       "data_source": "Yahoo Chart API query1.finance.yahoo.com (verified 1d)",
       "last_event": "Swing CHoCH",
@@ -132,7 +132,7 @@
     },
     {
       "ticker": "HPQ",
-      "data_date": "2026-12-30",
+      "data_date": "2026-12-31",
       "health": "正常",
       "data_source": "Yahoo Chart API query1.finance.yahoo.com (verified 1d)",
       "last_event": "Swing CHoCH",
@@ -147,7 +147,7 @@
     },
     {
       "ticker": "SMCI",
-      "data_date": "2026-12-30",
+      "data_date": "2026-12-31",
       "health": "正常",
       "data_source": "Yahoo Chart API query1.finance.yahoo.com (verified 1d)",
       "last_event": "Swing BOS",
@@ -162,7 +162,7 @@
     },
     {
       "ticker": "NVDA",
-      "data_date": "2026-12-30",
+      "data_date": "2026-12-31",
       "health": "正常",
       "data_source": "Yahoo Chart API query1.finance.yahoo.com (verified 1d)",
       "last_event": "Swing BOS",
@@ -178,7 +178,7 @@
     },
     {
       "ticker": "AVGO",
-      "data_date": "2026-12-30",
+      "data_date": "2026-12-31",
       "health": "正常",
       "data_source": "Yahoo Chart API query1.finance.yahoo.com (verified 1d)",
       "last_event": "Swing BOS",
@@ -194,7 +194,7 @@
     },
     {
       "ticker": "MU",
-      "data_date": "2026-12-30",
+      "data_date": "2026-12-31",
       "health": "正常",
       "data_source": "Yahoo Chart API query1.finance.yahoo.com (verified 1d)",
       "last_event": "Swing CHoCH",
@@ -210,7 +210,7 @@
     },
     {
       "ticker": "AMD",
-      "data_date": "2026-12-30",
+      "data_date": "2026-12-31",
       "health": "正常",
       "data_source": "Yahoo Chart API query1.finance.yahoo.com (verified 1d)",
       "last_event": "Swing BOS",
@@ -226,7 +226,7 @@
     },
     {
       "ticker": "INTC",
-      "data_date": "2026-12-30",
+      "data_date": "2026-12-31",
       "health": "正常",
       "data_source": "Yahoo Chart API query1.finance.yahoo.com (verified 1d)",
       "last_event": "Swing BOS",
@@ -242,7 +242,7 @@
     },
     {
       "ticker": "TXN",
-      "data_date": "2026-12-30",
+      "data_date": "2026-12-31",
       "health": "正常",
       "data_source": "Yahoo Chart API query1.finance.yahoo.com (verified 1d)",
       "last_event": "Swing BOS",
@@ -258,7 +258,7 @@
     },
     {
       "ticker": "ADI",
-      "data_date": "2026-12-30",
+      "data_date": "2026-12-31",
       "health": "正常",
       "data_source": "Yahoo Chart API query1.finance.yahoo.com (verified 1d)",
       "last_event": "Swing BOS",
@@ -274,7 +274,7 @@
     },
     {
       "ticker": "QCOM",
-      "data_date": "2026-12-30",
+      "data_date": "2026-12-31",
       "health": "正常",
       "data_source": "Yahoo Chart API query1.finance.yahoo.com (verified 1d)",
       "last_event": "Swing BOS",
@@ -290,7 +290,7 @@
     },
     {
       "ticker": "MRVL",
-      "data_date": "2026-12-30",
+      "data_date": "2026-12-31",
       "health": "正常",
       "data_source": "Yahoo Chart API query1.finance.yahoo.com (verified 1d)",
       "last_event": "Swing CHoCH",
@@ -306,7 +306,7 @@
     },
     {
       "ticker": "MPWR",
-      "data_date": "2026-12-30",
+      "data_date": "2026-12-31",
       "health": "正常",
       "data_source": "Yahoo Chart API query1.finance.yahoo.com (verified 1d)",
       "last_event": "Swing BOS",
@@ -322,7 +322,7 @@
     },
     {
       "ticker": "NXPI",
-      "data_date": "2026-12-30",
+      "data_date": "2026-12-31",
       "health": "正常",
       "data_source": "Yahoo Chart API query1.finance.yahoo.com (verified 1d)",
       "last_event": "Swing BOS",
@@ -338,7 +338,7 @@
     },
     {
       "ticker": "MCHP",
-      "data_date": "2026-12-30",
+      "data_date": "2026-12-31",
       "health": "正常",
       "data_source": "Yahoo Chart API query1.finance.yahoo.com (verified 1d)",
       "last_event": "Swing CHoCH",
@@ -354,7 +354,7 @@
     },
     {
       "ticker": "ON",
-      "data_date": "2026-12-30",
+      "data_date": "2026-12-31",
       "health": "正常",
       "data_source": "Yahoo Chart API query1.finance.yahoo.com (verified 1d)",
       "last_event": "Swing CHoCH",
@@ -369,7 +369,7 @@
     },
     {
       "ticker": "SWKS",
-      "data_date": "2026-12-30",
+      "data_date": "2026-12-31",
       "health": "正常",
       "data_source": "Yahoo Chart API query1.finance.yahoo.com (verified 1d)",
       "last_event": "Swing CHoCH",
@@ -384,7 +384,7 @@
     },
     {
       "ticker": "MSFT",
-      "data_date": "2026-12-30",
+      "data_date": "2026-12-31",
       "health": "正常",
       "data_source": "Yahoo Chart API query1.finance.yahoo.com (verified 1d)",
       "last_event": "Swing CHoCH",
@@ -400,7 +400,7 @@
     },
     {
       "ticker": "PANW",
-      "data_date": "2026-12-30",
+      "data_date": "2026-12-31",
       "health": "正常",
       "data_source": "Yahoo Chart API query1.finance.yahoo.com (verified 1d)",
       "last_event": "Swing CHoCH",
@@ -416,7 +416,7 @@
     },
     {
       "ticker": "CRWD",
-      "data_date": "2026-12-30",
+      "data_date": "2026-12-31",
       "health": "正常",
       "data_source": "Yahoo Chart API query1.finance.yahoo.com (verified 1d)",
       "last_event": "Swing CHoCH",
@@ -432,7 +432,7 @@
     },
     {
       "ticker": "NOW",
-      "data_date": "2026-12-30",
+      "data_date": "2026-12-31",
       "health": "正常",
       "data_source": "Yahoo Chart API query1.finance.yahoo.com (verified 1d)",
       "last_event": "Swing CHoCH",
@@ -447,7 +447,7 @@
     },
     {
       "ticker": "FTNT",
-      "data_date": "2026-12-30",
+      "data_date": "2026-12-31",
       "health": "正常",
       "data_source": "Yahoo Chart API query1.finance.yahoo.com (verified 1d)",
       "last_event": "Swing BOS",
@@ -463,7 +463,7 @@
     },
     {
       "ticker": "TWLO",
-      "data_date": "2026-12-30",
+      "data_date": "2026-12-31",
       "health": "正常",
       "data_source": "Yahoo Chart API query1.finance.yahoo.com (verified 1d)",
       "last_event": "Swing BOS",
@@ -478,7 +478,7 @@
     },
     {
       "ticker": "GEN",
-      "data_date": "2026-12-30",
+      "data_date": "2026-12-31",
       "health": "正常",
       "data_source": "Yahoo Chart API query1.finance.yahoo.com (verified 1d)",
       "last_event": "Swing BOS",
@@ -493,7 +493,7 @@
     },
     {
       "ticker": "PLTR",
-      "data_date": "2026-12-30",
+      "data_date": "2026-12-31",
       "health": "正常",
       "data_source": "Yahoo Chart API query1.finance.yahoo.com (verified 1d)",
       "last_event": "Swing CHoCH",
@@ -509,7 +509,7 @@
     },
     {
       "ticker": "ORCL",
-      "data_date": "2026-12-30",
+      "data_date": "2026-12-31",
       "health": "正常",
       "data_source": "Yahoo Chart API query1.finance.yahoo.com (verified 1d)",
       "last_event": "Swing BOS",
@@ -524,7 +524,7 @@
     },
     {
       "ticker": "CRM",
-      "data_date": "2026-12-30",
+      "data_date": "2026-12-31",
       "health": "正常",
       "data_source": "Yahoo Chart API query1.finance.yahoo.com (verified 1d)",
       "last_event": "Swing BOS",
@@ -539,7 +539,7 @@
     },
     {
       "ticker": "CDNS",
-      "data_date": "2026-12-30",
+      "data_date": "2026-12-31",
       "health": "正常",
       "data_source": "Yahoo Chart API query1.finance.yahoo.com (verified 1d)",
       "last_event": "Swing BOS",
@@ -555,7 +555,7 @@
     },
     {
       "ticker": "SNPS",
-      "data_date": "2026-12-30",
+      "data_date": "2026-12-31",
       "health": "正常",
       "data_source": "Yahoo Chart API query1.finance.yahoo.com (verified 1d)",
       "last_event": "Swing CHoCH",
@@ -571,7 +571,7 @@
     },
     {
       "ticker": "DDOG",
-      "data_date": "2026-12-30",
+      "data_date": "2026-12-31",
       "health": "正常",
       "data_source": "Yahoo Chart API query1.finance.yahoo.com (verified 1d)",
       "last_event": "Swing CHoCH",
@@ -587,7 +587,7 @@
     },
     {
       "ticker": "PTC",
-      "data_date": "2026-12-30",
+      "data_date": "2026-12-31",
       "health": "正常",
       "data_source": "Yahoo Chart API query1.finance.yahoo.com (verified 1d)",
       "last_event": "Swing CHoCH",
@@ -602,7 +602,7 @@
     },
     {
       "ticker": "TYL",
-      "data_date": "2026-12-30",
+      "data_date": "2026-12-31",
       "health": "正常",
       "data_source": "Yahoo Chart API query1.finance.yahoo.com (verified 1d)",
       "last_event": "Swing CHoCH",
@@ -617,7 +617,7 @@
     },
     {
       "ticker": "FICO",
-      "data_date": "2026-12-30",
+      "data_date": "2026-12-31",
       "health": "正常",
       "data_source": "Yahoo Chart API query1.finance.yahoo.com (verified 1d)",
       "last_event": "Swing CHoCH",
@@ -632,7 +632,7 @@
     },
     {
       "ticker": "TRMB",
-      "data_date": "2026-12-30",
+      "data_date": "2026-12-31",
       "health": "正常",
       "data_source": "Yahoo Chart API query1.finance.yahoo.com (verified 1d)",
       "last_event": "Swing BOS",
@@ -647,7 +647,7 @@
     },
     {
       "ticker": "CSCO",
-      "data_date": "2026-12-30",
+      "data_date": "2026-12-31",
       "health": "正常",
       "data_source": "Yahoo Chart API query1.finance.yahoo.com (verified 1d)",
       "last_event": "Swing BOS",
@@ -663,7 +663,7 @@
     },
     {
       "ticker": "ANET",
-      "data_date": "2026-12-30",
+      "data_date": "2026-12-31",
       "health": "正常",
       "data_source": "Yahoo Chart API query1.finance.yahoo.com (verified 1d)",
       "last_event": "Swing BOS",
@@ -678,7 +678,7 @@
     },
     {
       "ticker": "MSI",
-      "data_date": "2026-12-30",
+      "data_date": "2026-12-31",
       "health": "正常",
       "data_source": "Yahoo Chart API query1.finance.yahoo.com (verified 1d)",
       "last_event": "Swing CHoCH",
@@ -693,7 +693,7 @@
     },
     {
       "ticker": "LITE",
-      "data_date": "2026-12-30",
+      "data_date": "2026-12-31",
       "health": "正常",
       "data_source": "Yahoo Chart API query1.finance.yahoo.com (verified 1d)",
       "last_event": "Swing BOS",
@@ -709,7 +709,7 @@
     },
     {
       "ticker": "CIEN",
-      "data_date": "2026-12-30",
+      "data_date": "2026-12-31",
       "health": "正常",
       "data_source": "Yahoo Chart API query1.finance.yahoo.com (verified 1d)",
       "last_event": "Swing BOS",
@@ -724,7 +724,7 @@
     },
     {
       "ticker": "FFIV",
-      "data_date": "2026-12-30",
+      "data_date": "2026-12-31",
       "health": "正常",
       "data_source": "Yahoo Chart API query1.finance.yahoo.com (verified 1d)",
       "last_event": "Swing CHoCH",
@@ -739,7 +739,7 @@
     },
     {
       "ticker": "AMAT",
-      "data_date": "2026-12-30",
+      "data_date": "2026-12-31",
       "health": "正常",
       "data_source": "Yahoo Chart API query1.finance.yahoo.com (verified 1d)",
       "last_event": "Swing CHoCH",
@@ -755,7 +755,7 @@
     },
     {
       "ticker": "LRCX",
-      "data_date": "2026-12-30",
+      "data_date": "2026-12-31",
       "health": "正常",
       "data_source": "Yahoo Chart API query1.finance.yahoo.com (verified 1d)",
       "last_event": "Swing CHoCH",
@@ -771,7 +771,7 @@
     },
     {
       "ticker": "KLAC",
-      "data_date": "2026-12-30",
+      "data_date": "2026-12-31",
       "health": "正常",
       "data_source": "Yahoo Chart API query1.finance.yahoo.com (verified 1d)",
       "last_event": "Swing CHoCH",
@@ -787,7 +787,7 @@
     },
     {
       "ticker": "TER",
-      "data_date": "2026-12-30",
+      "data_date": "2026-12-31",
       "health": "正常",
       "data_source": "Yahoo Chart API query1.finance.yahoo.com (verified 1d)",
       "last_event": "Swing CHoCH",
@@ -803,7 +803,7 @@
     },
     {
       "ticker": "Q",
-      "data_date": "2026-12-30",
+      "data_date": "2026-12-31",
       "health": "正常",
       "data_source": "Yahoo Chart API query1.finance.yahoo.com (verified 1d)",
       "last_event": "Swing BOS",
@@ -818,7 +818,7 @@
     },
     {
       "ticker": "IBM",
-      "data_date": "2026-12-30",
+      "data_date": "2026-12-31",
       "health": "正常",
       "data_source": "Yahoo Chart API query1.finance.yahoo.com (verified 1d)",
       "last_event": "Swing CHoCH",
@@ -833,7 +833,7 @@
     },
     {
       "ticker": "CTSH",
-      "data_date": "2026-12-30",
+      "data_date": "2026-12-31",
       "health": "正常",
       "data_source": "Yahoo Chart API query1.finance.yahoo.com (verified 1d)",
       "last_event": "Swing CHoCH",
@@ -848,7 +848,7 @@
     },
     {
       "ticker": "IT",
-      "data_date": "2026-12-30",
+      "data_date": "2026-12-31",
       "health": "正常",
       "data_source": "Yahoo Chart API query1.finance.yahoo.com (verified 1d)",
       "last_event": "Swing CHoCH",
@@ -863,7 +863,7 @@
     },
     {
       "ticker": "APH",
-      "data_date": "2026-12-30",
+      "data_date": "2026-12-31",
       "health": "正常",
       "data_source": "Yahoo Chart API query1.finance.yahoo.com (verified 1d)",
       "last_event": "Swing BOS",
@@ -878,7 +878,7 @@
     },
     {
       "ticker": "GLW",
-      "data_date": "2026-12-30",
+      "data_date": "2026-12-31",
       "health": "正常",
       "data_source": "Yahoo Chart API query1.finance.yahoo.com (verified 1d)",
       "last_event": "Swing CHoCH",
@@ -893,7 +893,7 @@
     },
     {
       "ticker": "COHR",
-      "data_date": "2026-12-30",
+      "data_date": "2026-12-31",
       "health": "正常",
       "data_source": "Yahoo Chart API query1.finance.yahoo.com (verified 1d)",
       "last_event": "Swing BOS",
@@ -908,7 +908,7 @@
     },
     {
       "ticker": "TEL",
-      "data_date": "2026-12-30",
+      "data_date": "2026-12-31",
       "health": "正常",
       "data_source": "Yahoo Chart API query1.finance.yahoo.com (verified 1d)",
       "last_event": "Swing CHoCH",
@@ -923,7 +923,7 @@
     },
     {
       "ticker": "FLEX",
-      "data_date": "2026-12-30",
+      "data_date": "2026-12-31",
       "health": "正常",
       "data_source": "Yahoo Chart API query1.finance.yahoo.com (verified 1d)",
       "last_event": "Swing BOS",
@@ -938,7 +938,7 @@
     },
     {
       "ticker": "JBL",
-      "data_date": "2026-12-30",
+      "data_date": "2026-12-31",
       "health": "正常",
       "data_source": "Yahoo Chart API query1.finance.yahoo.com (verified 1d)",
       "last_event": "Swing BOS",
@@ -953,7 +953,7 @@
     },
     {
       "ticker": "KEYS",
-      "data_date": "2026-12-30",
+      "data_date": "2026-12-31",
       "health": "正常",
       "data_source": "Yahoo Chart API query1.finance.yahoo.com (verified 1d)",
       "last_event": "Swing BOS",
@@ -968,7 +968,7 @@
     },
     {
       "ticker": "ROP",
-      "data_date": "2026-12-30",
+      "data_date": "2026-12-31",
       "health": "正常",
       "data_source": "Yahoo Chart API query1.finance.yahoo.com (verified 1d)",
       "last_event": "Swing CHoCH",
@@ -984,7 +984,7 @@
     },
     {
       "ticker": "TDY",
-      "data_date": "2026-12-30",
+      "data_date": "2026-12-31",
       "health": "正常",
       "data_source": "Yahoo Chart API query1.finance.yahoo.com (verified 1d)",
       "last_event": "Swing BOS",
@@ -999,7 +999,7 @@
     },
     {
       "ticker": "ZBRA",
-      "data_date": "2026-12-30",
+      "data_date": "2026-12-31",
       "health": "正常",
       "data_source": "Yahoo Chart API query1.finance.yahoo.com (verified 1d)",
       "last_event": "Swing CHoCH",
@@ -1014,7 +1014,7 @@
     },
     {
       "ticker": "VRSN",
-      "data_date": "2026-12-30",
+      "data_date": "2026-12-31",
       "health": "正常",
       "data_source": "Yahoo Chart API query1.finance.yahoo.com (verified 1d)",
       "last_event": "Swing BOS",
@@ -1029,7 +1029,7 @@
     },
     {
       "ticker": "AKAM",
-      "data_date": "2026-12-30",
+      "data_date": "2026-12-31",
       "health": "正常",
       "data_source": "Yahoo Chart API query1.finance.yahoo.com (verified 1d)",
       "last_event": "Swing CHoCH",
@@ -1044,7 +1044,7 @@
     },
     {
       "ticker": "CDW",
-      "data_date": "2026-12-30",
+      "data_date": "2026-12-31",
       "health": "正常",
       "data_source": "Yahoo Chart API query1.finance.yahoo.com (verified 1d)",
       "last_event": "Swing CHoCH",
@@ -1059,7 +1059,7 @@
     },
     {
       "ticker": "GOOGL",
-      "data_date": "2026-12-30",
+      "data_date": "2026-12-31",
       "health": "正常",
       "data_source": "Yahoo Chart API query1.finance.yahoo.com (verified 1d)",
       "last_event": "Swing BOS",
@@ -1075,7 +1075,7 @@
     },
     {
       "ticker": "GOOG",
-      "data_date": "2026-12-30",
+      "data_date": "2026-12-31",
       "health": "正常",
       "data_source": "Yahoo Chart API query1.finance.yahoo.com (verified 1d)",
       "last_event": "Swing BOS",
@@ -1091,7 +1091,7 @@
     },
     {
       "ticker": "META",
-      "data_date": "2026-12-30",
+      "data_date": "2026-12-31",
       "health": "正常",
       "data_source": "Yahoo Chart API query1.finance.yahoo.com (verified 1d)",
       "last_event": "Swing CHoCH",
@@ -1107,7 +1107,7 @@
     },
     {
       "ticker": "RDDT",
-      "data_date": "2026-12-30",
+      "data_date": "2026-12-31",
       "health": "正常",
       "data_source": "Yahoo Chart API query1.finance.yahoo.com (verified 1d)",
       "last_event": "Swing BOS",
@@ -1122,7 +1122,7 @@
     },
     {
       "ticker": "ECHO",
-      "data_date": "2026-12-30",
+      "data_date": "2026-12-31",
       "health": "正常",
       "data_source": "Yahoo Chart API query1.finance.yahoo.com (verified 1d)",
       "last_event": "Swing BOS",
@@ -1137,7 +1137,7 @@
     },
     {
       "ticker": "CMCSA",
-      "data_date": "2026-12-30",
+      "data_date": "2026-12-31",
       "health": "正常",
       "data_source": "Yahoo Chart API query1.finance.yahoo.com (verified 1d)",
       "last_event": "Swing CHoCH",
@@ -1152,7 +1152,7 @@
     },
     {
       "ticker": "CHTR",
-      "data_date": "2026-12-30",
+      "data_date": "2026-12-31",
       "health": "正常",
       "data_source": "Yahoo Chart API query1.finance.yahoo.com (verified 1d)",
       "last_event": "Swing BOS",
@@ -1167,7 +1167,7 @@
     },
     {
       "ticker": "AMZN",
-      "data_date": "2026-12-30",
+      "data_date": "2026-12-31",
       "health": "正常",
       "data_source": "Yahoo Chart API query1.finance.yahoo.com (verified 1d)",
       "last_event": "Swing BOS",
@@ -1183,7 +1183,7 @@
     },
     {
       "ticker": "TSLA",
-      "data_date": "2026-12-30",
+      "data_date": "2026-12-31",
       "health": "正常",
       "data_source": "Yahoo Chart API query1.finance.yahoo.com (verified 1d)",
       "last_event": "Swing BOS",
@@ -1199,7 +1199,7 @@
     },
     {
       "ticker": "GM",
-      "data_date": "2026-12-30",
+      "data_date": "2026-12-31",
       "health": "正常",
       "data_source": "Yahoo Chart API query1.finance.yahoo.com (verified 1d)",
       "last_event": "Swing BOS",
@@ -1214,7 +1214,7 @@
     },
     {
       "ticker": "GRMN",
-      "data_date": "2026-12-30",
+      "data_date": "2026-12-31",
       "health": "正常",
       "data_source": "Yahoo Chart API query1.finance.yahoo.com (verified 1d)",
       "last_event": "Swing BOS",
@@ -1229,7 +1229,7 @@
     },
     {
       "ticker": "BBY",
-      "data_date": "2026-12-30",
+      "data_date": "2026-12-31",
       "health": "正常",
       "data_source": "Yahoo Chart API query1.finance.yahoo.com (verified 1d)",
       "last_event": "Swing CHoCH",
@@ -1244,7 +1244,7 @@
     },
     {
       "ticker": "LLY",
-      "data_date": "2026-12-30",
+      "data_date": "2026-12-31",
       "health": "正常",
       "data_source": "Yahoo Chart API query1.finance.yahoo.com (verified 1d)",
       "last_event": "Swing BOS",
@@ -1259,7 +1259,7 @@
     },
     {
       "ticker": "JNJ",
-      "data_date": "2026-12-30",
+      "data_date": "2026-12-31",
       "health": "正常",
       "data_source": "Yahoo Chart API query1.finance.yahoo.com (verified 1d)",
       "last_event": "Swing BOS",
@@ -1274,7 +1274,7 @@
     },
     {
       "ticker": "MRK",
-      "data_date": "2026-12-30",
+      "data_date": "2026-12-31",
       "health": "正常",
       "data_source": "Yahoo Chart API query1.finance.yahoo.com (verified 1d)",
       "last_event": "Swing BOS",
@@ -1289,7 +1289,7 @@
     },
     {
       "ticker": "PFE",
-      "data_date": "2026-12-30",
+      "data_date": "2026-12-31",
       "health": "正常",
       "data_source": "Yahoo Chart API query1.finance.yahoo.com (verified 1d)",
       "last_event": "Swing BOS",
@@ -1304,7 +1304,7 @@
     },
     {
       "ticker": "BMY",
-      "data_date": "2026-12-30",
+      "data_date": "2026-12-31",
       "health": "正常",
       "data_source": "Yahoo Chart API query1.finance.yahoo.com (verified 1d)",
       "last_event": "Swing BOS",
@@ -1319,7 +1319,7 @@
     },
     {
       "ticker": "ZTS",
-      "data_date": "2026-12-30",
+      "data_date": "2026-12-31",
       "health": "正常",
       "data_source": "Yahoo Chart API query1.finance.yahoo.com (verified 1d)",
       "last_event": "Swing CHoCH",
@@ -1334,7 +1334,7 @@
     },
     {
       "ticker": "VTRS",
-      "data_date": "2026-12-30",
+      "data_date": "2026-12-31",
       "health": "正常",
       "data_source": "Yahoo Chart API query1.finance.yahoo.com (verified 1d)",
       "last_event": "Swing BOS",
@@ -1349,7 +1349,7 @@
     },
     {
       "ticker": "ABBV",
-      "data_date": "2026-12-30",
+      "data_date": "2026-12-31",
       "health": "正常",
       "data_source": "Yahoo Chart API query1.finance.yahoo.com (verified 1d)",
       "last_event": "Swing CHoCH",
@@ -1364,7 +1364,7 @@
     },
     {
       "ticker": "AMGN",
-      "data_date": "2026-12-30",
+      "data_date": "2026-12-31",
       "health": "正常",
       "data_source": "Yahoo Chart API query1.finance.yahoo.com (verified 1d)",
       "last_event": "Swing BOS",
@@ -1380,7 +1380,7 @@
     },
     {
       "ticker": "GILD",
-      "data_date": "2026-12-30",
+      "data_date": "2026-12-31",
       "health": "正常",
       "data_source": "Yahoo Chart API query1.finance.yahoo.com (verified 1d)",
       "last_event": "Swing BOS",
@@ -1396,7 +1396,7 @@
     },
     {
       "ticker": "VRTX",
-      "data_date": "2026-12-30",
+      "data_date": "2026-12-31",
       "health": "正常",
       "data_source": "Yahoo Chart API query1.finance.yahoo.com (verified 1d)",
       "last_event": "Swing BOS",
@@ -1412,7 +1412,7 @@
     },
     {
       "ticker": "REGN",
-      "data_date": "2026-12-30",
+      "data_date": "2026-12-31",
       "health": "正常",
       "data_source": "Yahoo Chart API query1.finance.yahoo.com (verified 1d)",
       "last_event": "Swing CHoCH",
@@ -1428,7 +1428,7 @@
     },
     {
       "ticker": "MRNA",
-      "data_date": "2026-12-30",
+      "data_date": "2026-12-31",
       "health": "正常",
       "data_source": "Yahoo Chart API query1.finance.yahoo.com (verified 1d)",
       "last_event": "Swing BOS",
@@ -1444,7 +1444,7 @@
     },
     {
       "ticker": "BIIB",
-      "data_date": "2026-12-30",
+      "data_date": "2026-12-31",
       "health": "正常",
       "data_source": "Yahoo Chart API query1.finance.yahoo.com (verified 1d)",
       "last_event": "Swing CHoCH",
@@ -1459,7 +1459,7 @@
     },
     {
       "ticker": "INCY",
-      "data_date": "2026-12-30",
+      "data_date": "2026-12-31",
       "health": "正常",
       "data_source": "Yahoo Chart API query1.finance.yahoo.com (verified 1d)",
       "last_event": "Swing BOS",
@@ -1474,7 +1474,7 @@
     },
     {
       "ticker": "TMO",
-      "data_date": "2026-12-30",
+      "data_date": "2026-12-31",
       "health": "正常",
       "data_source": "Yahoo Chart API query1.finance.yahoo.com (verified 1d)",
       "last_event": "Swing BOS",
@@ -1489,7 +1489,7 @@
     },
     {
       "ticker": "DHR",
-      "data_date": "2026-12-30",
+      "data_date": "2026-12-31",
       "health": "正常",
       "data_source": "Yahoo Chart API query1.finance.yahoo.com (verified 1d)",
       "last_event": "Swing CHoCH",
@@ -1504,7 +1504,7 @@
     },
     {
       "ticker": "A",
-      "data_date": "2026-12-30",
+      "data_date": "2026-12-31",
       "health": "正常",
       "data_source": "Yahoo Chart API query1.finance.yahoo.com (verified 1d)",
       "last_event": "Swing BOS",
@@ -1519,7 +1519,7 @@
     },
     {
       "ticker": "WAT",
-      "data_date": "2026-12-30",
+      "data_date": "2026-12-31",
       "health": "正常",
       "data_source": "Yahoo Chart API query1.finance.yahoo.com (verified 1d)",
       "last_event": "Swing BOS",
@@ -1534,7 +1534,7 @@
     },
     {
       "ticker": "IQV",
-      "data_date": "2026-12-30",
+      "data_date": "2026-12-31",
       "health": "正常",
       "data_source": "Yahoo Chart API query1.finance.yahoo.com (verified 1d)",
       "last_event": "Swing BOS",
@@ -1549,7 +1549,7 @@
     },
     {
       "ticker": "MTD",
-      "data_date": "2026-12-30",
+      "data_date": "2026-12-31",
       "health": "正常",
       "data_source": "Yahoo Chart API query1.finance.yahoo.com (verified 1d)",
       "last_event": "Swing BOS",
@@ -1564,7 +1564,7 @@
     },
     {
       "ticker": "ILMN",
-      "data_date": "2026-12-30",
+      "data_date": "2026-12-31",
       "health": "正常",
       "data_source": "Yahoo Chart API query1.finance.yahoo.com (verified 1d)",
       "last_event": "Swing BOS",
@@ -1579,7 +1579,7 @@
     },
     {
       "ticker": "CRL",
-      "data_date": "2026-12-30",
+      "data_date": "2026-12-31",
       "health": "正常",
       "data_source": "Yahoo Chart API query1.finance.yahoo.com (verified 1d)",
       "last_event": "Swing BOS",
@@ -1606,7 +1606,7 @@
     },
     {
       "ticker": "ISRG",
-      "data_date": "2026-12-30",
+      "data_date": "2026-12-31",
       "health": "正常",
       "data_source": "Yahoo Chart API query1.finance.yahoo.com (verified 1d)",
       "last_event": "Swing BOS",
@@ -1622,7 +1622,7 @@
     },
     {
       "ticker": "MDT",
-      "data_date": "2026-12-30",
+      "data_date": "2026-12-31",
       "health": "正常",
       "data_source": "Yahoo Chart API query1.finance.yahoo.com (verified 1d)",
       "last_event": "Swing CHoCH",
@@ -1637,7 +1637,7 @@
     },
     {
       "ticker": "SYK",
-      "data_date": "2026-12-30",
+      "data_date": "2026-12-31",
       "health": "正常",
       "data_source": "Yahoo Chart API query1.finance.yahoo.com (verified 1d)",
       "last_event": "Swing CHoCH",
@@ -1652,7 +1652,7 @@
     },
     {
       "ticker": "BSX",
-      "data_date": "2026-12-30",
+      "data_date": "2026-12-31",
       "health": "正常",
       "data_source": "Yahoo Chart API query1.finance.yahoo.com (verified 1d)",
       "last_event": "Swing CHoCH",
@@ -1667,7 +1667,7 @@
     },
     {
       "ticker": "EW",
-      "data_date": "2026-12-30",
+      "data_date": "2026-12-31",
       "health": "正常",
       "data_source": "Yahoo Chart API query1.finance.yahoo.com (verified 1d)",
       "last_event": "Swing BOS",
@@ -1682,7 +1682,7 @@
     },
     {
       "ticker": "BDX",
-      "data_date": "2026-12-30",
+      "data_date": "2026-12-31",
       "health": "正常",
       "data_source": "Yahoo Chart API query1.finance.yahoo.com (verified 1d)",
       "last_event": "Swing BOS",
@@ -1697,7 +1697,7 @@
     },
     {
       "ticker": "IDXX",
-      "data_date": "2026-12-30",
+      "data_date": "2026-12-31",
       "health": "正常",
       "data_source": "Yahoo Chart API query1.finance.yahoo.com (verified 1d)",
       "last_event": "Swing BOS",
@@ -1713,7 +1713,7 @@
     },
     {
       "ticker": "GEHC",
-      "data_date": "2026-12-30",
+      "data_date": "2026-12-31",
       "health": "正常",
       "data_source": "Yahoo Chart API query1.finance.yahoo.com (verified 1d)",
       "last_event": "Swing CHoCH",
@@ -1729,7 +1729,7 @@
     },
     {
       "ticker": "RMD",
-      "data_date": "2026-12-30",
+      "data_date": "2026-12-31",
       "health": "正常",
       "data_source": "Yahoo Chart API query1.finance.yahoo.com (verified 1d)",
       "last_event": "Swing BOS",
@@ -1744,7 +1744,7 @@
     },
     {
       "ticker": "DXCM",
-      "data_date": "2026-12-30",
+      "data_date": "2026-12-31",
       "health": "正常",
       "data_source": "Yahoo Chart API query1.finance.yahoo.com (verified 1d)",
       "last_event": "Swing CHoCH",
@@ -1760,7 +1760,7 @@
     },
     {
       "ticker": "STE",
-      "data_date": "2026-12-30",
+      "data_date": "2026-12-31",
       "health": "正常",
       "data_source": "Yahoo Chart API query1.finance.yahoo.com (verified 1d)",
       "last_event": "Swing CHoCH",
@@ -1775,7 +1775,7 @@
     },
     {
       "ticker": "ZBH",
-      "data_date": "2026-12-30",
+      "data_date": "2026-12-31",
       "health": "正常",
       "data_source": "Yahoo Chart API query1.finance.yahoo.com (verified 1d)",
       "last_event": "Swing CHoCH",
@@ -1790,7 +1790,7 @@
     },
     {
       "ticker": "RVTY",
-      "data_date": "2026-12-30",
+      "data_date": "2026-12-31",
       "health": "正常",
       "data_source": "Yahoo Chart API query1.finance.yahoo.com (verified 1d)",
       "last_event": "Swing CHoCH",
@@ -1805,7 +1805,7 @@
     },
     {
       "ticker": "PODD",
-      "data_date": "2026-12-30",
+      "data_date": "2026-12-31",
       "health": "正常",
       "data_source": "Yahoo Chart API query1.finance.yahoo.com (verified 1d)",
       "last_event": "Swing CHoCH",
@@ -1820,7 +1820,7 @@
     },
     {
       "ticker": "MCK",
-      "data_date": "2026-12-30",
+      "data_date": "2026-12-31",
       "health": "正常",
       "data_source": "Yahoo Chart API query1.finance.yahoo.com (verified 1d)",
       "last_event": "Swing BOS",
@@ -1835,7 +1835,7 @@
     },
     {
       "ticker": "COR",
-      "data_date": "2026-12-30",
+      "data_date": "2026-12-31",
       "health": "正常",
       "data_source": "Yahoo Chart API query1.finance.yahoo.com (verified 1d)",
       "last_event": "Swing BOS",
@@ -1850,7 +1850,7 @@
     },
     {
       "ticker": "CAH",
-      "data_date": "2026-12-30",
+      "data_date": "2026-12-31",
       "health": "正常",
       "data_source": "Yahoo Chart API query1.finance.yahoo.com (verified 1d)",
       "last_event": "Swing BOS",
@@ -1865,7 +1865,7 @@
     },
     {
       "ticker": "HSIC",
-      "data_date": "2026-12-30",
+      "data_date": "2026-12-31",
       "health": "正常",
       "data_source": "Yahoo Chart API query1.finance.yahoo.com (verified 1d)",
       "last_event": "Swing BOS",
@@ -1880,7 +1880,7 @@
     },
     {
       "ticker": "CVS",
-      "data_date": "2026-12-30",
+      "data_date": "2026-12-31",
       "health": "正常",
       "data_source": "Yahoo Chart API query1.finance.yahoo.com (verified 1d)",
       "last_event": "Swing BOS",
@@ -1895,7 +1895,7 @@
     },
     {
       "ticker": "LH",
-      "data_date": "2026-12-30",
+      "data_date": "2026-12-31",
       "health": "正常",
       "data_source": "Yahoo Chart API query1.finance.yahoo.com (verified 1d)",
       "last_event": "Swing BOS",
@@ -1910,7 +1910,7 @@
     },
     {
       "ticker": "DGX",
-      "data_date": "2026-12-30",
+      "data_date": "2026-12-31",
       "health": "正常",
       "data_source": "Yahoo Chart API query1.finance.yahoo.com (verified 1d)",
       "last_event": "Swing BOS",
@@ -1925,7 +1925,7 @@
     },
     {
       "ticker": "DVA",
-      "data_date": "2026-12-30",
+      "data_date": "2026-12-31",
       "health": "正常",
       "data_source": "Yahoo Chart API query1.finance.yahoo.com (verified 1d)",
       "last_event": "Swing CHoCH",
@@ -1940,7 +1940,7 @@
     },
     {
       "ticker": "HCA",
-      "data_date": "2026-12-30",
+      "data_date": "2026-12-31",
       "health": "正常",
       "data_source": "Yahoo Chart API query1.finance.yahoo.com (verified 1d)",
       "last_event": "Swing BOS",
@@ -1955,7 +1955,7 @@
     },
     {
       "ticker": "UHS",
-      "data_date": "2026-12-30",
+      "data_date": "2026-12-31",
       "health": "正常",
       "data_source": "Yahoo Chart API query1.finance.yahoo.com (verified 1d)",
       "last_event": "Swing BOS",
@@ -1970,7 +1970,7 @@
     },
     {
       "ticker": "VEEV",
-      "data_date": "2026-12-30",
+      "data_date": "2026-12-31",
       "health": "正常",
       "data_source": "Yahoo Chart API query1.finance.yahoo.com (verified 1d)",
       "last_event": "Swing CHoCH",
@@ -1985,7 +1985,7 @@
     },
     {
       "ticker": "SOLV",
-      "data_date": "2026-12-30",
+      "data_date": "2026-12-31",
       "health": "正常",
       "data_source": "Yahoo Chart API query1.finance.yahoo.com (verified 1d)",
       "last_event": "Swing CHoCH",
@@ -2000,7 +2000,7 @@
     },
     {
       "ticker": "WST",
-      "data_date": "2026-12-30",
+      "data_date": "2026-12-31",
       "health": "正常",
       "data_source": "Yahoo Chart API query1.finance.yahoo.com (verified 1d)",
       "last_event": "Swing BOS",
@@ -2015,7 +2015,7 @@
     },
     {
       "ticker": "COO",
-      "data_date": "2026-12-30",
+      "data_date": "2026-12-31",
       "health": "正常",
       "data_source": "Yahoo Chart API query1.finance.yahoo.com (verified 1d)",
       "last_event": "Swing CHoCH",
@@ -2030,7 +2030,7 @@
     },
     {
       "ticker": "ALGN",
-      "data_date": "2026-12-30",
+      "data_date": "2026-12-31",
       "health": "正常",
       "data_source": "Yahoo Chart API query1.finance.yahoo.com (verified 1d)",
       "last_event": "Swing CHoCH",
@@ -2045,7 +2045,7 @@
     },
     {
       "ticker": "GE",
-      "data_date": "2026-12-30",
+      "data_date": "2026-12-31",
       "health": "正常",
       "data_source": "Yahoo Chart API query1.finance.yahoo.com (verified 1d)",
       "last_event": "Swing BOS",
@@ -2060,7 +2060,7 @@
     },
     {
       "ticker": "RTX",
-      "data_date": "2026-12-30",
+      "data_date": "2026-12-31",
       "health": "正常",
       "data_source": "Yahoo Chart API query1.finance.yahoo.com (verified 1d)",
       "last_event": "Swing BOS",
@@ -2075,7 +2075,7 @@
     },
     {
       "ticker": "LMT",
-      "data_date": "2026-12-30",
+      "data_date": "2026-12-31",
       "health": "正常",
       "data_source": "Yahoo Chart API query1.finance.yahoo.com (verified 1d)",
       "last_event": "Swing BOS",
@@ -2090,7 +2090,7 @@
     },
     {
       "ticker": "BA",
-      "data_date": "2026-12-30",
+      "data_date": "2026-12-31",
       "health": "正常",
       "data_source": "Yahoo Chart API query1.finance.yahoo.com (verified 1d)",
       "last_event": "Swing BOS",
@@ -2105,7 +2105,7 @@
     },
     {
       "ticker": "GD",
-      "data_date": "2026-12-30",
+      "data_date": "2026-12-31",
       "health": "正常",
       "data_source": "Yahoo Chart API query1.finance.yahoo.com (verified 1d)",
       "last_event": "Swing BOS",
@@ -2120,7 +2120,7 @@
     },
     {
       "ticker": "HWM",
-      "data_date": "2026-12-30",
+      "data_date": "2026-12-31",
       "health": "正常",
       "data_source": "Yahoo Chart API query1.finance.yahoo.com (verified 1d)",
       "last_event": "Swing BOS",
@@ -2135,7 +2135,7 @@
     },
     {
       "ticker": "NOC",
-      "data_date": "2026-12-30",
+      "data_date": "2026-12-31",
       "health": "正常",
       "data_source": "Yahoo Chart API query1.finance.yahoo.com (verified 1d)",
       "last_event": "Swing BOS",
@@ -2150,7 +2150,7 @@
     },
     {
       "ticker": "TDG",
-      "data_date": "2026-12-30",
+      "data_date": "2026-12-31",
       "health": "正常",
       "data_source": "Yahoo Chart API query1.finance.yahoo.com (verified 1d)",
       "last_event": "Swing BOS",
@@ -2165,7 +2165,7 @@
     },
     {
       "ticker": "HONA",
-      "data_date": "2026-12-30",
+      "data_date": "2026-12-31",
       "health": "正常",
       "data_source": "Yahoo Chart API query1.finance.yahoo.com (verified 1d)",
       "last_event": null,
@@ -2180,7 +2180,7 @@
     },
     {
       "ticker": "LHX",
-      "data_date": "2026-12-30",
+      "data_date": "2026-12-31",
       "health": "正常",
       "data_source": "Yahoo Chart API query1.finance.yahoo.com (verified 1d)",
       "last_event": "Swing BOS",
@@ -2195,7 +2195,7 @@
     },
     {
       "ticker": "TXT",
-      "data_date": "2026-12-30",
+      "data_date": "2026-12-31",
       "health": "正常",
       "data_source": "Yahoo Chart API query1.finance.yahoo.com (verified 1d)",
       "last_event": "Swing CHoCH",
@@ -2210,7 +2210,7 @@
     },
     {
       "ticker": "HII",
-      "data_date": "2026-12-30",
+      "data_date": "2026-12-31",
       "health": "正常",
       "data_source": "Yahoo Chart API query1.finance.yahoo.com (verified 1d)",
       "last_event": "Swing BOS",
@@ -2225,7 +2225,7 @@
     },
     {
       "ticker": "GEV",
-      "data_date": "2026-12-30",
+      "data_date": "2026-12-31",
       "health": "正常",
       "data_source": "Yahoo Chart API query1.finance.yahoo.com (verified 1d)",
       "last_event": "Swing BOS",
@@ -2240,7 +2240,7 @@
     },
     {
       "ticker": "GNRC",
-      "data_date": "2026-12-30",
+      "data_date": "2026-12-31",
       "health": "正常",
       "data_source": "Yahoo Chart API query1.finance.yahoo.com (verified 1d)",
       "last_event": "Swing BOS",
@@ -2255,7 +2255,7 @@
     },
     {
       "ticker": "ETN",
-      "data_date": "2026-12-30",
+      "data_date": "2026-12-31",
       "health": "正常",
       "data_source": "Yahoo Chart API query1.finance.yahoo.com (verified 1d)",
       "last_event": "Swing CHoCH",
@@ -2270,7 +2270,7 @@
     },
     {
       "ticker": "EMR",
-      "data_date": "2026-12-30",
+      "data_date": "2026-12-31",
       "health": "正常",
       "data_source": "Yahoo Chart API query1.finance.yahoo.com (verified 1d)",
       "last_event": "Swing BOS",
@@ -2285,7 +2285,7 @@
     },
     {
       "ticker": "VRT",
-      "data_date": "2026-12-30",
+      "data_date": "2026-12-31",
       "health": "正常",
       "data_source": "Yahoo Chart API query1.finance.yahoo.com (verified 1d)",
       "last_event": "Swing BOS",
@@ -2300,7 +2300,7 @@
     },
     {
       "ticker": "BE",
-      "data_date": "2026-12-30",
+      "data_date": "2026-12-31",
       "health": "正常",
       "data_source": "Yahoo Chart API query1.finance.yahoo.com (verified 1d)",
       "last_event": "Swing BOS",
@@ -2315,7 +2315,7 @@
     },
     {
       "ticker": "AME",
-      "data_date": "2026-12-30",
+      "data_date": "2026-12-31",
       "health": "正常",
       "data_source": "Yahoo Chart API query1.finance.yahoo.com (verified 1d)",
       "last_event": "Swing BOS",
@@ -2330,7 +2330,7 @@
     },
     {
       "ticker": "ROK",
-      "data_date": "2026-12-30",
+      "data_date": "2026-12-31",
       "health": "正常",
       "data_source": "Yahoo Chart API query1.finance.yahoo.com (verified 1d)",
       "last_event": "Swing BOS",
@@ -2345,7 +2345,7 @@
     },
     {
       "ticker": "NEE",
-      "data_date": "2026-12-30",
+      "data_date": "2026-12-31",
       "health": "正常",
       "data_source": "Yahoo Chart API query1.finance.yahoo.com (verified 1d)",
       "last_event": "Swing BOS",
@@ -2360,7 +2360,7 @@
     },
     {
       "ticker": "CEG",
-      "data_date": "2026-12-30",
+      "data_date": "2026-12-31",
       "health": "正常",
       "data_source": "Yahoo Chart API query1.finance.yahoo.com (verified 1d)",
       "last_event": "Swing BOS",
@@ -2376,7 +2376,7 @@
     },
     {
       "ticker": "VST",
-      "data_date": "2026-12-30",
+      "data_date": "2026-12-31",
       "health": "正常",
       "data_source": "Yahoo Chart API query1.finance.yahoo.com (verified 1d)",
       "last_event": "Swing BOS",
@@ -2391,7 +2391,7 @@
     },
     {
       "ticker": "LIN",
-      "data_date": "2026-12-30",
+      "data_date": "2026-12-31",
       "health": "正常",
       "data_source": "Yahoo Chart API query1.finance.yahoo.com (verified 1d)",
       "last_event": "Swing CHoCH",
@@ -2407,7 +2407,7 @@
     },
     {
       "ticker": "APD",
-      "data_date": "2026-12-30",
+      "data_date": "2026-12-31",
       "health": "正常",
       "data_source": "Yahoo Chart API query1.finance.yahoo.com (verified 1d)",
       "last_event": "Swing BOS",
@@ -2422,7 +2422,7 @@
     },
     {
       "ticker": "EQIX",
-      "data_date": "2026-12-30",
+      "data_date": "2026-12-31",
       "health": "正常",
       "data_source": "Yahoo Chart API query1.finance.yahoo.com (verified 1d)",
       "last_event": "Swing CHoCH",
@@ -2437,11 +2437,11 @@
     },
     {
       "ticker": "DLR",
-      "data_date": "2026-12-30",
+      "data_date": "2026-12-31",
       "health": "正常",
       "data_source": "Yahoo Chart API query1.finance.yahoo.com (verified 1d)",
-      "last_event": "Swing BOS",
-      "last_event_date": "2026-02-12",
+      "last_event": "Swing CHoCH",
+      "last_event_date": "2026-03-04",
       "company_name": "Digital Realty Trust, Inc.",
       "display_ticker": "DLR",
       "sector": "房地产",
@@ -2452,7 +2452,7 @@
     },
     {
       "ticker": "ARM",
-      "data_date": "2026-12-30",
+      "data_date": "2026-12-31",
       "health": "正常",
       "data_source": "Yahoo Chart API query1.finance.yahoo.com (verified 1d)",
       "last_event": "Swing CHoCH",
@@ -2467,7 +2467,7 @@
     },
     {
       "ticker": "ALAB",
-      "data_date": "2026-12-30",
+      "data_date": "2026-12-31",
       "health": "正常",
       "data_source": "Yahoo Chart API query1.finance.yahoo.com (verified 1d)",
       "last_event": "Swing CHoCH",
@@ -2482,7 +2482,7 @@
     },
     {
       "ticker": "ASML",
-      "data_date": "2026-12-30",
+      "data_date": "2026-12-31",
       "health": "正常",
       "data_source": "Yahoo Chart API query1.finance.yahoo.com (verified 1d)",
       "last_event": "Swing CHoCH",
@@ -2497,7 +2497,7 @@
     },
     {
       "ticker": "SHOP",
-      "data_date": "2026-12-30",
+      "data_date": "2026-12-31",
       "health": "正常",
       "data_source": "Yahoo Chart API query1.finance.yahoo.com (verified 1d)",
       "last_event": "Swing CHoCH",
@@ -2512,7 +2512,7 @@
     },
     {
       "ticker": "MSTR",
-      "data_date": "2026-12-30",
+      "data_date": "2026-12-31",
       "health": "正常",
       "data_source": "Yahoo Chart API query1.finance.yahoo.com (verified 1d)",
       "last_event": "Swing BOS",
@@ -2527,7 +2527,7 @@
     },
     {
       "ticker": "NBIS",
-      "data_date": "2026-12-30",
+      "data_date": "2026-12-31",
       "health": "正常",
       "data_source": "Yahoo Chart API query1.finance.yahoo.com (verified 1d)",
       "last_event": "Swing BOS",
@@ -2542,7 +2542,7 @@
     },
     {
       "ticker": "CRWV",
-      "data_date": "2026-12-30",
+      "data_date": "2026-12-31",
       "health": "正常",
       "data_source": "Yahoo Chart API query1.finance.yahoo.com (verified 1d)",
       "last_event": "Swing BOS",
@@ -2557,7 +2557,7 @@
     },
     {
       "ticker": "SPCX",
-      "data_date": "2026-12-30",
+      "data_date": "2026-12-31",
       "health": "正常",
       "data_source": "Yahoo Chart API query1.finance.yahoo.com (verified 1d)",
       "last_event": null,
@@ -2572,7 +2572,7 @@
     },
     {
       "ticker": "APP",
-      "data_date": "2026-12-30",
+      "data_date": "2026-12-31",
       "health": "正常",
       "data_source": "Yahoo Chart API query1.finance.yahoo.com (verified 1d)",
       "last_event": "Swing BOS",
@@ -2587,7 +2587,7 @@
     },
     {
       "ticker": "TTWO",
-      "data_date": "2026-12-30",
+      "data_date": "2026-12-31",
       "health": "正常",
       "data_source": "Yahoo Chart API query1.finance.yahoo.com (verified 1d)",
       "last_event": "Swing BOS",
@@ -2602,7 +2602,7 @@
     },
     {
       "ticker": "ALNY",
-      "data_date": "2026-12-30",
+      "data_date": "2026-12-31",
       "health": "正常",
       "data_source": "Yahoo Chart API query1.finance.yahoo.com (verified 1d)",
       "last_event": "Swing CHoCH",
@@ -2617,7 +2617,7 @@
     },
     {
       "ticker": "RKLB",
-      "data_date": "2026-12-30",
+      "data_date": "2026-12-31",
       "health": "正常",
       "data_source": "Yahoo Chart API query1.finance.yahoo.com (verified 1d)",
       "last_event": "Swing BOS",
@@ -2632,7 +2632,7 @@
     },
     {
       "ticker": "AEP",
-      "data_date": "2026-12-30",
+      "data_date": "2026-12-31",
       "health": "正常",
       "data_source": "Yahoo Chart API query1.finance.yahoo.com (verified 1d)",
       "last_event": "Swing BOS",
@@ -2647,7 +2647,7 @@
     },
     {
       "ticker": "EXC",
-      "data_date": "2026-12-30",
+      "data_date": "2026-12-31",
       "health": "正常",
       "data_source": "Yahoo Chart API query1.finance.yahoo.com (verified 1d)",
       "last_event": "Swing BOS",
@@ -2662,7 +2662,7 @@
     },
     {
       "ticker": "XEL",
-      "data_date": "2026-12-30",
+      "data_date": "2026-12-31",
       "health": "正常",
       "data_source": "Yahoo Chart API query1.finance.yahoo.com (verified 1d)",
       "last_event": "Swing CHoCH",
@@ -2677,36 +2677,6 @@
     }
   ],
   "history": [
-    {
-      "ticker": "AAPL",
-      "data_date": "2023-05-26",
-      "signal": "Swing CHoCH",
-      "close": 172.7243,
-      "level": 172.6432,
-      "company_name": "Apple Inc.",
-      "display_ticker": "AAPL",
-      "sector": "信息技术",
-      "industry": "计算机硬件、存储与外设",
-      "indexes": [
-        "标普500",
-        "纳指100"
-      ]
-    },
-    {
-      "ticker": "AAPL",
-      "data_date": "2023-12-13",
-      "signal": "Swing BOS",
-      "close": 195.4272,
-      "level": 195.1727,
-      "company_name": "Apple Inc.",
-      "display_ticker": "AAPL",
-      "sector": "信息技术",
-      "industry": "计算机硬件、存储与外设",
-      "indexes": [
-        "标普500",
-        "纳指100"
-      ]
-    },
     {
       "ticker": "AAPL",
       "data_date": "2024-06-11",
@@ -2741,7 +2711,7 @@
       "ticker": "AAPL",
       "data_date": "2025-10-20",
       "signal": "Swing CHoCH",
-      "close": 261.0765,
+      "close": 261.0764,
       "level": 258.03,
       "company_name": "Apple Inc.",
       "display_ticker": "AAPL",
@@ -2757,7 +2727,7 @@
       "data_date": "2026-05-05",
       "signal": "Swing BOS",
       "close": 283.4584,
-      "level": 279.9347,
+      "level": 279.9348,
       "company_name": "Apple Inc.",
       "display_ticker": "AAPL",
       "sector": "信息技术",
@@ -2765,20 +2735,6 @@
       "indexes": [
         "标普500",
         "纳指100"
-      ]
-    },
-    {
-      "ticker": "DELL",
-      "data_date": "2023-04-18",
-      "signal": "Swing CHoCH",
-      "close": 42.6346,
-      "level": 42.1616,
-      "company_name": "Dell Technologies Inc.",
-      "display_ticker": "DELL",
-      "sector": "信息技术",
-      "industry": "计算机硬件、存储与外设",
-      "indexes": [
-        "标普500"
       ]
     },
     {
@@ -2807,21 +2763,6 @@
       "industry": "计算机硬件、存储与外设",
       "indexes": [
         "标普500"
-      ]
-    },
-    {
-      "ticker": "STX",
-      "data_date": "2023-09-01",
-      "signal": "Swing CHoCH",
-      "close": 68.6023,
-      "level": 67.1265,
-      "company_name": "Seagate Technology Holdings plc",
-      "display_ticker": "STX",
-      "sector": "信息技术",
-      "industry": "计算机硬件、存储与外设",
-      "indexes": [
-        "标普500",
-        "纳指100"
       ]
     },
     {
@@ -2856,21 +2797,6 @@
     },
     {
       "ticker": "WDC",
-      "data_date": "2023-09-01",
-      "signal": "Swing CHoCH",
-      "close": 34.5515,
-      "level": 34.0102,
-      "company_name": "Western Digital Corporation",
-      "display_ticker": "WDC",
-      "sector": "信息技术",
-      "industry": "计算机硬件、存储与外设",
-      "indexes": [
-        "标普500",
-        "纳指100"
-      ]
-    },
-    {
-      "ticker": "WDC",
       "data_date": "2025-06-09",
       "signal": "Swing CHoCH",
       "close": 56.8175,
@@ -2882,20 +2808,6 @@
       "indexes": [
         "标普500",
         "纳指100"
-      ]
-    },
-    {
-      "ticker": "HPE",
-      "data_date": "2023-06-15",
-      "signal": "Swing BOS",
-      "close": 16.0497,
-      "level": 15.6155,
-      "company_name": "Hewlett Packard Enterprise Company",
-      "display_ticker": "HPE",
-      "sector": "信息技术",
-      "industry": "计算机硬件、存储与外设",
-      "indexes": [
-        "标普500"
       ]
     },
     {
@@ -2984,20 +2896,6 @@
     },
     {
       "ticker": "P",
-      "data_date": "2023-06-01",
-      "signal": "Swing CHoCH",
-      "close": 34.28,
-      "level": 32.448,
-      "company_name": "Everpure, Inc.",
-      "display_ticker": "P",
-      "sector": "信息技术",
-      "industry": "计算机硬件、存储与外设",
-      "indexes": [
-        "标普500"
-      ]
-    },
-    {
-      "ticker": "P",
       "data_date": "2024-01-19",
       "signal": "Swing BOS",
       "close": 40.9,
@@ -3054,34 +2952,6 @@
     },
     {
       "ticker": "NTAP",
-      "data_date": "2023-05-26",
-      "signal": "Swing CHoCH",
-      "close": 65.2829,
-      "level": 64.6922,
-      "company_name": "NetApp, Inc.",
-      "display_ticker": "NTAP",
-      "sector": "信息技术",
-      "industry": "计算机硬件、存储与外设",
-      "indexes": [
-        "标普500"
-      ]
-    },
-    {
-      "ticker": "NTAP",
-      "data_date": "2023-11-29",
-      "signal": "Swing BOS",
-      "close": 84.8247,
-      "level": 75.7829,
-      "company_name": "NetApp, Inc.",
-      "display_ticker": "NTAP",
-      "sector": "信息技术",
-      "industry": "计算机硬件、存储与外设",
-      "indexes": [
-        "标普500"
-      ]
-    },
-    {
-      "ticker": "NTAP",
       "data_date": "2024-03-01",
       "signal": "Swing BOS",
       "close": 100.3456,
@@ -3116,20 +2986,6 @@
       "level": 124.2013,
       "company_name": "NetApp, Inc.",
       "display_ticker": "NTAP",
-      "sector": "信息技术",
-      "industry": "计算机硬件、存储与外设",
-      "indexes": [
-        "标普500"
-      ]
-    },
-    {
-      "ticker": "HPQ",
-      "data_date": "2023-04-17",
-      "signal": "Swing BOS",
-      "close": 26.5908,
-      "level": 26.2423,
-      "company_name": "HP Inc.",
-      "display_ticker": "HPQ",
       "sector": "信息技术",
       "industry": "计算机硬件、存储与外设",
       "indexes": [
@@ -3194,20 +3050,6 @@
     },
     {
       "ticker": "SMCI",
-      "data_date": "2023-02-16",
-      "signal": "Swing BOS",
-      "close": 9.588,
-      "level": 9.522,
-      "company_name": "Super Micro Computer, Inc.",
-      "display_ticker": "SMCI",
-      "sector": "信息技术",
-      "industry": "计算机硬件、存储与外设",
-      "indexes": [
-        "标普500"
-      ]
-    },
-    {
-      "ticker": "SMCI",
       "data_date": "2024-01-19",
       "signal": "Swing BOS",
       "close": 42.336,
@@ -3218,36 +3060,6 @@
       "industry": "计算机硬件、存储与外设",
       "indexes": [
         "标普500"
-      ]
-    },
-    {
-      "ticker": "NVDA",
-      "data_date": "2023-05-25",
-      "signal": "Swing CHoCH",
-      "close": 37.7995,
-      "level": 34.44,
-      "company_name": "NVIDIA Corporation",
-      "display_ticker": "NVDA",
-      "sector": "信息技术",
-      "industry": "半导体",
-      "indexes": [
-        "标普500",
-        "纳指100"
-      ]
-    },
-    {
-      "ticker": "NVDA",
-      "data_date": "2023-11-20",
-      "signal": "Swing BOS",
-      "close": 50.1787,
-      "level": 50.0322,
-      "company_name": "NVIDIA Corporation",
-      "display_ticker": "NVDA",
-      "sector": "信息技术",
-      "industry": "半导体",
-      "indexes": [
-        "标普500",
-        "纳指100"
       ]
     },
     {
@@ -3284,7 +3096,7 @@
       "ticker": "NVDA",
       "data_date": "2025-06-25",
       "signal": "Swing BOS",
-      "close": 153.6869,
+      "close": 153.6868,
       "level": 152.487,
       "company_name": "NVIDIA Corporation",
       "display_ticker": "NVDA",
@@ -3330,7 +3142,7 @@
       "data_date": "2024-05-15",
       "signal": "Swing BOS",
       "close": 140.006,
-      "level": 139.6064,
+      "level": 139.6065,
       "company_name": "Broadcom Inc.",
       "display_ticker": "AVGO",
       "sector": "信息技术",
@@ -3345,7 +3157,7 @@
       "data_date": "2024-10-09",
       "signal": "Swing BOS",
       "close": 182.4484,
-      "level": 180.5064,
+      "level": 180.5065,
       "company_name": "Broadcom Inc.",
       "display_ticker": "AVGO",
       "sector": "信息技术",
@@ -3387,72 +3199,12 @@
     },
     {
       "ticker": "MU",
-      "data_date": "2023-05-18",
-      "signal": "Swing CHoCH",
-      "close": 66.6741,
-      "level": 64.1408,
-      "company_name": "Micron Technology, Inc.",
-      "display_ticker": "MU",
-      "sector": "信息技术",
-      "industry": "半导体",
-      "indexes": [
-        "标普500",
-        "纳指100"
-      ]
-    },
-    {
-      "ticker": "MU",
-      "data_date": "2023-11-03",
-      "signal": "Swing BOS",
-      "close": 71.8721,
-      "level": 71.5151,
-      "company_name": "Micron Technology, Inc.",
-      "display_ticker": "MU",
-      "sector": "信息技术",
-      "industry": "半导体",
-      "indexes": [
-        "标普500",
-        "纳指100"
-      ]
-    },
-    {
-      "ticker": "MU",
       "data_date": "2025-06-09",
       "signal": "Swing CHoCH",
       "close": 110.6288,
       "level": 110.2061,
       "company_name": "Micron Technology, Inc.",
       "display_ticker": "MU",
-      "sector": "信息技术",
-      "industry": "半导体",
-      "indexes": [
-        "标普500",
-        "纳指100"
-      ]
-    },
-    {
-      "ticker": "AMD",
-      "data_date": "2023-05-18",
-      "signal": "Swing CHoCH",
-      "close": 107.93,
-      "level": 104.59,
-      "company_name": "Advanced Micro Devices, Inc.",
-      "display_ticker": "AMD",
-      "sector": "信息技术",
-      "industry": "半导体",
-      "indexes": [
-        "标普500",
-        "纳指100"
-      ]
-    },
-    {
-      "ticker": "AMD",
-      "data_date": "2023-12-11",
-      "signal": "Swing BOS",
-      "close": 134.41,
-      "level": 132.83,
-      "company_name": "Advanced Micro Devices, Inc.",
-      "display_ticker": "AMD",
       "sector": "信息技术",
       "industry": "半导体",
       "indexes": [
@@ -3507,21 +3259,6 @@
     },
     {
       "ticker": "INTC",
-      "data_date": "2023-03-29",
-      "signal": "Swing CHoCH",
-      "close": 30.7644,
-      "level": 30.2205,
-      "company_name": "Intel Corporation",
-      "display_ticker": "INTC",
-      "sector": "信息技术",
-      "industry": "半导体",
-      "indexes": [
-        "标普500",
-        "纳指100"
-      ]
-    },
-    {
-      "ticker": "INTC",
       "data_date": "2025-02-18",
       "signal": "Swing CHoCH",
       "close": 27.39,
@@ -3567,36 +3304,6 @@
     },
     {
       "ticker": "TXN",
-      "data_date": "2023-02-02",
-      "signal": "Swing CHoCH",
-      "close": 166.243,
-      "level": 164.8869,
-      "company_name": "Texas Instruments Incorporated",
-      "display_ticker": "TXN",
-      "sector": "信息技术",
-      "industry": "半导体",
-      "indexes": [
-        "标普500",
-        "纳指100"
-      ]
-    },
-    {
-      "ticker": "TXN",
-      "data_date": "2023-07-25",
-      "signal": "Swing BOS",
-      "close": 168.7563,
-      "level": 167.665,
-      "company_name": "Texas Instruments Incorporated",
-      "display_ticker": "TXN",
-      "sector": "信息技术",
-      "industry": "半导体",
-      "indexes": [
-        "标普500",
-        "纳指100"
-      ]
-    },
-    {
-      "ticker": "TXN",
       "data_date": "2024-05-07",
       "signal": "Swing CHoCH",
       "close": 170.9086,
@@ -3630,54 +3337,9 @@
       "data_date": "2026-01-29",
       "signal": "Swing BOS",
       "close": 214.3016,
-      "level": 213.501,
+      "level": 213.5011,
       "company_name": "Texas Instruments Incorporated",
       "display_ticker": "TXN",
-      "sector": "信息技术",
-      "industry": "半导体",
-      "indexes": [
-        "标普500",
-        "纳指100"
-      ]
-    },
-    {
-      "ticker": "ADI",
-      "data_date": "2023-02-02",
-      "signal": "Swing CHoCH",
-      "close": 168.1686,
-      "level": 167.2811,
-      "company_name": "Analog Devices, Inc.",
-      "display_ticker": "ADI",
-      "sector": "信息技术",
-      "industry": "半导体",
-      "indexes": [
-        "标普500",
-        "纳指100"
-      ]
-    },
-    {
-      "ticker": "ADI",
-      "data_date": "2023-07-13",
-      "signal": "Swing BOS",
-      "close": 187.7212,
-      "level": 186.8075,
-      "company_name": "Analog Devices, Inc.",
-      "display_ticker": "ADI",
-      "sector": "信息技术",
-      "industry": "半导体",
-      "indexes": [
-        "标普500",
-        "纳指100"
-      ]
-    },
-    {
-      "ticker": "ADI",
-      "data_date": "2023-12-14",
-      "signal": "Swing CHoCH",
-      "close": 191.3182,
-      "level": 189.4538,
-      "company_name": "Analog Devices, Inc.",
-      "display_ticker": "ADI",
       "sector": "信息技术",
       "industry": "半导体",
       "indexes": [
@@ -3732,21 +3394,6 @@
     },
     {
       "ticker": "QCOM",
-      "data_date": "2023-12-07",
-      "signal": "Swing CHoCH",
-      "close": 124.8583,
-      "level": 123.2247,
-      "company_name": "QUALCOMM Incorporated",
-      "display_ticker": "QCOM",
-      "sector": "信息技术",
-      "industry": "半导体",
-      "indexes": [
-        "标普500",
-        "纳指100"
-      ]
-    },
-    {
-      "ticker": "QCOM",
       "data_date": "2025-10-27",
       "signal": "Swing CHoCH",
       "close": 182.836,
@@ -3777,21 +3424,6 @@
     },
     {
       "ticker": "MRVL",
-      "data_date": "2023-05-25",
-      "signal": "Swing CHoCH",
-      "close": 48.9535,
-      "level": 48.9007,
-      "company_name": "Marvell Technology, Inc.",
-      "display_ticker": "MRVL",
-      "sector": "信息技术",
-      "industry": "半导体",
-      "indexes": [
-        "标普500",
-        "纳指100"
-      ]
-    },
-    {
-      "ticker": "MRVL",
       "data_date": "2024-01-18",
       "signal": "Swing BOS",
       "close": 67.7134,
@@ -3810,7 +3442,7 @@
       "data_date": "2024-10-15",
       "signal": "Swing CHoCH",
       "close": 79.0291,
-      "level": 77.9343,
+      "level": 77.9344,
       "company_name": "Marvell Technology, Inc.",
       "display_ticker": "MRVL",
       "sector": "信息技术",
@@ -3837,40 +3469,10 @@
     },
     {
       "ticker": "MPWR",
-      "data_date": "2023-06-13",
-      "signal": "Swing CHoCH",
-      "close": 522.0201,
-      "level": 516.0551,
-      "company_name": "Monolithic Power Systems, Inc.",
-      "display_ticker": "MPWR",
-      "sector": "信息技术",
-      "industry": "半导体",
-      "indexes": [
-        "标普500",
-        "纳指100"
-      ]
-    },
-    {
-      "ticker": "MPWR",
-      "data_date": "2023-12-12",
-      "signal": "Swing BOS",
-      "close": 583.0404,
-      "level": 581.875,
-      "company_name": "Monolithic Power Systems, Inc.",
-      "display_ticker": "MPWR",
-      "sector": "信息技术",
-      "industry": "半导体",
-      "indexes": [
-        "标普500",
-        "纳指100"
-      ]
-    },
-    {
-      "ticker": "MPWR",
       "data_date": "2024-06-10",
       "signal": "Swing BOS",
-      "close": 765.495,
-      "level": 762.6578,
+      "close": 764.4061,
+      "level": 761.5728,
       "company_name": "Monolithic Power Systems, Inc.",
       "display_ticker": "MPWR",
       "sector": "信息技术",
@@ -3884,8 +3486,8 @@
       "ticker": "MPWR",
       "data_date": "2025-05-13",
       "signal": "Swing CHoCH",
-      "close": 729.9727,
-      "level": 714.45,
+      "close": 728.9343,
+      "level": 713.4337,
       "company_name": "Monolithic Power Systems, Inc.",
       "display_ticker": "MPWR",
       "sector": "信息技术",
@@ -3899,55 +3501,10 @@
       "ticker": "MPWR",
       "data_date": "2026-01-28",
       "signal": "Swing BOS",
-      "close": 1155.9879,
-      "level": 1115.892,
+      "close": 1154.3435,
+      "level": 1114.3047,
       "company_name": "Monolithic Power Systems, Inc.",
       "display_ticker": "MPWR",
-      "sector": "信息技术",
-      "industry": "半导体",
-      "indexes": [
-        "标普500",
-        "纳指100"
-      ]
-    },
-    {
-      "ticker": "NXPI",
-      "data_date": "2023-02-01",
-      "signal": "Swing CHoCH",
-      "close": 180.2379,
-      "level": 173.9649,
-      "company_name": "NXP Semiconductors N.V.",
-      "display_ticker": "NXPI",
-      "sector": "信息技术",
-      "industry": "半导体",
-      "indexes": [
-        "标普500",
-        "纳指100"
-      ]
-    },
-    {
-      "ticker": "NXPI",
-      "data_date": "2023-06-13",
-      "signal": "Swing BOS",
-      "close": 184.6143,
-      "level": 183.7415,
-      "company_name": "NXP Semiconductors N.V.",
-      "display_ticker": "NXPI",
-      "sector": "信息技术",
-      "industry": "半导体",
-      "indexes": [
-        "标普500",
-        "纳指100"
-      ]
-    },
-    {
-      "ticker": "NXPI",
-      "data_date": "2023-12-14",
-      "signal": "Swing BOS",
-      "close": 220.7828,
-      "level": 211.9907,
-      "company_name": "NXP Semiconductors N.V.",
-      "display_ticker": "NXPI",
       "sector": "信息技术",
       "industry": "半导体",
       "indexes": [
@@ -3987,25 +3544,10 @@
     },
     {
       "ticker": "MCHP",
-      "data_date": "2023-06-29",
-      "signal": "Swing BOS",
-      "close": 79.5711,
-      "level": 79.554,
-      "company_name": "Microchip Technology Incorporated",
-      "display_ticker": "MCHP",
-      "sector": "信息技术",
-      "industry": "半导体",
-      "indexes": [
-        "标普500",
-        "纳指100"
-      ]
-    },
-    {
-      "ticker": "MCHP",
       "data_date": "2024-05-06",
       "signal": "Swing BOS",
       "close": 87.1376,
-      "level": 87.0192,
+      "level": 87.0191,
       "company_name": "Microchip Technology Incorporated",
       "display_ticker": "MCHP",
       "sector": "信息技术",
@@ -4032,34 +3574,6 @@
     },
     {
       "ticker": "ON",
-      "data_date": "2023-02-01",
-      "signal": "Swing BOS",
-      "close": 77.84,
-      "level": 77.28,
-      "company_name": "ON Semiconductor Corporation",
-      "display_ticker": "ON",
-      "sector": "信息技术",
-      "industry": "半导体",
-      "indexes": [
-        "标普500"
-      ]
-    },
-    {
-      "ticker": "ON",
-      "data_date": "2023-06-01",
-      "signal": "Swing BOS",
-      "close": 87.95,
-      "level": 87.55,
-      "company_name": "ON Semiconductor Corporation",
-      "display_ticker": "ON",
-      "sector": "信息技术",
-      "industry": "半导体",
-      "indexes": [
-        "标普500"
-      ]
-    },
-    {
-      "ticker": "ON",
       "data_date": "2026-01-28",
       "signal": "Swing CHoCH",
       "close": 64.93,
@@ -4074,38 +3588,10 @@
     },
     {
       "ticker": "SWKS",
-      "data_date": "2023-02-02",
-      "signal": "Swing CHoCH",
-      "close": 101.0142,
-      "level": 100.8546,
-      "company_name": "Skyworks Solutions, Inc.",
-      "display_ticker": "SWKS",
-      "sector": "信息技术",
-      "industry": "半导体",
-      "indexes": [
-        "标普500"
-      ]
-    },
-    {
-      "ticker": "SWKS",
-      "data_date": "2023-12-26",
-      "signal": "Swing CHoCH",
-      "close": 104.6543,
-      "level": 104.2922,
-      "company_name": "Skyworks Solutions, Inc.",
-      "display_ticker": "SWKS",
-      "sector": "信息技术",
-      "industry": "半导体",
-      "indexes": [
-        "标普500"
-      ]
-    },
-    {
-      "ticker": "SWKS",
       "data_date": "2024-07-10",
       "signal": "Swing CHoCH",
       "close": 102.6843,
-      "level": 100.8347,
+      "level": 100.8346,
       "company_name": "Skyworks Solutions, Inc.",
       "display_ticker": "SWKS",
       "sector": "信息技术",
@@ -4140,36 +3626,6 @@
       "industry": "半导体",
       "indexes": [
         "标普500"
-      ]
-    },
-    {
-      "ticker": "MSFT",
-      "data_date": "2023-04-26",
-      "signal": "Swing CHoCH",
-      "close": 286.8182,
-      "level": 283.5463,
-      "company_name": "Microsoft Corporation",
-      "display_ticker": "MSFT",
-      "sector": "信息技术",
-      "industry": "系统软件",
-      "indexes": [
-        "标普500",
-        "纳指100"
-      ]
-    },
-    {
-      "ticker": "MSFT",
-      "data_date": "2023-11-10",
-      "signal": "Swing BOS",
-      "close": 360.5135,
-      "level": 356.9393,
-      "company_name": "Microsoft Corporation",
-      "display_ticker": "MSFT",
-      "sector": "信息技术",
-      "industry": "系统软件",
-      "indexes": [
-        "标普500",
-        "纳指100"
       ]
     },
     {
@@ -4219,36 +3675,6 @@
     },
     {
       "ticker": "PANW",
-      "data_date": "2023-03-21",
-      "signal": "Swing CHoCH",
-      "close": 97.245,
-      "level": 96.465,
-      "company_name": "Palo Alto Networks, Inc.",
-      "display_ticker": "PANW",
-      "sector": "信息技术",
-      "industry": "系统软件",
-      "indexes": [
-        "标普500",
-        "纳指100"
-      ]
-    },
-    {
-      "ticker": "PANW",
-      "data_date": "2023-10-11",
-      "signal": "Swing BOS",
-      "close": 129.605,
-      "level": 129.44,
-      "company_name": "Palo Alto Networks, Inc.",
-      "display_ticker": "PANW",
-      "sector": "信息技术",
-      "industry": "系统软件",
-      "indexes": [
-        "标普500",
-        "纳指100"
-      ]
-    },
-    {
-      "ticker": "PANW",
       "data_date": "2024-06-27",
       "signal": "Swing BOS",
       "close": 170.41,
@@ -4285,21 +3711,6 @@
       "level": 223.61,
       "company_name": "Palo Alto Networks, Inc.",
       "display_ticker": "PANW",
-      "sector": "信息技术",
-      "industry": "系统软件",
-      "indexes": [
-        "标普500",
-        "纳指100"
-      ]
-    },
-    {
-      "ticker": "CRWD",
-      "data_date": "2023-11-14",
-      "signal": "Swing CHoCH",
-      "close": 51.9925,
-      "level": 51.4325,
-      "company_name": "CrowdStrike Holdings, Inc.",
-      "display_ticker": "CRWD",
       "sector": "信息技术",
       "industry": "系统软件",
       "indexes": [
@@ -4384,34 +3795,6 @@
     },
     {
       "ticker": "NOW",
-      "data_date": "2023-05-18",
-      "signal": "Swing CHoCH",
-      "close": 102.034,
-      "level": 98.924,
-      "company_name": "ServiceNow, Inc.",
-      "display_ticker": "NOW",
-      "sector": "信息技术",
-      "industry": "系统软件",
-      "indexes": [
-        "标普500"
-      ]
-    },
-    {
-      "ticker": "NOW",
-      "data_date": "2023-11-08",
-      "signal": "Swing BOS",
-      "close": 125.066,
-      "level": 122.872,
-      "company_name": "ServiceNow, Inc.",
-      "display_ticker": "NOW",
-      "sector": "信息技术",
-      "industry": "系统软件",
-      "indexes": [
-        "标普500"
-      ]
-    },
-    {
-      "ticker": "NOW",
       "data_date": "2024-07-25",
       "signal": "Swing BOS",
       "close": 165.758,
@@ -4436,21 +3819,6 @@
       "industry": "系统软件",
       "indexes": [
         "标普500"
-      ]
-    },
-    {
-      "ticker": "FTNT",
-      "data_date": "2023-02-08",
-      "signal": "Swing CHoCH",
-      "close": 59.64,
-      "level": 57.39,
-      "company_name": "Fortinet, Inc.",
-      "display_ticker": "FTNT",
-      "sector": "信息技术",
-      "industry": "系统软件",
-      "indexes": [
-        "标普500",
-        "纳指100"
       ]
     },
     {
@@ -4500,20 +3868,6 @@
     },
     {
       "ticker": "TWLO",
-      "data_date": "2023-12-13",
-      "signal": "Swing CHoCH",
-      "close": 72.59,
-      "level": 71.24,
-      "company_name": "Twilio Inc.",
-      "display_ticker": "TWLO",
-      "sector": "信息技术",
-      "industry": "系统软件",
-      "indexes": [
-        "标普500"
-      ]
-    },
-    {
-      "ticker": "TWLO",
       "data_date": "2024-09-26",
       "signal": "Swing CHoCH",
       "close": 64.03,
@@ -4548,20 +3902,6 @@
       "level": 145.9,
       "company_name": "Twilio Inc.",
       "display_ticker": "TWLO",
-      "sector": "信息技术",
-      "industry": "系统软件",
-      "indexes": [
-        "标普500"
-      ]
-    },
-    {
-      "ticker": "GEN",
-      "data_date": "2023-11-21",
-      "signal": "Swing CHoCH",
-      "close": 19.9089,
-      "level": 19.8057,
-      "company_name": "Gen Digital Inc.",
-      "display_ticker": "GEN",
       "sector": "信息技术",
       "industry": "系统软件",
       "indexes": [
@@ -4622,36 +3962,6 @@
       "industry": "系统软件",
       "indexes": [
         "标普500"
-      ]
-    },
-    {
-      "ticker": "PLTR",
-      "data_date": "2023-05-18",
-      "signal": "Swing CHoCH",
-      "close": 11.74,
-      "level": 10.31,
-      "company_name": "Palantir Technologies Inc.",
-      "display_ticker": "PLTR",
-      "sector": "信息技术",
-      "industry": "应用软件",
-      "indexes": [
-        "标普500",
-        "纳指100"
-      ]
-    },
-    {
-      "ticker": "PLTR",
-      "data_date": "2023-11-17",
-      "signal": "Swing BOS",
-      "close": 20.49,
-      "level": 20.24,
-      "company_name": "Palantir Technologies Inc.",
-      "display_ticker": "PLTR",
-      "sector": "信息技术",
-      "industry": "应用软件",
-      "indexes": [
-        "标普500",
-        "纳指100"
       ]
     },
     {
@@ -4748,7 +4058,7 @@
       "data_date": "2024-06-12",
       "signal": "Swing BOS",
       "close": 136.4693,
-      "level": 128.656,
+      "level": 128.6561,
       "company_name": "Oracle Corporation",
       "display_ticker": "ORCL",
       "sector": "信息技术",
@@ -4773,34 +4083,6 @@
     },
     {
       "ticker": "CRM",
-      "data_date": "2023-03-29",
-      "signal": "Swing CHoCH",
-      "close": 192.4148,
-      "level": 190.1936,
-      "company_name": "Salesforce, Inc.",
-      "display_ticker": "CRM",
-      "sector": "信息技术",
-      "industry": "应用软件",
-      "indexes": [
-        "标普500"
-      ]
-    },
-    {
-      "ticker": "CRM",
-      "data_date": "2023-11-30",
-      "signal": "Swing BOS",
-      "close": 246.4875,
-      "level": 233.1014,
-      "company_name": "Salesforce, Inc.",
-      "display_ticker": "CRM",
-      "sector": "信息技术",
-      "industry": "应用软件",
-      "indexes": [
-        "标普500"
-      ]
-    },
-    {
-      "ticker": "CRM",
       "data_date": "2024-11-08",
       "signal": "Swing BOS",
       "close": 316.4309,
@@ -4811,36 +4093,6 @@
       "industry": "应用软件",
       "indexes": [
         "标普500"
-      ]
-    },
-    {
-      "ticker": "CDNS",
-      "data_date": "2023-02-14",
-      "signal": "Swing BOS",
-      "close": 199.09,
-      "level": 194.97,
-      "company_name": "Cadence Design Systems, Inc.",
-      "display_ticker": "CDNS",
-      "sector": "信息技术",
-      "industry": "应用软件",
-      "indexes": [
-        "标普500",
-        "纳指100"
-      ]
-    },
-    {
-      "ticker": "CDNS",
-      "data_date": "2023-10-10",
-      "signal": "Swing BOS",
-      "close": 249.75,
-      "level": 248.16,
-      "company_name": "Cadence Design Systems, Inc.",
-      "display_ticker": "CDNS",
-      "sector": "信息技术",
-      "industry": "应用软件",
-      "indexes": [
-        "标普500",
-        "纳指100"
       ]
     },
     {
@@ -4875,72 +4127,12 @@
     },
     {
       "ticker": "SNPS",
-      "data_date": "2023-05-18",
-      "signal": "Swing BOS",
-      "close": 409.71,
-      "level": 391.17,
-      "company_name": "Synopsys, Inc.",
-      "display_ticker": "SNPS",
-      "sector": "信息技术",
-      "industry": "应用软件",
-      "indexes": [
-        "标普500",
-        "纳指100"
-      ]
-    },
-    {
-      "ticker": "SNPS",
-      "data_date": "2023-10-06",
-      "signal": "Swing BOS",
-      "close": 473.26,
-      "level": 468.03,
-      "company_name": "Synopsys, Inc.",
-      "display_ticker": "SNPS",
-      "sector": "信息技术",
-      "industry": "应用软件",
-      "indexes": [
-        "标普500",
-        "纳指100"
-      ]
-    },
-    {
-      "ticker": "SNPS",
       "data_date": "2025-07-22",
       "signal": "Swing CHoCH",
       "close": 615.13,
       "level": 592.99,
       "company_name": "Synopsys, Inc.",
       "display_ticker": "SNPS",
-      "sector": "信息技术",
-      "industry": "应用软件",
-      "indexes": [
-        "标普500",
-        "纳指100"
-      ]
-    },
-    {
-      "ticker": "DDOG",
-      "data_date": "2023-05-17",
-      "signal": "Swing CHoCH",
-      "close": 91.28,
-      "level": 90.01,
-      "company_name": "Datadog, Inc.",
-      "display_ticker": "DDOG",
-      "sector": "信息技术",
-      "industry": "应用软件",
-      "indexes": [
-        "标普500",
-        "纳指100"
-      ]
-    },
-    {
-      "ticker": "DDOG",
-      "data_date": "2023-12-01",
-      "signal": "Swing CHoCH",
-      "close": 118.62,
-      "level": 118.02,
-      "company_name": "Datadog, Inc.",
-      "display_ticker": "DDOG",
       "sector": "信息技术",
       "industry": "应用软件",
       "indexes": [
@@ -4995,34 +4187,6 @@
     },
     {
       "ticker": "PTC",
-      "data_date": "2023-06-06",
-      "signal": "Swing BOS",
-      "close": 141.01,
-      "level": 139.91,
-      "company_name": "PTC Inc.",
-      "display_ticker": "PTC",
-      "sector": "信息技术",
-      "industry": "应用软件",
-      "indexes": [
-        "标普500"
-      ]
-    },
-    {
-      "ticker": "PTC",
-      "data_date": "2023-11-13",
-      "signal": "Swing BOS",
-      "close": 152.14,
-      "level": 152.09,
-      "company_name": "PTC Inc.",
-      "display_ticker": "PTC",
-      "sector": "信息技术",
-      "industry": "应用软件",
-      "indexes": [
-        "标普500"
-      ]
-    },
-    {
-      "ticker": "PTC",
       "data_date": "2024-10-29",
       "signal": "Swing BOS",
       "close": 189.35,
@@ -5043,20 +4207,6 @@
       "level": 203.09,
       "company_name": "PTC Inc.",
       "display_ticker": "PTC",
-      "sector": "信息技术",
-      "industry": "应用软件",
-      "indexes": [
-        "标普500"
-      ]
-    },
-    {
-      "ticker": "TYL",
-      "data_date": "2023-03-31",
-      "signal": "Swing CHoCH",
-      "close": 354.64,
-      "level": 353.13,
-      "company_name": "Tyler Technologies, Inc.",
-      "display_ticker": "TYL",
       "sector": "信息技术",
       "industry": "应用软件",
       "indexes": [
@@ -5237,34 +4387,6 @@
     },
     {
       "ticker": "MSI",
-      "data_date": "2023-03-27",
-      "signal": "Swing BOS",
-      "close": 263.2353,
-      "level": 262.3995,
-      "company_name": "Motorola Solutions, Inc.",
-      "display_ticker": "MSI",
-      "sector": "信息技术",
-      "industry": "通信设备",
-      "indexes": [
-        "标普500"
-      ]
-    },
-    {
-      "ticker": "MSI",
-      "data_date": "2023-11-03",
-      "signal": "Swing CHoCH",
-      "close": 289.2619,
-      "level": 287.3611,
-      "company_name": "Motorola Solutions, Inc.",
-      "display_ticker": "MSI",
-      "sector": "信息技术",
-      "industry": "通信设备",
-      "indexes": [
-        "标普500"
-      ]
-    },
-    {
-      "ticker": "MSI",
       "data_date": "2025-08-07",
       "signal": "Swing BOS",
       "close": 437.938,
@@ -5380,34 +4502,6 @@
     },
     {
       "ticker": "FFIV",
-      "data_date": "2023-08-03",
-      "signal": "Swing CHoCH",
-      "close": 161.31,
-      "level": 159.95,
-      "company_name": "F5, Inc.",
-      "display_ticker": "FFIV",
-      "sector": "信息技术",
-      "industry": "通信设备",
-      "indexes": [
-        "标普500"
-      ]
-    },
-    {
-      "ticker": "FFIV",
-      "data_date": "2023-11-24",
-      "signal": "Swing BOS",
-      "close": 168.09,
-      "level": 167.89,
-      "company_name": "F5, Inc.",
-      "display_ticker": "FFIV",
-      "sector": "信息技术",
-      "industry": "通信设备",
-      "indexes": [
-        "标普500"
-      ]
-    },
-    {
-      "ticker": "FFIV",
       "data_date": "2024-07-30",
       "signal": "Swing BOS",
       "close": 200.66,
@@ -5453,54 +4547,9 @@
       "data_date": "2025-10-01",
       "signal": "Swing CHoCH",
       "close": 216.2165,
-      "level": 211.9851,
+      "level": 211.9852,
       "company_name": "Applied Materials, Inc.",
       "display_ticker": "AMAT",
-      "sector": "信息技术",
-      "industry": "半导体材料与设备",
-      "indexes": [
-        "标普500",
-        "纳指100"
-      ]
-    },
-    {
-      "ticker": "LRCX",
-      "data_date": "2023-02-01",
-      "signal": "Swing CHoCH",
-      "close": 51.1555,
-      "level": 48.4944,
-      "company_name": "Lam Research Corporation",
-      "display_ticker": "LRCX",
-      "sector": "信息技术",
-      "industry": "半导体材料与设备",
-      "indexes": [
-        "标普500",
-        "纳指100"
-      ]
-    },
-    {
-      "ticker": "LRCX",
-      "data_date": "2023-05-15",
-      "signal": "Swing BOS",
-      "close": 53.4723,
-      "level": 52.949,
-      "company_name": "Lam Research Corporation",
-      "display_ticker": "LRCX",
-      "sector": "信息技术",
-      "industry": "半导体材料与设备",
-      "indexes": [
-        "标普500",
-        "纳指100"
-      ]
-    },
-    {
-      "ticker": "LRCX",
-      "data_date": "2023-12-11",
-      "signal": "Swing BOS",
-      "close": 71.634,
-      "level": 70.5385,
-      "company_name": "Lam Research Corporation",
-      "display_ticker": "LRCX",
       "sector": "信息技术",
       "industry": "半导体材料与设备",
       "indexes": [
@@ -5528,7 +4577,7 @@
       "data_date": "2025-06-12",
       "signal": "Swing CHoCH",
       "close": 90.688,
-      "level": 90.4744,
+      "level": 90.4743,
       "company_name": "Lam Research Corporation",
       "display_ticker": "LRCX",
       "sector": "信息技术",
@@ -5540,42 +4589,12 @@
     },
     {
       "ticker": "KLAC",
-      "data_date": "2023-05-18",
-      "signal": "Swing BOS",
-      "close": 41.6718,
-      "level": 41.4839,
-      "company_name": "KLA Corporation",
-      "display_ticker": "KLAC",
-      "sector": "信息技术",
-      "industry": "半导体材料与设备",
-      "indexes": [
-        "标普500",
-        "纳指100"
-      ]
-    },
-    {
-      "ticker": "KLAC",
       "data_date": "2025-05-13",
       "signal": "Swing CHoCH",
-      "close": 78.6823,
+      "close": 78.6824,
       "level": 78.3176,
       "company_name": "KLA Corporation",
       "display_ticker": "KLAC",
-      "sector": "信息技术",
-      "industry": "半导体材料与设备",
-      "indexes": [
-        "标普500",
-        "纳指100"
-      ]
-    },
-    {
-      "ticker": "TER",
-      "data_date": "2023-07-13",
-      "signal": "Swing CHoCH",
-      "close": 112.6064,
-      "level": 110.4341,
-      "company_name": "Teradyne, Inc.",
-      "display_ticker": "TER",
       "sector": "信息技术",
       "industry": "半导体材料与设备",
       "indexes": [
@@ -5629,20 +4648,6 @@
     },
     {
       "ticker": "IBM",
-      "data_date": "2023-09-01",
-      "signal": "Swing BOS",
-      "close": 133.948,
-      "level": 133.6548,
-      "company_name": "International Business Machines Corporation",
-      "display_ticker": "IBM",
-      "sector": "信息技术",
-      "industry": "IT咨询与其他服务",
-      "indexes": [
-        "标普500"
-      ]
-    },
-    {
-      "ticker": "IBM",
       "data_date": "2024-08-20",
       "signal": "Swing BOS",
       "close": 184.5372,
@@ -5685,37 +4690,9 @@
     },
     {
       "ticker": "CTSH",
-      "data_date": "2023-08-03",
-      "signal": "Swing CHoCH",
-      "close": 66.1303,
-      "level": 65.9031,
-      "company_name": "Cognizant Technology Solutions Corporation",
-      "display_ticker": "CTSH",
-      "sector": "信息技术",
-      "industry": "IT咨询与其他服务",
-      "indexes": [
-        "标普500"
-      ]
-    },
-    {
-      "ticker": "CTSH",
-      "data_date": "2023-12-13",
-      "signal": "Swing BOS",
-      "close": 69.2518,
-      "level": 68.2324,
-      "company_name": "Cognizant Technology Solutions Corporation",
-      "display_ticker": "CTSH",
-      "sector": "信息技术",
-      "industry": "IT咨询与其他服务",
-      "indexes": [
-        "标普500"
-      ]
-    },
-    {
-      "ticker": "CTSH",
       "data_date": "2024-11-07",
       "signal": "Swing BOS",
-      "close": 77.9286,
+      "close": 77.9287,
       "level": 76.5811,
       "company_name": "Cognizant Technology Solutions Corporation",
       "display_ticker": "CTSH",
@@ -5733,34 +4710,6 @@
       "level": 79.3446,
       "company_name": "Cognizant Technology Solutions Corporation",
       "display_ticker": "CTSH",
-      "sector": "信息技术",
-      "industry": "IT咨询与其他服务",
-      "indexes": [
-        "标普500"
-      ]
-    },
-    {
-      "ticker": "IT",
-      "data_date": "2023-07-12",
-      "signal": "Swing BOS",
-      "close": 358.28,
-      "level": 358.25,
-      "company_name": "Gartner, Inc.",
-      "display_ticker": "IT",
-      "sector": "信息技术",
-      "industry": "IT咨询与其他服务",
-      "indexes": [
-        "标普500"
-      ]
-    },
-    {
-      "ticker": "IT",
-      "data_date": "2023-11-03",
-      "signal": "Swing BOS",
-      "close": 386.71,
-      "level": 377.88,
-      "company_name": "Gartner, Inc.",
-      "display_ticker": "IT",
       "sector": "信息技术",
       "industry": "IT咨询与其他服务",
       "indexes": [
@@ -5791,34 +4740,6 @@
       "display_ticker": "IT",
       "sector": "信息技术",
       "industry": "IT咨询与其他服务",
-      "indexes": [
-        "标普500"
-      ]
-    },
-    {
-      "ticker": "APH",
-      "data_date": "2023-06-16",
-      "signal": "Swing CHoCH",
-      "close": 19.9769,
-      "level": 19.9558,
-      "company_name": "Amphenol Corporation",
-      "display_ticker": "APH",
-      "sector": "信息技术",
-      "industry": "电子元件",
-      "indexes": [
-        "标普500"
-      ]
-    },
-    {
-      "ticker": "APH",
-      "data_date": "2023-11-22",
-      "signal": "Swing BOS",
-      "close": 21.9615,
-      "level": 21.9539,
-      "company_name": "Amphenol Corporation",
-      "display_ticker": "APH",
-      "sector": "信息技术",
-      "industry": "电子元件",
       "indexes": [
         "标普500"
       ]
@@ -5923,20 +4844,6 @@
     },
     {
       "ticker": "COHR",
-      "data_date": "2023-06-14",
-      "signal": "Swing CHoCH",
-      "close": 48.91,
-      "level": 47.0,
-      "company_name": "Coherent Corp.",
-      "display_ticker": "COHR",
-      "sector": "信息技术",
-      "industry": "电子元件",
-      "indexes": [
-        "标普500"
-      ]
-    },
-    {
-      "ticker": "COHR",
       "data_date": "2024-02-07",
       "signal": "Swing BOS",
       "close": 61.89,
@@ -5979,20 +4886,6 @@
     },
     {
       "ticker": "TEL",
-      "data_date": "2023-06-16",
-      "signal": "Swing BOS",
-      "close": 128.679,
-      "level": 126.954,
-      "company_name": "TE Connectivity plc",
-      "display_ticker": "TEL",
-      "sector": "信息技术",
-      "industry": "电子制造服务",
-      "indexes": [
-        "标普500"
-      ]
-    },
-    {
-      "ticker": "TEL",
       "data_date": "2024-01-29",
       "signal": "Swing CHoCH",
       "close": 139.4412,
@@ -6010,37 +4903,9 @@
       "data_date": "2025-05-12",
       "signal": "Swing CHoCH",
       "close": 157.4088,
-      "level": 152.8571,
+      "level": 152.857,
       "company_name": "TE Connectivity plc",
       "display_ticker": "TEL",
-      "sector": "信息技术",
-      "industry": "电子制造服务",
-      "indexes": [
-        "标普500"
-      ]
-    },
-    {
-      "ticker": "FLEX",
-      "data_date": "2023-05-25",
-      "signal": "Swing BOS",
-      "close": 19.1937,
-      "level": 18.9299,
-      "company_name": "Flex Ltd.",
-      "display_ticker": "FLEX",
-      "sector": "信息技术",
-      "industry": "电子制造服务",
-      "indexes": [
-        "标普500"
-      ]
-    },
-    {
-      "ticker": "FLEX",
-      "data_date": "2023-12-19",
-      "signal": "Swing BOS",
-      "close": 22.5396,
-      "level": 21.7784,
-      "company_name": "Flex Ltd.",
-      "display_ticker": "FLEX",
       "sector": "信息技术",
       "industry": "电子制造服务",
       "indexes": [
@@ -6108,7 +4973,7 @@
       "data_date": "2024-02-14",
       "signal": "Swing BOS",
       "close": 140.6348,
-      "level": 140.5265,
+      "level": 140.5264,
       "company_name": "Jabil Inc.",
       "display_ticker": "JBL",
       "sector": "信息技术",
@@ -6203,25 +5068,10 @@
     },
     {
       "ticker": "ROP",
-      "data_date": "2023-04-27",
-      "signal": "Swing BOS",
-      "close": 442.1785,
-      "level": 441.926,
-      "company_name": "Roper Technologies, Inc.",
-      "display_ticker": "ROP",
-      "sector": "信息技术",
-      "industry": "电子设备与仪器",
-      "indexes": [
-        "标普500",
-        "纳指100"
-      ]
-    },
-    {
-      "ticker": "ROP",
       "data_date": "2024-07-16",
       "signal": "Swing BOS",
-      "close": 557.4251,
-      "level": 553.8863,
+      "close": 557.4252,
+      "level": 553.8862,
       "company_name": "Roper Technologies, Inc.",
       "display_ticker": "ROP",
       "sector": "信息技术",
@@ -6235,8 +5085,8 @@
       "ticker": "ROP",
       "data_date": "2025-02-04",
       "signal": "Swing CHoCH",
-      "close": 569.5524,
-      "level": 569.2504,
+      "close": 569.5522,
+      "level": 569.2506,
       "company_name": "Roper Technologies, Inc.",
       "display_ticker": "ROP",
       "sector": "信息技术",
@@ -6259,20 +5109,6 @@
       "indexes": [
         "标普500",
         "纳指100"
-      ]
-    },
-    {
-      "ticker": "TDY",
-      "data_date": "2023-12-14",
-      "signal": "Swing CHoCH",
-      "close": 428.17,
-      "level": 426.17,
-      "company_name": "Teledyne Technologies Incorporated",
-      "display_ticker": "TDY",
-      "sector": "信息技术",
-      "industry": "电子设备与仪器",
-      "indexes": [
-        "标普500"
       ]
     },
     {
@@ -6361,34 +5197,6 @@
     },
     {
       "ticker": "VRSN",
-      "data_date": "2023-01-09",
-      "signal": "Swing CHoCH",
-      "close": 204.0004,
-      "level": 202.3841,
-      "company_name": "VeriSign, Inc.",
-      "display_ticker": "VRSN",
-      "sector": "信息技术",
-      "industry": "互联网服务与基础设施",
-      "indexes": [
-        "标普500"
-      ]
-    },
-    {
-      "ticker": "VRSN",
-      "data_date": "2023-05-15",
-      "signal": "Swing BOS",
-      "close": 221.4764,
-      "level": 219.9776,
-      "company_name": "VeriSign, Inc.",
-      "display_ticker": "VRSN",
-      "sector": "信息技术",
-      "industry": "互联网服务与基础设施",
-      "indexes": [
-        "标普500"
-      ]
-    },
-    {
-      "ticker": "VRSN",
       "data_date": "2025-02-05",
       "signal": "Swing CHoCH",
       "close": 216.4021,
@@ -6431,20 +5239,6 @@
     },
     {
       "ticker": "AKAM",
-      "data_date": "2023-08-09",
-      "signal": "Swing CHoCH",
-      "close": 102.99,
-      "level": 96.14,
-      "company_name": "Akamai Technologies, Inc.",
-      "display_ticker": "AKAM",
-      "sector": "信息技术",
-      "industry": "互联网服务与基础设施",
-      "indexes": [
-        "标普500"
-      ]
-    },
-    {
-      "ticker": "AKAM",
       "data_date": "2025-11-10",
       "signal": "Swing CHoCH",
       "close": 87.12,
@@ -6453,20 +5247,6 @@
       "display_ticker": "AKAM",
       "sector": "信息技术",
       "industry": "互联网服务与基础设施",
-      "indexes": [
-        "标普500"
-      ]
-    },
-    {
-      "ticker": "CDW",
-      "data_date": "2023-09-01",
-      "signal": "Swing BOS",
-      "close": 202.9809,
-      "level": 202.8282,
-      "company_name": "CDW Corporation",
-      "display_ticker": "CDW",
-      "sector": "信息技术",
-      "industry": "科技产品分销",
       "indexes": [
         "标普500"
       ]
@@ -6483,21 +5263,6 @@
       "industry": "科技产品分销",
       "indexes": [
         "标普500"
-      ]
-    },
-    {
-      "ticker": "GOOGL",
-      "data_date": "2023-05-18",
-      "signal": "Swing CHoCH",
-      "close": 121.5784,
-      "level": 121.1825,
-      "company_name": "Alphabet Inc.",
-      "display_ticker": "GOOGL",
-      "sector": "通信服务",
-      "industry": "互动媒体与互联网平台",
-      "indexes": [
-        "标普500",
-        "纳指100"
       ]
     },
     {
@@ -6547,25 +5312,10 @@
     },
     {
       "ticker": "GOOG",
-      "data_date": "2023-05-18",
-      "signal": "Swing CHoCH",
-      "close": 122.2655,
-      "level": 122.0081,
-      "company_name": "Alphabet Inc.",
-      "display_ticker": "GOOG",
-      "sector": "通信服务",
-      "industry": "互动媒体与互联网平台",
-      "indexes": [
-        "标普500",
-        "纳指100"
-      ]
-    },
-    {
-      "ticker": "GOOG",
       "data_date": "2024-12-11",
       "signal": "Swing BOS",
       "close": 195.4118,
-      "level": 191.5645,
+      "level": 191.5644,
       "company_name": "Alphabet Inc.",
       "display_ticker": "GOOG",
       "sector": "通信服务",
@@ -6607,36 +5357,6 @@
     },
     {
       "ticker": "META",
-      "data_date": "2023-02-02",
-      "signal": "Swing CHoCH",
-      "close": 186.8363,
-      "level": 181.9667,
-      "company_name": "Meta Platforms, Inc.",
-      "display_ticker": "META",
-      "sector": "通信服务",
-      "industry": "互动媒体与互联网平台",
-      "indexes": [
-        "标普500",
-        "纳指100"
-      ]
-    },
-    {
-      "ticker": "META",
-      "data_date": "2023-10-11",
-      "signal": "Swing BOS",
-      "close": 324.4621,
-      "level": 322.8586,
-      "company_name": "Meta Platforms, Inc.",
-      "display_ticker": "META",
-      "sector": "通信服务",
-      "industry": "互动媒体与互联网平台",
-      "indexes": [
-        "标普500",
-        "纳指100"
-      ]
-    },
-    {
-      "ticker": "META",
       "data_date": "2024-07-05",
       "signal": "Swing BOS",
       "close": 535.4775,
@@ -6655,7 +5375,7 @@
       "data_date": "2025-07-31",
       "signal": "Swing BOS",
       "close": 769.717,
-      "level": 736.1218,
+      "level": 736.1217,
       "company_name": "Meta Platforms, Inc.",
       "display_ticker": "META",
       "sector": "通信服务",
@@ -6704,34 +5424,6 @@
       "display_ticker": "RDDT",
       "sector": "通信服务",
       "industry": "互动媒体与互联网平台",
-      "indexes": [
-        "标普500"
-      ]
-    },
-    {
-      "ticker": "ECHO",
-      "data_date": "2023-02-23",
-      "signal": "Swing CHoCH",
-      "close": 20.1,
-      "level": 19.41,
-      "company_name": "EchoStar Corporation",
-      "display_ticker": "ECHO",
-      "sector": "通信服务",
-      "industry": "无线电信服务",
-      "indexes": [
-        "标普500"
-      ]
-    },
-    {
-      "ticker": "ECHO",
-      "data_date": "2023-08-07",
-      "signal": "Swing CHoCH",
-      "close": 23.5,
-      "level": 21.06,
-      "company_name": "EchoStar Corporation",
-      "display_ticker": "ECHO",
-      "sector": "通信服务",
-      "industry": "无线电信服务",
       "indexes": [
         "标普500"
       ]
@@ -6808,40 +5500,12 @@
     },
     {
       "ticker": "CMCSA",
-      "data_date": "2023-04-28",
-      "signal": "Swing CHoCH",
-      "close": 33.9637,
-      "level": 33.5253,
-      "company_name": "Comcast Corporation",
-      "display_ticker": "CMCSA",
-      "sector": "通信服务",
-      "industry": "有线电视与卫星媒体",
-      "indexes": [
-        "标普500"
-      ]
-    },
-    {
-      "ticker": "CMCSA",
       "data_date": "2026-12-08",
       "signal": "Swing CHoCH",
       "close": 27.31,
       "level": 26.9314,
       "company_name": "Comcast Corporation",
       "display_ticker": "CMCSA",
-      "sector": "通信服务",
-      "industry": "有线电视与卫星媒体",
-      "indexes": [
-        "标普500"
-      ]
-    },
-    {
-      "ticker": "CHTR",
-      "data_date": "2023-08-02",
-      "signal": "Swing CHoCH",
-      "close": 419.07,
-      "level": 415.29,
-      "company_name": "Charter Communications, Inc.",
-      "display_ticker": "CHTR",
       "sector": "通信服务",
       "industry": "有线电视与卫星媒体",
       "indexes": [
@@ -6874,21 +5538,6 @@
       "industry": "有线电视与卫星媒体",
       "indexes": [
         "标普500"
-      ]
-    },
-    {
-      "ticker": "AMZN",
-      "data_date": "2023-05-17",
-      "signal": "Swing CHoCH",
-      "close": 115.5,
-      "level": 114.0,
-      "company_name": "Amazon.com, Inc.",
-      "display_ticker": "AMZN",
-      "sector": "可选消费",
-      "industry": "综合零售与电商",
-      "indexes": [
-        "标普500",
-        "纳指100"
       ]
     },
     {
@@ -6953,21 +5602,6 @@
     },
     {
       "ticker": "TSLA",
-      "data_date": "2023-06-06",
-      "signal": "Swing CHoCH",
-      "close": 221.31,
-      "level": 217.65,
-      "company_name": "Tesla, Inc.",
-      "display_ticker": "TSLA",
-      "sector": "可选消费",
-      "industry": "整车制造",
-      "indexes": [
-        "标普500",
-        "纳指100"
-      ]
-    },
-    {
-      "ticker": "TSLA",
       "data_date": "2024-11-06",
       "signal": "Swing CHoCH",
       "close": 288.53,
@@ -6994,20 +5628,6 @@
       "indexes": [
         "标普500",
         "纳指100"
-      ]
-    },
-    {
-      "ticker": "GM",
-      "data_date": "2023-02-02",
-      "signal": "Swing CHoCH",
-      "close": 39.8686,
-      "level": 39.8568,
-      "company_name": "General Motors Company",
-      "display_ticker": "GM",
-      "sector": "可选消费",
-      "industry": "整车制造",
-      "indexes": [
-        "标普500"
       ]
     },
     {
@@ -7076,20 +5696,6 @@
       "display_ticker": "GM",
       "sector": "可选消费",
       "industry": "整车制造",
-      "indexes": [
-        "标普500"
-      ]
-    },
-    {
-      "ticker": "GRMN",
-      "data_date": "2023-05-05",
-      "signal": "Swing BOS",
-      "close": 96.8832,
-      "level": 96.6832,
-      "company_name": "Garmin Ltd.",
-      "display_ticker": "GRMN",
-      "sector": "可选消费",
-      "industry": "消费电子",
       "indexes": [
         "标普500"
       ]
@@ -7194,23 +5800,9 @@
     },
     {
       "ticker": "LLY",
-      "data_date": "2023-04-13",
-      "signal": "Swing BOS",
-      "close": 365.3193,
-      "level": 364.2382,
-      "company_name": "Eli Lilly and Company",
-      "display_ticker": "LLY",
-      "sector": "医疗保健",
-      "industry": "制药",
-      "indexes": [
-        "标普500"
-      ]
-    },
-    {
-      "ticker": "LLY",
       "data_date": "2024-01-10",
       "signal": "Swing BOS",
-      "close": 617.7306,
+      "close": 617.7305,
       "level": 616.376,
       "company_name": "Eli Lilly and Company",
       "display_ticker": "LLY",
@@ -7224,8 +5816,8 @@
       "ticker": "LLY",
       "data_date": "2024-05-21",
       "signal": "Swing BOS",
-      "close": 790.0148,
-      "level": 786.3238,
+      "close": 790.0149,
+      "level": 786.3237,
       "company_name": "Eli Lilly and Company",
       "display_ticker": "LLY",
       "sector": "医疗保健",
@@ -7238,7 +5830,7 @@
       "ticker": "LLY",
       "data_date": "2025-10-01",
       "signal": "Swing CHoCH",
-      "close": 819.2525,
+      "close": 819.2526,
       "level": 817.0412,
       "company_name": "Eli Lilly and Company",
       "display_ticker": "LLY",
@@ -7253,23 +5845,9 @@
       "data_date": "2026-06-05",
       "signal": "Swing BOS",
       "close": 1128.4315,
-      "level": 1127.1302,
+      "level": 1127.13,
       "company_name": "Eli Lilly and Company",
       "display_ticker": "LLY",
-      "sector": "医疗保健",
-      "industry": "制药",
-      "indexes": [
-        "标普500"
-      ]
-    },
-    {
-      "ticker": "JNJ",
-      "data_date": "2023-07-20",
-      "signal": "Swing CHoCH",
-      "close": 152.7439,
-      "level": 150.5646,
-      "company_name": "Johnson & Johnson",
-      "display_ticker": "JNJ",
       "sector": "医疗保健",
       "industry": "制药",
       "indexes": [
@@ -7326,20 +5904,6 @@
       "level": 247.8067,
       "company_name": "Johnson & Johnson",
       "display_ticker": "JNJ",
-      "sector": "医疗保健",
-      "industry": "制药",
-      "indexes": [
-        "标普500"
-      ]
-    },
-    {
-      "ticker": "MRK",
-      "data_date": "2023-04-13",
-      "signal": "Swing BOS",
-      "close": 103.4077,
-      "level": 102.6137,
-      "company_name": "Merck & Co., Inc.",
-      "display_ticker": "MRK",
       "sector": "医疗保健",
       "industry": "制药",
       "indexes": [
@@ -7462,8 +6026,8 @@
       "ticker": "BMY",
       "data_date": "2024-10-02",
       "signal": "Swing CHoCH",
-      "close": 48.4897,
-      "level": 48.3384,
+      "close": 47.9403,
+      "level": 47.7906,
       "company_name": "Bristol-Myers Squibb Company",
       "display_ticker": "BMY",
       "sector": "医疗保健",
@@ -7476,8 +6040,8 @@
       "ticker": "BMY",
       "data_date": "2025-11-12",
       "signal": "Swing CHoCH",
-      "close": 46.9891,
-      "level": 46.8243,
+      "close": 46.4567,
+      "level": 46.2937,
       "company_name": "Bristol-Myers Squibb Company",
       "display_ticker": "BMY",
       "sector": "医疗保健",
@@ -7490,52 +6054,10 @@
       "ticker": "BMY",
       "data_date": "2026-07-24",
       "signal": "Swing BOS",
-      "close": 61.4535,
-      "level": 60.9224,
+      "close": 60.7572,
+      "level": 60.232,
       "company_name": "Bristol-Myers Squibb Company",
       "display_ticker": "BMY",
-      "sector": "医疗保健",
-      "industry": "制药",
-      "indexes": [
-        "标普500"
-      ]
-    },
-    {
-      "ticker": "ZTS",
-      "data_date": "2023-05-05",
-      "signal": "Swing CHoCH",
-      "close": 177.1578,
-      "level": 173.7029,
-      "company_name": "Zoetis Inc.",
-      "display_ticker": "ZTS",
-      "sector": "医疗保健",
-      "industry": "制药",
-      "indexes": [
-        "标普500"
-      ]
-    },
-    {
-      "ticker": "ZTS",
-      "data_date": "2023-07-25",
-      "signal": "Swing BOS",
-      "close": 181.2847,
-      "level": 178.6704,
-      "company_name": "Zoetis Inc.",
-      "display_ticker": "ZTS",
-      "sector": "医疗保健",
-      "industry": "制药",
-      "indexes": [
-        "标普500"
-      ]
-    },
-    {
-      "ticker": "ZTS",
-      "data_date": "2023-12-13",
-      "signal": "Swing CHoCH",
-      "close": 188.6568,
-      "level": 185.899,
-      "company_name": "Zoetis Inc.",
-      "display_ticker": "ZTS",
       "sector": "医疗保健",
       "industry": "制药",
       "indexes": [
@@ -7550,20 +6072,6 @@
       "level": 79.6308,
       "company_name": "Zoetis Inc.",
       "display_ticker": "ZTS",
-      "sector": "医疗保健",
-      "industry": "制药",
-      "indexes": [
-        "标普500"
-      ]
-    },
-    {
-      "ticker": "VTRS",
-      "data_date": "2023-01-31",
-      "signal": "Swing CHoCH",
-      "close": 10.2903,
-      "level": 10.2429,
-      "company_name": "Viatris Inc.",
-      "display_ticker": "VTRS",
       "sector": "医疗保健",
       "industry": "制药",
       "indexes": [
@@ -7628,23 +6136,9 @@
     },
     {
       "ticker": "ABBV",
-      "data_date": "2023-12-13",
-      "signal": "Swing CHoCH",
-      "close": 139.6498,
-      "level": 138.7856,
-      "company_name": "AbbVie Inc.",
-      "display_ticker": "ABBV",
-      "sector": "医疗保健",
-      "industry": "生物技术",
-      "indexes": [
-        "标普500"
-      ]
-    },
-    {
-      "ticker": "ABBV",
       "data_date": "2024-07-25",
       "signal": "Swing BOS",
-      "close": 169.5468,
+      "close": 169.5467,
       "level": 167.1068,
       "company_name": "AbbVie Inc.",
       "display_ticker": "ABBV",
@@ -7659,7 +6153,7 @@
       "data_date": "2025-02-28",
       "signal": "Swing BOS",
       "close": 197.9483,
-      "level": 194.4948,
+      "level": 194.4949,
       "company_name": "AbbVie Inc.",
       "display_ticker": "ABBV",
       "sector": "医疗保健",
@@ -7694,21 +6188,6 @@
       "industry": "生物技术",
       "indexes": [
         "标普500"
-      ]
-    },
-    {
-      "ticker": "AMGN",
-      "data_date": "2023-12-27",
-      "signal": "Swing BOS",
-      "close": 262.4416,
-      "level": 262.1481,
-      "company_name": "Amgen Inc.",
-      "display_ticker": "AMGN",
-      "sector": "医疗保健",
-      "industry": "生物技术",
-      "indexes": [
-        "标普500",
-        "纳指100"
       ]
     },
     {
@@ -7791,7 +6270,7 @@
       "data_date": "2025-02-03",
       "signal": "Swing BOS",
       "close": 93.5302,
-      "level": 93.2409,
+      "level": 93.2408,
       "company_name": "Gilead Sciences, Inc.",
       "display_ticker": "GILD",
       "sector": "医疗保健",
@@ -7806,7 +6285,7 @@
       "data_date": "2025-08-08",
       "signal": "Swing BOS",
       "close": 115.132,
-      "level": 114.0463,
+      "level": 114.0464,
       "company_name": "Gilead Sciences, Inc.",
       "display_ticker": "GILD",
       "sector": "医疗保健",
@@ -7824,21 +6303,6 @@
       "level": 153.7166,
       "company_name": "Gilead Sciences, Inc.",
       "display_ticker": "GILD",
-      "sector": "医疗保健",
-      "industry": "生物技术",
-      "indexes": [
-        "标普500",
-        "纳指100"
-      ]
-    },
-    {
-      "ticker": "VRTX",
-      "data_date": "2023-10-12",
-      "signal": "Swing BOS",
-      "close": 368.0,
-      "level": 367.0,
-      "company_name": "Vertex Pharmaceuticals Incorporated",
-      "display_ticker": "VRTX",
       "sector": "医疗保健",
       "industry": "生物技术",
       "indexes": [
@@ -7908,25 +6372,10 @@
     },
     {
       "ticker": "REGN",
-      "data_date": "2023-08-21",
-      "signal": "Swing BOS",
-      "close": 835.6248,
-      "level": 828.8755,
-      "company_name": "Regeneron Pharmaceuticals, Inc.",
-      "display_ticker": "REGN",
-      "sector": "医疗保健",
-      "industry": "生物技术",
-      "indexes": [
-        "标普500",
-        "纳指100"
-      ]
-    },
-    {
-      "ticker": "REGN",
       "data_date": "2024-06-05",
       "signal": "Swing BOS",
       "close": 995.4521,
-      "level": 987.9902,
+      "level": 987.9904,
       "company_name": "Regeneron Pharmaceuticals, Inc.",
       "display_ticker": "REGN",
       "sector": "医疗保健",
@@ -7994,20 +6443,6 @@
       "indexes": [
         "标普500",
         "纳指100"
-      ]
-    },
-    {
-      "ticker": "BIIB",
-      "data_date": "2023-05-04",
-      "signal": "Swing CHoCH",
-      "close": 313.57,
-      "level": 311.88,
-      "company_name": "Biogen Inc.",
-      "display_ticker": "BIIB",
-      "sector": "医疗保健",
-      "industry": "生物技术",
-      "indexes": [
-        "标普500"
       ]
     },
     {
@@ -8099,7 +6534,7 @@
       "data_date": "2024-03-04",
       "signal": "Swing CHoCH",
       "close": 576.0238,
-      "level": 573.7078,
+      "level": 573.7077,
       "company_name": "Thermo Fisher Scientific Inc.",
       "display_ticker": "TMO",
       "sector": "医疗保健",
@@ -8112,7 +6547,7 @@
       "ticker": "TMO",
       "data_date": "2024-07-26",
       "signal": "Swing BOS",
-      "close": 602.083,
+      "close": 602.0831,
       "level": 597.9896,
       "company_name": "Thermo Fisher Scientific Inc.",
       "display_ticker": "TMO",
@@ -8168,24 +6603,10 @@
       "ticker": "DHR",
       "data_date": "2026-01-05",
       "signal": "Swing CHoCH",
-      "close": 233.5644,
+      "close": 233.5643,
       "level": 232.8748,
       "company_name": "Danaher Corporation",
       "display_ticker": "DHR",
-      "sector": "医疗保健",
-      "industry": "生命科学工具与服务",
-      "indexes": [
-        "标普500"
-      ]
-    },
-    {
-      "ticker": "A",
-      "data_date": "2023-12-13",
-      "signal": "Swing CHoCH",
-      "close": 130.7889,
-      "level": 126.8756,
-      "company_name": "Agilent Technologies, Inc.",
-      "display_ticker": "A",
       "sector": "医疗保健",
       "industry": "生命科学工具与服务",
       "indexes": [
@@ -8228,20 +6649,6 @@
       "level": 159.0762,
       "company_name": "Agilent Technologies, Inc.",
       "display_ticker": "A",
-      "sector": "医疗保健",
-      "industry": "生命科学工具与服务",
-      "indexes": [
-        "标普500"
-      ]
-    },
-    {
-      "ticker": "WAT",
-      "data_date": "2023-12-13",
-      "signal": "Swing CHoCH",
-      "close": 312.13,
-      "level": 300.77,
-      "company_name": "Waters Corporation",
-      "display_ticker": "WAT",
       "sector": "医疗保健",
       "industry": "生命科学工具与服务",
       "indexes": [
@@ -8404,34 +6811,6 @@
     },
     {
       "ticker": "CRL",
-      "data_date": "2023-01-23",
-      "signal": "Swing CHoCH",
-      "close": 252.55,
-      "level": 250.82,
-      "company_name": "Charles River Laboratories International, Inc.",
-      "display_ticker": "CRL",
-      "sector": "医疗保健",
-      "industry": "生命科学工具与服务",
-      "indexes": [
-        "标普500"
-      ]
-    },
-    {
-      "ticker": "CRL",
-      "data_date": "2023-12-14",
-      "signal": "Swing CHoCH",
-      "close": 229.26,
-      "level": 218.83,
-      "company_name": "Charles River Laboratories International, Inc.",
-      "display_ticker": "CRL",
-      "sector": "医疗保健",
-      "industry": "生命科学工具与服务",
-      "indexes": [
-        "标普500"
-      ]
-    },
-    {
-      "ticker": "CRL",
       "data_date": "2025-10-21",
       "signal": "Swing CHoCH",
       "close": 188.26,
@@ -8456,21 +6835,6 @@
       "industry": "生命科学工具与服务",
       "indexes": [
         "标普500"
-      ]
-    },
-    {
-      "ticker": "ISRG",
-      "data_date": "2023-04-19",
-      "signal": "Swing BOS",
-      "close": 298.57,
-      "level": 285.09,
-      "company_name": "Intuitive Surgical, Inc.",
-      "display_ticker": "ISRG",
-      "sector": "医疗保健",
-      "industry": "医疗设备",
-      "indexes": [
-        "标普500",
-        "纳指100"
       ]
     },
     {
@@ -8505,20 +6869,6 @@
     },
     {
       "ticker": "MDT",
-      "data_date": "2023-04-24",
-      "signal": "Swing CHoCH",
-      "close": 79.3597,
-      "level": 77.0704,
-      "company_name": "Medtronic plc",
-      "display_ticker": "MDT",
-      "sector": "医疗保健",
-      "industry": "医疗设备",
-      "indexes": [
-        "标普500"
-      ]
-    },
-    {
-      "ticker": "MDT",
       "data_date": "2024-08-22",
       "signal": "Swing CHoCH",
       "close": 81.031,
@@ -8536,7 +6886,7 @@
       "data_date": "2025-01-27",
       "signal": "Swing BOS",
       "close": 86.7193,
-      "level": 86.18,
+      "level": 86.1799,
       "company_name": "Medtronic plc",
       "display_ticker": "MDT",
       "sector": "医疗保健",
@@ -8577,8 +6927,8 @@
       "ticker": "SYK",
       "data_date": "2024-01-10",
       "signal": "Swing BOS",
-      "close": 299.6057,
-      "level": 297.1405,
+      "close": 298.6631,
+      "level": 296.2056,
       "company_name": "Stryker Corporation",
       "display_ticker": "SYK",
       "sector": "医疗保健",
@@ -8591,8 +6941,8 @@
       "ticker": "SYK",
       "data_date": "2024-08-23",
       "signal": "Swing CHoCH",
-      "close": 345.5057,
-      "level": 343.0061,
+      "close": 344.4187,
+      "level": 341.927,
       "company_name": "Stryker Corporation",
       "display_ticker": "SYK",
       "sector": "医疗保健",
@@ -8687,34 +7037,6 @@
     },
     {
       "ticker": "BDX",
-      "data_date": "2023-04-20",
-      "signal": "Swing CHoCH",
-      "close": 191.2871,
-      "level": 191.0927,
-      "company_name": "Becton, Dickinson and Company",
-      "display_ticker": "BDX",
-      "sector": "医疗保健",
-      "industry": "医疗设备",
-      "indexes": [
-        "标普500"
-      ]
-    },
-    {
-      "ticker": "BDX",
-      "data_date": "2023-07-24",
-      "signal": "Swing BOS",
-      "close": 205.2177,
-      "level": 194.7855,
-      "company_name": "Becton, Dickinson and Company",
-      "display_ticker": "BDX",
-      "sector": "医疗保健",
-      "industry": "医疗设备",
-      "indexes": [
-        "标普500"
-      ]
-    },
-    {
-      "ticker": "BDX",
       "data_date": "2025-01-24",
       "signal": "Swing CHoCH",
       "close": 182.842,
@@ -8753,21 +7075,6 @@
       "industry": "医疗设备",
       "indexes": [
         "标普500"
-      ]
-    },
-    {
-      "ticker": "IDXX",
-      "data_date": "2023-07-10",
-      "signal": "Swing BOS",
-      "close": 521.21,
-      "level": 515.79,
-      "company_name": "IDEXX Laboratories, Inc.",
-      "display_ticker": "IDXX",
-      "sector": "医疗保健",
-      "industry": "医疗设备",
-      "indexes": [
-        "标普500",
-        "纳指100"
       ]
     },
     {
@@ -8832,34 +7139,6 @@
     },
     {
       "ticker": "RMD",
-      "data_date": "2023-01-23",
-      "signal": "Swing CHoCH",
-      "close": 227.5354,
-      "level": 227.2777,
-      "company_name": "ResMed Inc.",
-      "display_ticker": "RMD",
-      "sector": "医疗保健",
-      "industry": "医疗设备",
-      "indexes": [
-        "标普500"
-      ]
-    },
-    {
-      "ticker": "RMD",
-      "data_date": "2023-04-28",
-      "signal": "Swing BOS",
-      "close": 232.2522,
-      "level": 230.2578,
-      "company_name": "ResMed Inc.",
-      "display_ticker": "RMD",
-      "sector": "医疗保健",
-      "industry": "医疗设备",
-      "indexes": [
-        "标普500"
-      ]
-    },
-    {
-      "ticker": "RMD",
       "data_date": "2024-08-02",
       "signal": "Swing CHoCH",
       "close": 218.2629,
@@ -8884,21 +7163,6 @@
       "industry": "医疗设备",
       "indexes": [
         "标普500"
-      ]
-    },
-    {
-      "ticker": "DXCM",
-      "data_date": "2023-06-12",
-      "signal": "Swing CHoCH",
-      "close": 126.91,
-      "level": 125.55,
-      "company_name": "DexCom, Inc.",
-      "display_ticker": "DXCM",
-      "sector": "医疗保健",
-      "industry": "医疗设备",
-      "indexes": [
-        "标普500",
-        "纳指100"
       ]
     },
     {
@@ -8948,24 +7212,10 @@
     },
     {
       "ticker": "STE",
-      "data_date": "2023-06-29",
-      "signal": "Swing CHoCH",
-      "close": 213.7886,
-      "level": 213.6403,
-      "company_name": "STERIS plc",
-      "display_ticker": "STE",
-      "sector": "医疗保健",
-      "industry": "医疗设备",
-      "indexes": [
-        "标普500"
-      ]
-    },
-    {
-      "ticker": "STE",
       "data_date": "2024-07-31",
       "signal": "Swing BOS",
       "close": 233.161,
-      "level": 233.0421,
+      "level": 233.0422,
       "company_name": "STERIS plc",
       "display_ticker": "STE",
       "sector": "医疗保健",
@@ -8993,7 +7243,7 @@
       "data_date": "2025-09-11",
       "signal": "Swing BOS",
       "close": 249.6196,
-      "level": 248.7406,
+      "level": 248.7405,
       "company_name": "STERIS plc",
       "display_ticker": "STE",
       "sector": "医疗保健",
@@ -9021,7 +7271,7 @@
       "data_date": "2026-02-18",
       "signal": "Swing CHoCH",
       "close": 97.2454,
-      "level": 97.0764,
+      "level": 97.0765,
       "company_name": "Zimmer Biomet Holdings, Inc.",
       "display_ticker": "ZBH",
       "sector": "医疗保健",
@@ -9049,7 +7299,7 @@
       "data_date": "2024-07-26",
       "signal": "Swing CHoCH",
       "close": 114.4772,
-      "level": 114.1002,
+      "level": 114.1001,
       "company_name": "Revvity, Inc.",
       "display_ticker": "RVTY",
       "sector": "医疗保健",
@@ -9066,20 +7316,6 @@
       "level": 118.0809,
       "company_name": "Revvity, Inc.",
       "display_ticker": "RVTY",
-      "sector": "医疗保健",
-      "industry": "医疗设备",
-      "indexes": [
-        "标普500"
-      ]
-    },
-    {
-      "ticker": "PODD",
-      "data_date": "2023-03-21",
-      "signal": "Swing BOS",
-      "close": 326.03,
-      "level": 320.0,
-      "company_name": "Insulet Corporation",
-      "display_ticker": "PODD",
       "sector": "医疗保健",
       "industry": "医疗设备",
       "indexes": [
@@ -9144,20 +7380,6 @@
     },
     {
       "ticker": "MCK",
-      "data_date": "2023-05-10",
-      "signal": "Swing CHoCH",
-      "close": 387.806,
-      "level": 384.3013,
-      "company_name": "McKesson Corporation",
-      "display_ticker": "MCK",
-      "sector": "医疗保健",
-      "industry": "医疗产品分销",
-      "indexes": [
-        "标普500"
-      ]
-    },
-    {
-      "ticker": "MCK",
       "data_date": "2025-02-28",
       "signal": "Swing BOS",
       "close": 635.0983,
@@ -9175,7 +7397,7 @@
       "data_date": "2025-09-23",
       "signal": "Swing BOS",
       "close": 737.7582,
-      "level": 733.4777,
+      "level": 733.4776,
       "company_name": "McKesson Corporation",
       "display_ticker": "MCK",
       "sector": "医疗保健",
@@ -9192,34 +7414,6 @@
       "level": 995.9668,
       "company_name": "McKesson Corporation",
       "display_ticker": "MCK",
-      "sector": "医疗保健",
-      "industry": "医疗产品分销",
-      "indexes": [
-        "标普500"
-      ]
-    },
-    {
-      "ticker": "COR",
-      "data_date": "2023-05-16",
-      "signal": "Swing BOS",
-      "close": 169.5112,
-      "level": 168.5358,
-      "company_name": "Cencora, Inc.",
-      "display_ticker": "COR",
-      "sector": "医疗保健",
-      "industry": "医疗产品分销",
-      "indexes": [
-        "标普500"
-      ]
-    },
-    {
-      "ticker": "COR",
-      "data_date": "2023-11-03",
-      "signal": "Swing BOS",
-      "close": 189.9779,
-      "level": 189.1128,
-      "company_name": "Cencora, Inc.",
-      "display_ticker": "COR",
       "sector": "医疗保健",
       "industry": "医疗产品分销",
       "indexes": [
@@ -9270,34 +7464,6 @@
     },
     {
       "ticker": "CAH",
-      "data_date": "2023-04-13",
-      "signal": "Swing CHoCH",
-      "close": 76.474,
-      "level": 76.1965,
-      "company_name": "Cardinal Health, Inc.",
-      "display_ticker": "CAH",
-      "sector": "医疗保健",
-      "industry": "医疗产品分销",
-      "indexes": [
-        "标普500"
-      ]
-    },
-    {
-      "ticker": "CAH",
-      "data_date": "2023-11-03",
-      "signal": "Swing BOS",
-      "close": 96.0019,
-      "level": 90.9141,
-      "company_name": "Cardinal Health, Inc.",
-      "display_ticker": "CAH",
-      "sector": "医疗保健",
-      "industry": "医疗产品分销",
-      "indexes": [
-        "标普500"
-      ]
-    },
-    {
-      "ticker": "CAH",
       "data_date": "2024-10-09",
       "signal": "Swing BOS",
       "close": 111.8594,
@@ -9315,7 +7481,7 @@
       "data_date": "2025-10-30",
       "signal": "Swing BOS",
       "close": 188.0625,
-      "level": 166.3197,
+      "level": 166.3196,
       "company_name": "Cardinal Health, Inc.",
       "display_ticker": "CAH",
       "sector": "医疗保健",
@@ -9368,20 +7534,6 @@
     },
     {
       "ticker": "CVS",
-      "data_date": "2023-12-20",
-      "signal": "Swing CHoCH",
-      "close": 68.98,
-      "level": 68.5169,
-      "company_name": "CVS Health Corporation",
-      "display_ticker": "CVS",
-      "sector": "医疗保健",
-      "industry": "医疗服务",
-      "indexes": [
-        "标普500"
-      ]
-    },
-    {
-      "ticker": "CVS",
       "data_date": "2025-02-13",
       "signal": "Swing CHoCH",
       "close": 62.5367,
@@ -9424,34 +7576,6 @@
     },
     {
       "ticker": "LH",
-      "data_date": "2023-07-25",
-      "signal": "Swing CHoCH",
-      "close": 212.9609,
-      "level": 212.3282,
-      "company_name": "Labcorp Holdings Inc.",
-      "display_ticker": "LH",
-      "sector": "医疗保健",
-      "industry": "医疗服务",
-      "indexes": [
-        "标普500"
-      ]
-    },
-    {
-      "ticker": "LH",
-      "data_date": "2023-12-04",
-      "signal": "Swing BOS",
-      "close": 214.7025,
-      "level": 213.566,
-      "company_name": "Labcorp Holdings Inc.",
-      "display_ticker": "LH",
-      "sector": "医疗保健",
-      "industry": "医疗服务",
-      "indexes": [
-        "标普500"
-      ]
-    },
-    {
-      "ticker": "LH",
       "data_date": "2024-08-01",
       "signal": "Swing CHoCH",
       "close": 227.2925,
@@ -9468,8 +7592,8 @@
       "ticker": "LH",
       "data_date": "2024-11-07",
       "signal": "Swing BOS",
-      "close": 233.5334,
-      "level": 232.2397,
+      "close": 233.5335,
+      "level": 232.2398,
       "company_name": "Labcorp Holdings Inc.",
       "display_ticker": "LH",
       "sector": "医疗保健",
@@ -9550,20 +7674,6 @@
     },
     {
       "ticker": "DVA",
-      "data_date": "2023-04-24",
-      "signal": "Swing CHoCH",
-      "close": 88.14,
-      "level": 87.03,
-      "company_name": "DaVita Inc.",
-      "display_ticker": "DVA",
-      "sector": "医疗保健",
-      "industry": "医疗服务",
-      "indexes": [
-        "标普500"
-      ]
-    },
-    {
-      "ticker": "DVA",
       "data_date": "2024-02-14",
       "signal": "Swing BOS",
       "close": 123.41,
@@ -9606,20 +7716,6 @@
     },
     {
       "ticker": "HCA",
-      "data_date": "2023-04-05",
-      "signal": "Swing CHoCH",
-      "close": 263.5818,
-      "level": 260.7912,
-      "company_name": "HCA Healthcare, Inc.",
-      "display_ticker": "HCA",
-      "sector": "医疗保健",
-      "industry": "医疗机构",
-      "indexes": [
-        "标普500"
-      ]
-    },
-    {
-      "ticker": "HCA",
       "data_date": "2024-01-31",
       "signal": "Swing CHoCH",
       "close": 298.2021,
@@ -9636,24 +7732,10 @@
       "ticker": "HCA",
       "data_date": "2025-09-05",
       "signal": "Swing BOS",
-      "close": 416.4865,
+      "close": 416.4866,
       "level": 410.2938,
       "company_name": "HCA Healthcare, Inc.",
       "display_ticker": "HCA",
-      "sector": "医疗保健",
-      "industry": "医疗机构",
-      "indexes": [
-        "标普500"
-      ]
-    },
-    {
-      "ticker": "UHS",
-      "data_date": "2023-06-27",
-      "signal": "Swing CHoCH",
-      "close": 153.919,
-      "level": 151.786,
-      "company_name": "Universal Health Services, Inc.",
-      "display_ticker": "UHS",
       "sector": "医疗保健",
       "industry": "医疗机构",
       "indexes": [
@@ -9684,20 +7766,6 @@
       "display_ticker": "UHS",
       "sector": "医疗保健",
       "industry": "医疗机构",
-      "indexes": [
-        "标普500"
-      ]
-    },
-    {
-      "ticker": "VEEV",
-      "data_date": "2023-06-01",
-      "signal": "Swing CHoCH",
-      "close": 198.3,
-      "level": 194.0,
-      "company_name": "Veeva Systems Inc.",
-      "display_ticker": "VEEV",
-      "sector": "医疗保健",
-      "industry": "医疗信息技术",
       "indexes": [
         "标普500"
       ]
@@ -9802,20 +7870,6 @@
     },
     {
       "ticker": "WST",
-      "data_date": "2023-04-03",
-      "signal": "Swing CHoCH",
-      "close": 343.5203,
-      "level": 343.1821,
-      "company_name": "West Pharmaceutical Services, Inc.",
-      "display_ticker": "WST",
-      "sector": "医疗保健",
-      "industry": "医疗耗材",
-      "indexes": [
-        "标普500"
-      ]
-    },
-    {
-      "ticker": "WST",
       "data_date": "2025-10-23",
       "signal": "Swing CHoCH",
       "close": 306.1017,
@@ -9899,48 +7953,6 @@
       ]
     },
     {
-      "ticker": "ALGN",
-      "data_date": "2023-02-02",
-      "signal": "Swing CHoCH",
-      "close": 359.88,
-      "level": 302.97,
-      "company_name": "Align Technology, Inc.",
-      "display_ticker": "ALGN",
-      "sector": "医疗保健",
-      "industry": "医疗耗材",
-      "indexes": [
-        "标普500"
-      ]
-    },
-    {
-      "ticker": "ALGN",
-      "data_date": "2023-07-13",
-      "signal": "Swing CHoCH",
-      "close": 367.56,
-      "level": 363.27,
-      "company_name": "Align Technology, Inc.",
-      "display_ticker": "ALGN",
-      "sector": "医疗保健",
-      "industry": "医疗耗材",
-      "indexes": [
-        "标普500"
-      ]
-    },
-    {
-      "ticker": "GE",
-      "data_date": "2023-11-16",
-      "signal": "Swing BOS",
-      "close": 93.1923,
-      "level": 92.358,
-      "company_name": "GE Aerospace",
-      "display_ticker": "GE",
-      "sector": "工业",
-      "industry": "航空航天与国防",
-      "indexes": [
-        "标普500"
-      ]
-    },
-    {
       "ticker": "GE",
       "data_date": "2024-07-23",
       "signal": "Swing BOS",
@@ -9959,7 +7971,7 @@
       "data_date": "2025-01-23",
       "signal": "Swing BOS",
       "close": 198.5618,
-      "level": 192.3153,
+      "level": 192.3154,
       "company_name": "GE Aerospace",
       "display_ticker": "GE",
       "sector": "工业",
@@ -9973,7 +7985,7 @@
       "data_date": "2026-06-16",
       "signal": "Swing BOS",
       "close": 350.301,
-      "level": 346.5594,
+      "level": 346.5593,
       "company_name": "GE Aerospace",
       "display_ticker": "GE",
       "sector": "工业",
@@ -9984,23 +7996,9 @@
     },
     {
       "ticker": "RTX",
-      "data_date": "2023-04-18",
-      "signal": "Swing BOS",
-      "close": 96.9349,
-      "level": 95.7505,
-      "company_name": "RTX Corporation",
-      "display_ticker": "RTX",
-      "sector": "工业",
-      "industry": "航空航天与国防",
-      "indexes": [
-        "标普500"
-      ]
-    },
-    {
-      "ticker": "RTX",
       "data_date": "2024-04-29",
       "signal": "Swing CHoCH",
-      "close": 97.4742,
+      "close": 97.4743,
       "level": 97.1665,
       "company_name": "RTX Corporation",
       "display_ticker": "RTX",
@@ -10040,23 +8038,9 @@
     },
     {
       "ticker": "LMT",
-      "data_date": "2023-04-10",
-      "signal": "Swing BOS",
-      "close": 449.8236,
-      "level": 448.9889,
-      "company_name": "Lockheed Martin Corporation",
-      "display_ticker": "LMT",
-      "sector": "工业",
-      "industry": "航空航天与国防",
-      "indexes": [
-        "标普500"
-      ]
-    },
-    {
-      "ticker": "LMT",
       "data_date": "2024-04-19",
       "signal": "Swing CHoCH",
-      "close": 431.8851,
+      "close": 431.885,
       "level": 430.9576,
       "company_name": "Lockheed Martin Corporation",
       "display_ticker": "LMT",
@@ -10084,38 +8068,10 @@
       "ticker": "LMT",
       "data_date": "2026-01-06",
       "signal": "Swing BOS",
-      "close": 509.7313,
+      "close": 509.7312,
       "level": 500.0373,
       "company_name": "Lockheed Martin Corporation",
       "display_ticker": "LMT",
-      "sector": "工业",
-      "industry": "航空航天与国防",
-      "indexes": [
-        "标普500"
-      ]
-    },
-    {
-      "ticker": "BA",
-      "data_date": "2023-06-12",
-      "signal": "Swing BOS",
-      "close": 221.56,
-      "level": 221.33,
-      "company_name": "The Boeing Company",
-      "display_ticker": "BA",
-      "sector": "工业",
-      "industry": "航空航天与国防",
-      "indexes": [
-        "标普500"
-      ]
-    },
-    {
-      "ticker": "BA",
-      "data_date": "2023-12-08",
-      "signal": "Swing CHoCH",
-      "close": 244.7,
-      "level": 243.1,
-      "company_name": "The Boeing Company",
-      "display_ticker": "BA",
       "sector": "工业",
       "industry": "航空航天与国防",
       "indexes": [
@@ -10152,23 +8108,9 @@
     },
     {
       "ticker": "GD",
-      "data_date": "2023-12-04",
-      "signal": "Swing BOS",
-      "close": 237.933,
-      "level": 236.7401,
-      "company_name": "General Dynamics Corporation",
-      "display_ticker": "GD",
-      "sector": "工业",
-      "industry": "航空航天与国防",
-      "indexes": [
-        "标普500"
-      ]
-    },
-    {
-      "ticker": "GD",
       "data_date": "2024-09-09",
       "signal": "Swing BOS",
-      "close": 288.8465,
+      "close": 288.8464,
       "level": 288.5408,
       "company_name": "General Dynamics Corporation",
       "display_ticker": "GD",
@@ -10200,34 +8142,6 @@
       "level": 364.6125,
       "company_name": "General Dynamics Corporation",
       "display_ticker": "GD",
-      "sector": "工业",
-      "industry": "航空航天与国防",
-      "indexes": [
-        "标普500"
-      ]
-    },
-    {
-      "ticker": "HWM",
-      "data_date": "2023-11-14",
-      "signal": "Swing BOS",
-      "close": 51.1047,
-      "level": 50.841,
-      "company_name": "Howmet Aerospace Inc.",
-      "display_ticker": "HWM",
-      "sector": "工业",
-      "industry": "航空航天与国防",
-      "indexes": [
-        "标普500"
-      ]
-    },
-    {
-      "ticker": "NOC",
-      "data_date": "2023-10-09",
-      "signal": "Swing CHoCH",
-      "close": 446.6374,
-      "level": 436.2372,
-      "company_name": "Northrop Grumman Corporation",
-      "display_ticker": "NOC",
       "sector": "工业",
       "industry": "航空航天与国防",
       "indexes": [
@@ -10278,34 +8192,6 @@
     },
     {
       "ticker": "TDG",
-      "data_date": "2023-01-11",
-      "signal": "Swing CHoCH",
-      "close": 575.9796,
-      "level": 565.176,
-      "company_name": "TransDigm Group Incorporated",
-      "display_ticker": "TDG",
-      "sector": "工业",
-      "industry": "航空航天与国防",
-      "indexes": [
-        "标普500"
-      ]
-    },
-    {
-      "ticker": "TDG",
-      "data_date": "2023-11-09",
-      "signal": "Swing BOS",
-      "close": 831.7653,
-      "level": 803.4976,
-      "company_name": "TransDigm Group Incorporated",
-      "display_ticker": "TDG",
-      "sector": "工业",
-      "industry": "航空航天与国防",
-      "indexes": [
-        "标普500"
-      ]
-    },
-    {
-      "ticker": "TDG",
       "data_date": "2024-08-30",
       "signal": "Swing BOS",
       "close": 1216.9556,
@@ -10334,23 +8220,9 @@
     },
     {
       "ticker": "LHX",
-      "data_date": "2023-12-13",
-      "signal": "Swing CHoCH",
-      "close": 196.7176,
-      "level": 190.6564,
-      "company_name": "L3Harris Technologies, Inc.",
-      "display_ticker": "LHX",
-      "sector": "工业",
-      "industry": "航空航天与国防",
-      "indexes": [
-        "标普500"
-      ]
-    },
-    {
-      "ticker": "LHX",
       "data_date": "2025-07-14",
       "signal": "Swing BOS",
-      "close": 255.7044,
+      "close": 255.7045,
       "level": 255.1603,
       "company_name": "L3Harris Technologies, Inc.",
       "display_ticker": "LHX",
@@ -10368,20 +8240,6 @@
       "level": 301.687,
       "company_name": "L3Harris Technologies, Inc.",
       "display_ticker": "LHX",
-      "sector": "工业",
-      "industry": "航空航天与国防",
-      "indexes": [
-        "标普500"
-      ]
-    },
-    {
-      "ticker": "TXT",
-      "data_date": "2023-07-27",
-      "signal": "Swing BOS",
-      "close": 76.2614,
-      "level": 75.809,
-      "company_name": "Textron Inc.",
-      "display_ticker": "TXT",
       "sector": "工业",
       "industry": "航空航天与国防",
       "indexes": [
@@ -10410,20 +8268,6 @@
       "level": 87.6767,
       "company_name": "Textron Inc.",
       "display_ticker": "TXT",
-      "sector": "工业",
-      "industry": "航空航天与国防",
-      "indexes": [
-        "标普500"
-      ]
-    },
-    {
-      "ticker": "HII",
-      "data_date": "2023-11-06",
-      "signal": "Swing BOS",
-      "close": 219.4577,
-      "level": 219.2082,
-      "company_name": "Huntington Ingalls Industries, Inc.",
-      "display_ticker": "HII",
       "sector": "工业",
       "industry": "航空航天与国防",
       "indexes": [
@@ -10488,20 +8332,6 @@
     },
     {
       "ticker": "GNRC",
-      "data_date": "2023-06-27",
-      "signal": "Swing CHoCH",
-      "close": 142.53,
-      "level": 141.54,
-      "company_name": "Generac Holdings Inc.",
-      "display_ticker": "GNRC",
-      "sector": "工业",
-      "industry": "重型电气设备",
-      "indexes": [
-        "标普500"
-      ]
-    },
-    {
-      "ticker": "GNRC",
       "data_date": "2024-04-05",
       "signal": "Swing CHoCH",
       "close": 134.41,
@@ -10544,48 +8374,6 @@
     },
     {
       "ticker": "ETN",
-      "data_date": "2023-02-08",
-      "signal": "Swing BOS",
-      "close": 159.9268,
-      "level": 158.6294,
-      "company_name": "Eaton Corporation plc",
-      "display_ticker": "ETN",
-      "sector": "工业",
-      "industry": "电气元件与设备",
-      "indexes": [
-        "标普500"
-      ]
-    },
-    {
-      "ticker": "ETN",
-      "data_date": "2023-05-26",
-      "signal": "Swing BOS",
-      "close": 174.5305,
-      "level": 170.1087,
-      "company_name": "Eaton Corporation plc",
-      "display_ticker": "ETN",
-      "sector": "工业",
-      "industry": "电气元件与设备",
-      "indexes": [
-        "标普500"
-      ]
-    },
-    {
-      "ticker": "ETN",
-      "data_date": "2023-12-26",
-      "signal": "Swing BOS",
-      "close": 231.606,
-      "level": 230.9055,
-      "company_name": "Eaton Corporation plc",
-      "display_ticker": "ETN",
-      "sector": "工业",
-      "industry": "电气元件与设备",
-      "indexes": [
-        "标普500"
-      ]
-    },
-    {
-      "ticker": "ETN",
       "data_date": "2024-10-14",
       "signal": "Swing BOS",
       "close": 336.4021,
@@ -10620,20 +8408,6 @@
       "level": 389.6737,
       "company_name": "Eaton Corporation plc",
       "display_ticker": "ETN",
-      "sector": "工业",
-      "industry": "电气元件与设备",
-      "indexes": [
-        "标普500"
-      ]
-    },
-    {
-      "ticker": "EMR",
-      "data_date": "2023-08-28",
-      "signal": "Swing CHoCH",
-      "close": 92.743,
-      "level": 92.5317,
-      "company_name": "Emerson Electric Co.",
-      "display_ticker": "EMR",
       "sector": "工业",
       "industry": "电气元件与设备",
       "indexes": [
@@ -10726,34 +8500,6 @@
     },
     {
       "ticker": "VRT",
-      "data_date": "2023-02-15",
-      "signal": "Swing BOS",
-      "close": 15.9994,
-      "level": 15.9822,
-      "company_name": "Vertiv Holdings Co",
-      "display_ticker": "VRT",
-      "sector": "工业",
-      "industry": "电气元件与设备",
-      "indexes": [
-        "标普500"
-      ]
-    },
-    {
-      "ticker": "VRT",
-      "data_date": "2023-05-25",
-      "signal": "Swing CHoCH",
-      "close": 18.4287,
-      "level": 17.8014,
-      "company_name": "Vertiv Holdings Co",
-      "display_ticker": "VRT",
-      "sector": "工业",
-      "industry": "电气元件与设备",
-      "indexes": [
-        "标普500"
-      ]
-    },
-    {
-      "ticker": "VRT",
       "data_date": "2024-10-11",
       "signal": "Swing BOS",
       "close": 111.5104,
@@ -10838,34 +8584,6 @@
     },
     {
       "ticker": "AME",
-      "data_date": "2023-05-22",
-      "signal": "Swing BOS",
-      "close": 144.4444,
-      "level": 144.3146,
-      "company_name": "AMETEK, Inc.",
-      "display_ticker": "AME",
-      "sector": "工业",
-      "industry": "电气元件与设备",
-      "indexes": [
-        "标普500"
-      ]
-    },
-    {
-      "ticker": "AME",
-      "data_date": "2023-12-26",
-      "signal": "Swing BOS",
-      "close": 161.8074,
-      "level": 161.1359,
-      "company_name": "AMETEK, Inc.",
-      "display_ticker": "AME",
-      "sector": "工业",
-      "industry": "电气元件与设备",
-      "indexes": [
-        "标普500"
-      ]
-    },
-    {
-      "ticker": "AME",
       "data_date": "2024-10-31",
       "signal": "Swing CHoCH",
       "close": 180.7741,
@@ -10894,24 +8612,10 @@
     },
     {
       "ticker": "ROK",
-      "data_date": "2023-06-12",
-      "signal": "Swing BOS",
-      "close": 292.6776,
-      "level": 291.0057,
-      "company_name": "Rockwell Automation, Inc.",
-      "display_ticker": "ROK",
-      "sector": "工业",
-      "industry": "电气元件与设备",
-      "indexes": [
-        "标普500"
-      ]
-    },
-    {
-      "ticker": "ROK",
       "data_date": "2024-11-25",
       "signal": "Swing CHoCH",
       "close": 290.0346,
-      "level": 285.9141,
+      "level": 285.9142,
       "company_name": "Rockwell Automation, Inc.",
       "display_ticker": "ROK",
       "sector": "工业",
@@ -10924,7 +8628,7 @@
       "ticker": "ROK",
       "data_date": "2025-05-13",
       "signal": "Swing CHoCH",
-      "close": 300.8989,
+      "close": 300.899,
       "level": 299.7445,
       "company_name": "Rockwell Automation, Inc.",
       "display_ticker": "ROK",
@@ -10952,7 +8656,7 @@
       "ticker": "ROK",
       "data_date": "2026-05-06",
       "signal": "Swing BOS",
-      "close": 454.8863,
+      "close": 454.8862,
       "level": 432.9533,
       "company_name": "Rockwell Automation, Inc.",
       "display_ticker": "ROK",
@@ -10981,7 +8685,7 @@
       "data_date": "2025-07-18",
       "signal": "Swing CHoCH",
       "close": 72.7273,
-      "level": 72.4665,
+      "level": 72.4666,
       "company_name": "NextEra Energy, Inc.",
       "display_ticker": "NEE",
       "sector": "公用事业",
@@ -11006,21 +8710,6 @@
     },
     {
       "ticker": "CEG",
-      "data_date": "2023-07-25",
-      "signal": "Swing BOS",
-      "close": 95.2603,
-      "level": 94.9432,
-      "company_name": "Constellation Energy Corporation",
-      "display_ticker": "CEG",
-      "sector": "公用事业",
-      "industry": "电力公用事业",
-      "indexes": [
-        "标普500",
-        "纳指100"
-      ]
-    },
-    {
-      "ticker": "CEG",
       "data_date": "2024-02-01",
       "signal": "Swing BOS",
       "close": 125.2957,
@@ -11038,7 +8727,7 @@
       "ticker": "CEG",
       "data_date": "2024-09-20",
       "signal": "Swing BOS",
-      "close": 251.6597,
+      "close": 251.6598,
       "level": 232.4341,
       "company_name": "Constellation Energy Corporation",
       "display_ticker": "CEG",
@@ -11054,7 +8743,7 @@
       "data_date": "2025-01-10",
       "signal": "Swing BOS",
       "close": 301.6885,
-      "level": 284.9929,
+      "level": 284.993,
       "company_name": "Constellation Energy Corporation",
       "display_ticker": "CEG",
       "sector": "公用事业",
@@ -11062,34 +8751,6 @@
       "indexes": [
         "标普500",
         "纳指100"
-      ]
-    },
-    {
-      "ticker": "VST",
-      "data_date": "2023-03-07",
-      "signal": "Swing BOS",
-      "close": 25.2329,
-      "level": 23.6332,
-      "company_name": "Vistra Corp.",
-      "display_ticker": "VST",
-      "sector": "公用事业",
-      "industry": "电力公用事业",
-      "indexes": [
-        "标普500"
-      ]
-    },
-    {
-      "ticker": "VST",
-      "data_date": "2023-07-06",
-      "signal": "Swing BOS",
-      "close": 26.0679,
-      "level": 25.9753,
-      "company_name": "Vistra Corp.",
-      "display_ticker": "VST",
-      "sector": "公用事业",
-      "industry": "电力公用事业",
-      "indexes": [
-        "标普500"
       ]
     },
     {
@@ -11169,8 +8830,8 @@
       "ticker": "APD",
       "data_date": "2024-06-07",
       "signal": "Swing CHoCH",
-      "close": 262.1353,
-      "level": 256.6606,
+      "close": 262.1354,
+      "level": 256.6607,
       "company_name": "Air Products and Chemicals, Inc.",
       "display_ticker": "APD",
       "sector": "原材料",
@@ -11209,52 +8870,10 @@
     },
     {
       "ticker": "EQIX",
-      "data_date": "2023-01-11",
-      "signal": "Swing CHoCH",
-      "close": 658.3878,
-      "level": 656.5679,
-      "company_name": "Equinix, Inc.",
-      "display_ticker": "EQIX",
-      "sector": "房地产",
-      "industry": "数据中心REIT",
-      "indexes": [
-        "标普500"
-      ]
-    },
-    {
-      "ticker": "EQIX",
-      "data_date": "2023-06-02",
-      "signal": "Swing BOS",
-      "close": 704.1993,
-      "level": 702.0182,
-      "company_name": "Equinix, Inc.",
-      "display_ticker": "EQIX",
-      "sector": "房地产",
-      "industry": "数据中心REIT",
-      "indexes": [
-        "标普500"
-      ]
-    },
-    {
-      "ticker": "EQIX",
-      "data_date": "2023-11-30",
-      "signal": "Swing BOS",
-      "close": 765.3081,
-      "level": 763.706,
-      "company_name": "Equinix, Inc.",
-      "display_ticker": "EQIX",
-      "sector": "房地产",
-      "industry": "数据中心REIT",
-      "indexes": [
-        "标普500"
-      ]
-    },
-    {
-      "ticker": "EQIX",
       "data_date": "2024-10-25",
       "signal": "Swing BOS",
-      "close": 871.8815,
-      "level": 863.3253,
+      "close": 871.8813,
+      "level": 863.3252,
       "company_name": "Equinix, Inc.",
       "display_ticker": "EQIX",
       "sector": "房地产",
@@ -11267,7 +8886,7 @@
       "ticker": "EQIX",
       "data_date": "2025-10-14",
       "signal": "Swing BOS",
-      "close": 796.3038,
+      "close": 796.3039,
       "level": 789.1321,
       "company_name": "Equinix, Inc.",
       "display_ticker": "EQIX",
@@ -11281,24 +8900,10 @@
       "ticker": "EQIX",
       "data_date": "2026-02-09",
       "signal": "Swing CHoCH",
-      "close": 840.6422,
-      "level": 831.7733,
+      "close": 840.6423,
+      "level": 831.7734,
       "company_name": "Equinix, Inc.",
       "display_ticker": "EQIX",
-      "sector": "房地产",
-      "industry": "数据中心REIT",
-      "indexes": [
-        "标普500"
-      ]
-    },
-    {
-      "ticker": "DLR",
-      "data_date": "2023-07-19",
-      "signal": "Swing CHoCH",
-      "close": 108.806,
-      "level": 107.4084,
-      "company_name": "Digital Realty Trust, Inc.",
-      "display_ticker": "DLR",
       "sector": "房地产",
       "industry": "数据中心REIT",
       "indexes": [
@@ -11321,10 +8926,10 @@
     },
     {
       "ticker": "DLR",
-      "data_date": "2026-02-12",
-      "signal": "Swing BOS",
-      "close": 175.3529,
-      "level": 174.3562,
+      "data_date": "2026-03-04",
+      "signal": "Swing CHoCH",
+      "close": 177.5994,
+      "level": 176.054,
       "company_name": "Digital Realty Trust, Inc.",
       "display_ticker": "DLR",
       "sector": "房地产",
@@ -11433,23 +9038,9 @@
     },
     {
       "ticker": "ASML",
-      "data_date": "2023-05-18",
-      "signal": "Swing BOS",
-      "close": 676.4429,
-      "level": 675.5809,
-      "company_name": "ASML Holding N.V.",
-      "display_ticker": "ASML",
-      "sector": "信息技术",
-      "industry": "半导体材料与设备",
-      "indexes": [
-        "纳指100"
-      ]
-    },
-    {
-      "ticker": "ASML",
       "data_date": "2024-01-23",
       "signal": "Swing CHoCH",
-      "close": 760.2225,
+      "close": 760.2224,
       "level": 750.3633,
       "company_name": "ASML Holding N.V.",
       "display_ticker": "ASML",
@@ -11463,8 +9054,8 @@
       "ticker": "ASML",
       "data_date": "2024-06-12",
       "signal": "Swing BOS",
-      "close": 1047.9146,
-      "level": 1033.4906,
+      "close": 1047.9144,
+      "level": 1033.4904,
       "company_name": "ASML Holding N.V.",
       "display_ticker": "ASML",
       "sector": "信息技术",
@@ -11477,40 +9068,12 @@
       "ticker": "ASML",
       "data_date": "2025-06-10",
       "signal": "Swing CHoCH",
-      "close": 776.8356,
+      "close": 776.8355,
       "level": 772.6555,
       "company_name": "ASML Holding N.V.",
       "display_ticker": "ASML",
       "sector": "信息技术",
       "industry": "半导体材料与设备",
-      "indexes": [
-        "纳指100"
-      ]
-    },
-    {
-      "ticker": "SHOP",
-      "data_date": "2023-05-04",
-      "signal": "Swing CHoCH",
-      "close": 57.3,
-      "level": 54.665,
-      "company_name": "Shopify Inc.",
-      "display_ticker": "SHOP",
-      "sector": "信息技术",
-      "industry": "应用软件",
-      "indexes": [
-        "纳指100"
-      ]
-    },
-    {
-      "ticker": "SHOP",
-      "data_date": "2023-11-27",
-      "signal": "Swing BOS",
-      "close": 73.79,
-      "level": 71.43,
-      "company_name": "Shopify Inc.",
-      "display_ticker": "SHOP",
-      "sector": "信息技术",
-      "industry": "应用软件",
       "indexes": [
         "纳指100"
       ]
@@ -11551,34 +9114,6 @@
       "level": 137.3,
       "company_name": "Shopify Inc.",
       "display_ticker": "SHOP",
-      "sector": "信息技术",
-      "industry": "应用软件",
-      "indexes": [
-        "纳指100"
-      ]
-    },
-    {
-      "ticker": "MSTR",
-      "data_date": "2023-07-03",
-      "signal": "Swing CHoCH",
-      "close": 37.784,
-      "level": 34.763,
-      "company_name": "Strategy Inc",
-      "display_ticker": "MSTR",
-      "sector": "信息技术",
-      "industry": "应用软件",
-      "indexes": [
-        "纳指100"
-      ]
-    },
-    {
-      "ticker": "MSTR",
-      "data_date": "2023-11-09",
-      "signal": "Swing BOS",
-      "close": 49.407,
-      "level": 47.509,
-      "company_name": "Strategy Inc",
-      "display_ticker": "MSTR",
       "sector": "信息技术",
       "industry": "应用软件",
       "indexes": [
@@ -11643,20 +9178,6 @@
     },
     {
       "ticker": "APP",
-      "data_date": "2023-05-08",
-      "signal": "Swing CHoCH",
-      "close": 17.62,
-      "level": 17.38,
-      "company_name": "AppLovin Corporation",
-      "display_ticker": "APP",
-      "sector": "通信服务",
-      "industry": "广告",
-      "indexes": [
-        "纳指100"
-      ]
-    },
-    {
-      "ticker": "APP",
       "data_date": "2025-09-08",
       "signal": "Swing BOS",
       "close": 547.04,
@@ -11679,34 +9200,6 @@
       "display_ticker": "APP",
       "sector": "通信服务",
       "industry": "广告",
-      "indexes": [
-        "纳指100"
-      ]
-    },
-    {
-      "ticker": "TTWO",
-      "data_date": "2023-05-18",
-      "signal": "Swing CHoCH",
-      "close": 139.63,
-      "level": 137.43,
-      "company_name": "Take-Two Interactive Software, Inc.",
-      "display_ticker": "TTWO",
-      "sector": "通信服务",
-      "industry": "互动娱乐与电子游戏",
-      "indexes": [
-        "纳指100"
-      ]
-    },
-    {
-      "ticker": "TTWO",
-      "data_date": "2023-11-15",
-      "signal": "Swing BOS",
-      "close": 153.94,
-      "level": 153.84,
-      "company_name": "Take-Two Interactive Software, Inc.",
-      "display_ticker": "TTWO",
-      "sector": "通信服务",
-      "industry": "互动娱乐与电子游戏",
       "indexes": [
         "纳指100"
       ]
@@ -11763,20 +9256,6 @@
       "display_ticker": "ALNY",
       "sector": "医疗保健",
       "industry": "生物技术",
-      "indexes": [
-        "纳指100"
-      ]
-    },
-    {
-      "ticker": "RKLB",
-      "data_date": "2023-06-13",
-      "signal": "Swing CHoCH",
-      "close": 5.94,
-      "level": 5.68,
-      "company_name": "Rocket Lab Corporation",
-      "display_ticker": "RKLB",
-      "sector": "工业",
-      "industry": "航空航天与国防",
       "indexes": [
         "纳指100"
       ]
@@ -11940,7 +9419,7 @@
       "data_date": "2024-09-04",
       "signal": "Swing CHoCH",
       "close": 58.3447,
-      "level": 58.1278,
+      "level": 58.1279,
       "company_name": "Xcel Energy Inc.",
       "display_ticker": "XEL",
       "sector": "公用事业",
@@ -12012,9 +9491,9 @@
   "failures": [],
   "swing_length": 50,
   "triggers": [],
-  "pick_run_id": "92105f533a9f4ccba5e45e845631928e",
+  "pick_run_id": "fd60bb7de0554b9bb2ad64f1761a958b",
   "history_retention": {
     "calendar_years_back": 3,
-    "start_date": "2023-01-01"
+    "start_date": "2024-01-01"
   }
 }
