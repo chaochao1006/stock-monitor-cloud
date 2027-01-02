@@ -1,10 +1,10 @@
 {
   "module": "volume-surge",
   "latest_date": "2026-12-31",
-  "history_start": "2026-10-01",
-  "pool_size": 1324,
-  "run_time_cn": "2027-01-01T11:48:14+08:00",
-  "below_volume_count": 4,
+  "history_start": "2026-10-02",
+  "pool_size": 1316,
+  "run_time_cn": "2027-01-02T11:28:44+08:00",
+  "below_volume_count": 3,
   "recovered_count": 0,
   "failure_count": 0,
   "failed_tickers": [],
@@ -668,16 +668,6 @@
       "volume_multiple20": 4.0163,
       "position_pct": 53.6289,
       "cap_usd_yi": 265.95
-    },
-    {
-      "ticker": "ACN",
-      "data_date": "2026-10-01",
-      "category": "中位爆量",
-      "close": 210.6105,
-      "change_pct": 15.7768,
-      "volume_multiple20": 5.436,
-      "position_pct": 39.5472,
-      "cap_usd_yi": 1290.05
     }
   ],
   "triggers": [],

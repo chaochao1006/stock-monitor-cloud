@@ -3,7 +3,7 @@
   "data_interval": "1d",
   "swing_length": 50,
   "latest_date": "2026-12-31",
-  "generated_at_cn": "2027-01-01T11:47:44+08:00",
+  "generated_at_cn": "2027-01-02T11:28:08+08:00",
   "records": [
     {
       "ticker": "NOK",
@@ -725,6 +725,13 @@
     },
     {
       "ticker": "NOK",
+      "data_date": "2024-08-15",
+      "signal": "Swing BOS",
+      "close": 3.9344,
+      "level": 3.8529
+    },
+    {
+      "ticker": "NOK",
       "data_date": "2025-02-12",
       "signal": "Swing BOS",
       "close": 4.9097,
@@ -1183,7 +1190,7 @@
       "data_date": "2026-04-27",
       "signal": "Swing CHoCH",
       "close": 215.7711,
-      "level": 211.345
+      "level": 211.3451
     },
     {
       "ticker": "NVDA",
@@ -1392,15 +1399,15 @@
       "ticker": "MSFT",
       "data_date": "2025-05-19",
       "signal": "Swing CHoCH",
-      "close": 453.5023,
-      "level": 449.0974
+      "close": 453.5024,
+      "level": 449.0975
     },
     {
       "ticker": "MSFT",
       "data_date": "2026-11-04",
       "signal": "Swing CHoCH",
       "close": 554.7284,
-      "level": 548.1424
+      "level": 548.1425
     },
     {
       "ticker": "GOOG",
@@ -1435,7 +1442,7 @@
       "data_date": "2024-10-09",
       "signal": "Swing BOS",
       "close": 182.4483,
-      "level": 180.5064
+      "level": 180.5065
     },
     {
       "ticker": "AVGO",
@@ -1449,7 +1456,7 @@
       "data_date": "2026-04-22",
       "signal": "Swing BOS",
       "close": 420.4396,
-      "level": 410.7922
+      "level": 410.7923
     },
     {
       "ticker": "AMAT",
@@ -1484,7 +1491,7 @@
       "data_date": "2025-06-12",
       "signal": "Swing CHoCH",
       "close": 90.688,
-      "level": 90.4743
+      "level": 90.4744
     },
     {
       "ticker": "MU",
@@ -1553,15 +1560,15 @@
       "ticker": "IBM",
       "data_date": "2025-10-24",
       "signal": "Swing BOS",
-      "close": 297.6118,
-      "level": 284.7484
+      "close": 297.6117,
+      "level": 284.7485
     },
     {
       "ticker": "IBM",
       "data_date": "2026-05-28",
       "signal": "Swing CHoCH",
       "close": 260.5367,
-      "level": 254.8744
+      "level": 254.8743
     },
     {
       "ticker": "FORM",
@@ -1827,7 +1834,7 @@
       "data_date": "2025-10-01",
       "signal": "Swing CHoCH",
       "close": 161.3315,
-      "level": 155.4273
+      "level": 155.4272
     },
     {
       "ticker": "VRT",
